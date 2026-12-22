@@ -1,0 +1,4492 @@
+[
+  {
+    "file": "case0_orig.exe",
+    "path": "F:\\0-\u5de5\u5177\u96c6\\vmp\u7814\u7a76\\samples\\case0_micro\\case0_orig.exe",
+    "file_size": 18944,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x1440",
+    "entry_point_section": ".text",
+    "num_sections": 10,
+    "sections": [
+      {
+        "name": ".text",
+        "va_rva": "0x1000",
+        "vsize": 8768,
+        "raw_ptr": "0x400",
+        "raw_size": 9216,
+        "perms": "R-X",
+        "characteristics": "0x60000020",
+        "entropy": 5.9642
+      },
+      {
+        "name": ".data",
+        "va_rva": "0x4000",
+        "vsize": 160,
+        "raw_ptr": "0x2800",
+        "raw_size": 512,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.5817
+      },
+      {
+        "name": ".rdata",
+        "va_rva": "0x5000",
+        "vsize": 1880,
+        "raw_ptr": "0x2a00",
+        "raw_size": 2048,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 4.3465
+      },
+      {
+        "name": ".pdata",
+        "va_rva": "0x6000",
+        "vsize": 660,
+        "raw_ptr": "0x3200",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 2.7714
+      },
+      {
+        "name": ".xdata",
+        "va_rva": "0x7000",
+        "vsize": 524,
+        "raw_ptr": "0x3600",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 2.4623
+      },
+      {
+        "name": ".bss",
+        "va_rva": "0x8000",
+        "vsize": 384,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "RW-",
+        "characteristics": "0xc0000080",
+        "entropy": 0.0
+      },
+      {
+        "name": ".edata",
+        "va_rva": "0x9000",
+        "vsize": 197,
+        "raw_ptr": "0x3a00",
+        "raw_size": 512,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 2.1406
+      },
+      {
+        "name": ".idata",
+        "va_rva": "0xa000",
+        "vsize": 2364,
+        "raw_ptr": "0x3c00",
+        "raw_size": 2560,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 3.8081
+      },
+      {
+        "name": ".tls",
+        "va_rva": "0xb000",
+        "vsize": 16,
+        "raw_ptr": "0x4600",
+        "raw_size": 512,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".reloc",
+        "va_rva": "0xc000",
+        "vsize": 100,
+        "raw_ptr": "0x4800",
+        "raw_size": 512,
+        "perms": "R--",
+        "characteristics": "0x42000040",
+        "entropy": 1.3132
+      }
+    ],
+    "pdata_count": 55,
+    "pdata_total_bytes": 7849,
+    "pdata_by_section": {
+      ".text": 55
+    },
+    "import_descriptor_count": 10,
+    "import_dll_count": 10,
+    "import_func_count": 45,
+    "imports": {
+      "KERNEL32.dll": [
+        "DeleteCriticalSection",
+        "EnterCriticalSection",
+        "GetLastError",
+        "InitializeCriticalSection",
+        "LeaveCriticalSection",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "SetUnhandledExceptionFilter",
+        "Sleep",
+        "TlsGetValue",
+        "VirtualProtect",
+        "VirtualQuery"
+      ],
+      "api-ms-win-crt-convert-l1-1-0.dll": [
+        "strtoul"
+      ],
+      "api-ms-win-crt-environment-l1-1-0.dll": [
+        "__p__environ"
+      ],
+      "api-ms-win-crt-heap-l1-1-0.dll": [
+        "_set_new_mode",
+        "calloc",
+        "free",
+        "malloc"
+      ],
+      "api-ms-win-crt-locale-l1-1-0.dll": [
+        "_configthreadlocale"
+      ],
+      "api-ms-win-crt-math-l1-1-0.dll": [
+        "__setusermatherr"
+      ],
+      "api-ms-win-crt-private-l1-1-0.dll": [
+        "__C_specific_handler",
+        "memcpy"
+      ],
+      "api-ms-win-crt-runtime-l1-1-0.dll": [
+        "__p___argc",
+        "__p___argv",
+        "_cexit",
+        "_configure_narrow_argv",
+        "_crt_atexit",
+        "_exit",
+        "_initialize_narrow_environment",
+        "_set_app_type",
+        "_initterm",
+        "_initterm_e",
+        "_set_invalid_parameter_handler",
+        "abort",
+        "exit",
+        "signal"
+      ],
+      "api-ms-win-crt-stdio-l1-1-0.dll": [
+        "__acrt_iob_func",
+        "__p__commode",
+        "__p__fmode",
+        "__stdio_common_vfprintf",
+        "fflush",
+        "setvbuf"
+      ],
+      "api-ms-win-crt-string-l1-1-0.dll": [
+        "strcmp",
+        "strlen",
+        "strncmp"
+      ]
+    },
+    "export_count": 6,
+    "exports": {
+      "fn_arith_mba": "0x1490",
+      "fn_branch_loop": "0x1520",
+      "fn_call_chain": "0x1800",
+      "fn_helper": "0x17c0",
+      "fn_mem_struct": "0x1700",
+      "fn_switch": "0x15c0"
+    },
+    "tls_callbacks": [
+      "0x1ae0",
+      "0x1ac0"
+    ],
+    "functions": {
+      "fn_arith_mba": {
+        "rva": "0x1490",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1490",
+            "end": "0x1517",
+            "size": 135,
+            "unwind": "0x706c"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001490",
+            "rva": "0x1490",
+            "bytes": "4989d1",
+            "text": "mov r9, rdx"
+          },
+          {
+            "va": "0x140001493",
+            "rva": "0x1493",
+            "bytes": "4889c8",
+            "text": "mov rax, rcx"
+          },
+          {
+            "va": "0x140001496",
+            "rva": "0x1496",
+            "bytes": "4889ca",
+            "text": "mov rdx, rcx"
+          },
+          {
+            "va": "0x140001499",
+            "rva": "0x1499",
+            "bytes": "4989ca",
+            "text": "mov r10, rcx"
+          },
+          {
+            "va": "0x14000149c",
+            "rva": "0x149c",
+            "bytes": "4c21ca",
+            "text": "and rdx, r9"
+          },
+          {
+            "va": "0x14000149f",
+            "rva": "0x149f",
+            "bytes": "4c31c8",
+            "text": "xor rax, r9"
+          },
+          {
+            "va": "0x1400014a2",
+            "rva": "0x14a2",
+            "bytes": "488d0450",
+            "text": "lea rax, [rax + rdx*2]"
+          },
+          {
+            "va": "0x1400014a6",
+            "rva": "0x14a6",
+            "bytes": "4489c1",
+            "text": "mov ecx, r8d"
+          },
+          {
+            "va": "0x1400014a9",
+            "rva": "0x14a9",
+            "bytes": "48ba157c4a7fb979379e",
+            "text": "movabs rdx, 0x9e3779b97f4a7c15"
+          },
+          {
+            "va": "0x1400014b3",
+            "rva": "0x14b3",
+            "bytes": "83e11f",
+            "text": "and ecx, 0x1f"
+          }
+        ],
+        "immediate_redirect": null
+      },
+      "fn_branch_loop": {
+        "rva": "0x1520",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1520",
+            "end": "0x15b6",
+            "size": 150,
+            "unwind": "0x7070"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001520",
+            "rva": "0x1520",
+            "bytes": "85d2",
+            "text": "test edx, edx"
+          },
+          {
+            "va": "0x140001522",
+            "rva": "0x1522",
+            "bytes": "0f8488000000",
+            "text": "je 0x1400015b0"
+          },
+          {
+            "va": "0x140001528",
+            "rva": "0x1528",
+            "bytes": "69d293010001",
+            "text": "imul edx, edx, 0x1000193"
+          },
+          {
+            "va": "0x14000152e",
+            "rva": "0x152e",
+            "bytes": "4189c8",
+            "text": "mov r8d, ecx"
+          },
+          {
+            "va": "0x140001531",
+            "rva": "0x1531",
+            "bytes": "4531d2",
+            "text": "xor r10d, r10d"
+          },
+          {
+            "va": "0x140001534",
+            "rva": "0x1534",
+            "bytes": "41f7d0",
+            "text": "not r8d"
+          },
+          {
+            "va": "0x140001537",
+            "rva": "0x1537",
+            "bytes": "81f15a5aa5a5",
+            "text": "xor ecx, 0xa5a55a5a"
+          },
+          {
+            "va": "0x14000153d",
+            "rva": "0x153d",
+            "bytes": "41b9b9040003",
+            "text": "mov r9d, 0x30004b9"
+          },
+          {
+            "va": "0x140001543",
+            "rva": "0x1543",
+            "bytes": "81c2b9040003",
+            "text": "add edx, 0x30004b9"
+          },
+          {
+            "va": "0x140001549",
+            "rva": "0x1549",
+            "bytes": "eb3c",
+            "text": "jmp 0x140001587"
+          }
+        ],
+        "immediate_redirect": null
+      },
+      "fn_switch": {
+        "rva": "0x15c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x15c0",
+            "end": "0x16f8",
+            "size": 312,
+            "unwind": "0x7074"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x1400015c0",
+            "rva": "0x15c0",
+            "bytes": "83f907",
+            "text": "cmp ecx, 7"
+          },
+          {
+            "va": "0x1400015c3",
+            "rva": "0x15c3",
+            "bytes": "4189d1",
+            "text": "mov r9d, edx"
+          },
+          {
+            "va": "0x1400015c6",
+            "rva": "0x15c6",
+            "bytes": "0f8718010000",
+            "text": "ja 0x1400016e4"
+          },
+          {
+            "va": "0x1400015cc",
+            "rva": "0x15cc",
+            "bytes": "488d152d3a0000",
+            "text": "lea rdx, [rip + 0x3a2d]"
+          },
+          {
+            "va": "0x1400015d3",
+            "rva": "0x15d3",
+            "bytes": "89c8",
+            "text": "mov eax, ecx"
+          },
+          {
+            "va": "0x1400015d5",
+            "rva": "0x15d5",
+            "bytes": "48630482",
+            "text": "movsxd rax, dword ptr [rdx + rax*4]"
+          },
+          {
+            "va": "0x1400015d9",
+            "rva": "0x15d9",
+            "bytes": "4801d0",
+            "text": "add rax, rdx"
+          },
+          {
+            "va": "0x1400015dc",
+            "rva": "0x15dc",
+            "bytes": "ffe0",
+            "text": "jmp rax"
+          },
+          {
+            "va": "0x1400015de",
+            "rva": "0x15de",
+            "bytes": "6690",
+            "text": "nop"
+          },
+          {
+            "va": "0x1400015e0",
+            "rva": "0x15e0",
+            "bytes": "418d40ff",
+            "text": "lea eax, [r8 - 1]"
+          }
+        ],
+        "immediate_redirect": null
+      },
+      "fn_mem_struct": {
+        "rva": "0x1700",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1700",
+            "end": "0x17bb",
+            "size": 187,
+            "unwind": "0x7078"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001700",
+            "rva": "0x1700",
+            "bytes": "4155",
+            "text": "push r13"
+          },
+          {
+            "va": "0x140001702",
+            "rva": "0x1702",
+            "bytes": "4154",
+            "text": "push r12"
+          },
+          {
+            "va": "0x140001704",
+            "rva": "0x1704",
+            "bytes": "55",
+            "text": "push rbp"
+          },
+          {
+            "va": "0x140001705",
+            "rva": "0x1705",
+            "bytes": "57",
+            "text": "push rdi"
+          },
+          {
+            "va": "0x140001706",
+            "rva": "0x1706",
+            "bytes": "56",
+            "text": "push rsi"
+          },
+          {
+            "va": "0x140001707",
+            "rva": "0x1707",
+            "bytes": "53",
+            "text": "push rbx"
+          },
+          {
+            "va": "0x140001708",
+            "rva": "0x1708",
+            "bytes": "4885c9",
+            "text": "test rcx, rcx"
+          },
+          {
+            "va": "0x14000170b",
+            "rva": "0x170b",
+            "bytes": "4989cb",
+            "text": "mov r11, rcx"
+          },
+          {
+            "va": "0x14000170e",
+            "rva": "0x170e",
+            "bytes": "4889d3",
+            "text": "mov rbx, rdx"
+          },
+          {
+            "va": "0x140001711",
+            "rva": "0x1711",
+            "bytes": "0f8499000000",
+            "text": "je 0x1400017b0"
+          }
+        ],
+        "immediate_redirect": null
+      },
+      "fn_helper": {
+        "rva": "0x17c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x17c0",
+            "end": "0x17f2",
+            "size": 50,
+            "unwind": "0x7088"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x1400017c0",
+            "rva": "0x17c0",
+            "bytes": "48b81ddd6c4f91f44525",
+            "text": "movabs rax, 0x2545f4914f6cdd1d"
+          },
+          {
+            "va": "0x1400017ca",
+            "rva": "0x17ca",
+            "bytes": "4989d0",
+            "text": "mov r8, rdx"
+          },
+          {
+            "va": "0x1400017cd",
+            "rva": "0x17cd",
+            "bytes": "48ba950a2227b7c17c51",
+            "text": "movabs rdx, 0x517cc1b727220a95"
+          },
+          {
+            "va": "0x1400017d7",
+            "rva": "0x17d7",
+            "bytes": "490fafc0",
+            "text": "imul rax, r8"
+          },
+          {
+            "va": "0x1400017db",
+            "rva": "0x17db",
+            "bytes": "4831ca",
+            "text": "xor rdx, rcx"
+          },
+          {
+            "va": "0x1400017de",
+            "rva": "0x17de",
+            "bytes": "4801c2",
+            "text": "add rdx, rax"
+          },
+          {
+            "va": "0x1400017e1",
+            "rva": "0x17e1",
+            "bytes": "4889c8",
+            "text": "mov rax, rcx"
+          },
+          {
+            "va": "0x1400017e4",
+            "rva": "0x17e4",
+            "bytes": "4c21c0",
+            "text": "and rax, r8"
+          },
+          {
+            "va": "0x1400017e7",
+            "rva": "0x17e7",
+            "bytes": "4831d0",
+            "text": "xor rax, rdx"
+          },
+          {
+            "va": "0x1400017ea",
+            "rva": "0x17ea",
+            "bytes": "48c1ea1b",
+            "text": "shr rdx, 0x1b"
+          }
+        ],
+        "immediate_redirect": null
+      },
+      "fn_call_chain": {
+        "rva": "0x1800",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1800",
+            "end": "0x183e",
+            "size": 62,
+            "unwind": "0x708c"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001800",
+            "rva": "0x1800",
+            "bytes": "4883ec28",
+            "text": "sub rsp, 0x28"
+          },
+          {
+            "va": "0x140001804",
+            "rva": "0x1804",
+            "bytes": "4989d2",
+            "text": "mov r10, rdx"
+          },
+          {
+            "va": "0x140001807",
+            "rva": "0x1807",
+            "bytes": "48baf0debc9a78563412",
+            "text": "movabs rdx, 0x123456789abcdef0"
+          },
+          {
+            "va": "0x140001811",
+            "rva": "0x1811",
+            "bytes": "4c31d2",
+            "text": "xor rdx, r10"
+          },
+          {
+            "va": "0x140001814",
+            "rva": "0x1814",
+            "bytes": "e8a7ffffff",
+            "text": "call 0x1400017c0"
+          },
+          {
+            "va": "0x140001819",
+            "rva": "0x1819",
+            "bytes": "4889ca",
+            "text": "mov rdx, rcx"
+          },
+          {
+            "va": "0x14000181c",
+            "rva": "0x181c",
+            "bytes": "4989c1",
+            "text": "mov r9, rax"
+          },
+          {
+            "va": "0x14000181f",
+            "rva": "0x181f",
+            "bytes": "4c0facd23d",
+            "text": "shrd rdx, r10, 0x3d"
+          },
+          {
+            "va": "0x140001824",
+            "rva": "0x1824",
+            "bytes": "4801c1",
+            "text": "add rcx, rax"
+          },
+          {
+            "va": "0x140001827",
+            "rva": "0x1827",
+            "bytes": "e894ffffff",
+            "text": "call 0x1400017c0"
+          }
+        ],
+        "immediate_redirect": null
+      },
+      "main": {
+        "rva": "0x2fd0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x2fd0",
+            "end": "0x3227",
+            "size": 599,
+            "unwind": "0x70ac"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140002fd0",
+            "rva": "0x2fd0",
+            "bytes": "4156",
+            "text": "push r14"
+          },
+          {
+            "va": "0x140002fd2",
+            "rva": "0x2fd2",
+            "bytes": "55",
+            "text": "push rbp"
+          },
+          {
+            "va": "0x140002fd3",
+            "rva": "0x2fd3",
+            "bytes": "57",
+            "text": "push rdi"
+          },
+          {
+            "va": "0x140002fd4",
+            "rva": "0x2fd4",
+            "bytes": "56",
+            "text": "push rsi"
+          },
+          {
+            "va": "0x140002fd5",
+            "rva": "0x2fd5",
+            "bytes": "53",
+            "text": "push rbx"
+          },
+          {
+            "va": "0x140002fd6",
+            "rva": "0x2fd6",
+            "bytes": "4883ec70",
+            "text": "sub rsp, 0x70"
+          },
+          {
+            "va": "0x140002fda",
+            "rva": "0x2fda",
+            "bytes": "89cb",
+            "text": "mov ebx, ecx"
+          },
+          {
+            "va": "0x140002fdc",
+            "rva": "0x2fdc",
+            "bytes": "4889d7",
+            "text": "mov rdi, rdx"
+          },
+          {
+            "va": "0x140002fdf",
+            "rva": "0x2fdf",
+            "bytes": "e8aceaffff",
+            "text": "call 0x140001a90"
+          },
+          {
+            "va": "0x140002fe4",
+            "rva": "0x2fe4",
+            "bytes": "488d442448",
+            "text": "lea rax, [rsp + 0x48]"
+          }
+        ],
+        "immediate_redirect": null
+      }
+    }
+  },
+  {
+    "file": "case0_mut.exe",
+    "path": "F:\\0-\u5de5\u5177\u96c6\\vmp\u7814\u7a76\\samples\\case0_micro\\case0_mut.exe",
+    "file_size": 1197056,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x10560b",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "va_rva": "0x1000",
+        "vsize": 8768,
+        "raw_ptr": "0x400",
+        "raw_size": 9216,
+        "perms": "R-X",
+        "characteristics": "0x60000020",
+        "entropy": 5.9529
+      },
+      {
+        "name": ".data",
+        "va_rva": "0x4000",
+        "vsize": 160,
+        "raw_ptr": "0x2800",
+        "raw_size": 512,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.5817
+      },
+      {
+        "name": ".rdata",
+        "va_rva": "0x5000",
+        "vsize": 1880,
+        "raw_ptr": "0x2a00",
+        "raw_size": 2048,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 4.4059
+      },
+      {
+        "name": ".pdata",
+        "va_rva": "0x6000",
+        "vsize": 660,
+        "raw_ptr": "0x3200",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 3.9377
+      },
+      {
+        "name": ".xdata",
+        "va_rva": "0x7000",
+        "vsize": 524,
+        "raw_ptr": "0x3600",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 2.4623
+      },
+      {
+        "name": ".bss",
+        "va_rva": "0x8000",
+        "vsize": 384,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "RW-",
+        "characteristics": "0xc0000080",
+        "entropy": 0.0
+      },
+      {
+        "name": ".edata",
+        "va_rva": "0x9000",
+        "vsize": 197,
+        "raw_ptr": "0x3a00",
+        "raw_size": 512,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 2.1406
+      },
+      {
+        "name": ".idata",
+        "va_rva": "0xa000",
+        "vsize": 2364,
+        "raw_ptr": "0x3c00",
+        "raw_size": 2560,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 5.9345
+      },
+      {
+        "name": ".tls",
+        "va_rva": "0xb000",
+        "vsize": 16,
+        "raw_ptr": "0x4600",
+        "raw_size": 512,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".vmp0",
+        "va_rva": "0xc000",
+        "vsize": 922807,
+        "raw_ptr": "0x4800",
+        "raw_size": 923136,
+        "perms": "R-X",
+        "characteristics": "0x60000020",
+        "entropy": 5.9034
+      },
+      {
+        "name": ".vmp1",
+        "va_rva": "0xee000",
+        "vsize": 1288,
+        "raw_ptr": "0xe5e00",
+        "raw_size": 1536,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 2.6725
+      },
+      {
+        "name": ".vmp2",
+        "va_rva": "0xef000",
+        "vsize": 252448,
+        "raw_ptr": "0xe6400",
+        "raw_size": 252928,
+        "perms": "R-X",
+        "characteristics": "0x68000060",
+        "entropy": 5.9314
+      },
+      {
+        "name": ".reloc",
+        "va_rva": "0x12d000",
+        "vsize": 704,
+        "raw_ptr": "0x124000",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x42000040",
+        "entropy": 4.1467
+      }
+    ],
+    "pdata_count": 1056,
+    "pdata_total_bytes": 232679,
+    "pdata_by_section": {
+      ".text": 55,
+      ".vmp0": 976,
+      ".vmp2": 25
+    },
+    "import_descriptor_count": 11,
+    "import_dll_count": 10,
+    "import_func_count": 150,
+    "imports": {
+      "KERNEL32.dll": [
+        "DeleteCriticalSection",
+        "EnterCriticalSection",
+        "GetLastError",
+        "InitializeCriticalSection",
+        "LeaveCriticalSection",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "SetUnhandledExceptionFilter",
+        "Sleep",
+        "TlsGetValue",
+        "VirtualProtect",
+        "VirtualQuery",
+        "GetSystemTimeAsFileTime",
+        "CreateEventA",
+        "GetModuleHandleA",
+        "TerminateProcess",
+        "WriteProcessMemory",
+        "VirtualProtect",
+        "VirtualAlloc",
+        "GetSystemInfo",
+        "VirtualFree",
+        "CloseHandle",
+        "Thread32Next",
+        "OpenThread",
+        "GetCurrentThreadId",
+        "GetCurrentProcessId",
+        "Thread32First",
+        "CreateToolhelp32Snapshot",
+        "SuspendThread",
+        "ResumeThread",
+        "Sleep",
+        "SetThreadAffinityMask",
+        "GetProcessAffinityMask",
+        "GetTickCount",
+        "FreeLibrary",
+        "GlobalFree",
+        "FileTimeToSystemTime",
+        "SystemTimeToFileTime",
+        "LoadLibraryA",
+        "HeapAlloc",
+        "HeapFree",
+        "GetProcAddress",
+        "ExitProcess",
+        "MultiByteToWideChar",
+        "WideCharToMultiByte",
+        "LoadResource",
+        "GetSystemDefaultLCID",
+        "GetUserDefaultLCID",
+        "GetThreadLocale",
+        "EnumResourceNamesA",
+        "EnumResourceNamesW",
+        "EnumResourceLanguagesA",
+        "EnumResourceLanguagesW",
+        "EnumResourceTypesA",
+        "EnumResourceTypesW",
+        "FindResourceExW",
+        "FindResourceExA",
+        "CreateFileW",
+        "GetLastError",
+        "LoadLibraryW",
+        "FlushFileBuffers",
+        "RtlLookupFunctionEntry",
+        "RtlUnwindEx",
+        "FlsSetValue",
+        "GetCommandLineA",
+        "GetCPInfo",
+        "GetACP",
+        "GetOEMCP",
+        "IsValidCodePage",
+        "EncodePointer",
+        "DecodePointer",
+        "FlsGetValue",
+        "FlsFree",
+        "SetLastError",
+        "FlsAlloc",
+        "GetCurrentProcess",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "IsDebuggerPresent",
+        "RtlVirtualUnwind",
+        "RtlCaptureContext",
+        "RaiseException",
+        "RtlPcToFileHeader",
+        "GetModuleHandleW",
+        "SetHandleCount",
+        "GetStdHandle",
+        "GetFileType",
+        "GetStartupInfoA",
+        "DeleteCriticalSection",
+        "GetModuleFileNameA",
+        "FreeEnvironmentStringsA",
+        "GetEnvironmentStrings",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "HeapSetInformation",
+        "HeapCreate",
+        "HeapDestroy",
+        "QueryPerformanceCounter",
+        "LCMapStringA",
+        "LCMapStringW",
+        "GetStringTypeA",
+        "GetStringTypeW",
+        "LeaveCriticalSection",
+        "EnterCriticalSection",
+        "GetLocaleInfoA",
+        "HeapSize",
+        "WriteFile",
+        "SetFilePointer",
+        "GetConsoleCP",
+        "GetConsoleMode",
+        "HeapReAlloc",
+        "InitializeCriticalSectionAndSpinCount",
+        "SetStdHandle",
+        "WriteConsoleA",
+        "GetConsoleOutputCP",
+        "WriteConsoleW",
+        "CreateFileA"
+      ],
+      "api-ms-win-crt-convert-l1-1-0.dll": [
+        "strtoul"
+      ],
+      "api-ms-win-crt-environment-l1-1-0.dll": [
+        "__p__environ"
+      ],
+      "api-ms-win-crt-heap-l1-1-0.dll": [
+        "_set_new_mode",
+        "calloc",
+        "free",
+        "malloc"
+      ],
+      "api-ms-win-crt-locale-l1-1-0.dll": [
+        "_configthreadlocale"
+      ],
+      "api-ms-win-crt-math-l1-1-0.dll": [
+        "__setusermatherr"
+      ],
+      "api-ms-win-crt-private-l1-1-0.dll": [
+        "__C_specific_handler",
+        "memcpy"
+      ],
+      "api-ms-win-crt-runtime-l1-1-0.dll": [
+        "__p___argc",
+        "__p___argv",
+        "_cexit",
+        "_configure_narrow_argv",
+        "_crt_atexit",
+        "_exit",
+        "_initialize_narrow_environment",
+        "_set_app_type",
+        "_initterm",
+        "_initterm_e",
+        "_set_invalid_parameter_handler",
+        "abort",
+        "exit",
+        "signal"
+      ],
+      "api-ms-win-crt-stdio-l1-1-0.dll": [
+        "__acrt_iob_func",
+        "__p__commode",
+        "__p__fmode",
+        "__stdio_common_vfprintf",
+        "fflush",
+        "setvbuf"
+      ],
+      "api-ms-win-crt-string-l1-1-0.dll": [
+        "strcmp",
+        "strlen",
+        "strncmp"
+      ]
+    },
+    "export_count": 6,
+    "exports": {
+      "fn_arith_mba": "0x1490",
+      "fn_branch_loop": "0x1520",
+      "fn_call_chain": "0x1800",
+      "fn_helper": "0x17c0",
+      "fn_mem_struct": "0x1700",
+      "fn_switch": "0x15c0"
+    },
+    "tls_callbacks": [
+      "0xf960a",
+      "0x1ae0",
+      "0x1ac0"
+    ],
+    "functions": {
+      "fn_arith_mba": {
+        "rva": "0x1490",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1490",
+            "end": "0x1517",
+            "size": 135,
+            "unwind": "0x706c"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001490",
+            "rva": "0x1490",
+            "bytes": "e9a5d10400",
+            "text": "jmp 0x14004e63a"
+          },
+          {
+            "va": "0x140001495",
+            "rva": "0x1495",
+            "bytes": "c3",
+            "text": "ret"
+          },
+          {
+            "va": "0x140001496",
+            "rva": "0x1496",
+            "bytes": "c3",
+            "text": "ret"
+          },
+          {
+            "va": "0x140001497",
+            "rva": "0x1497",
+            "bytes": "c3",
+            "text": "ret"
+          },
+          {
+            "va": "0x140001498",
+            "rva": "0x1498",
+            "bytes": "2100",
+            "text": "and dword ptr [rax], eax"
+          },
+          {
+            "va": "0x14000149a",
+            "rva": "0x149a",
+            "bytes": "0000",
+            "text": "add byte ptr [rax], al"
+          },
+          {
+            "va": "0x14000149c",
+            "rva": "0x149c",
+            "bytes": "c06b0100",
+            "text": "shr byte ptr [rbx + 1], 0"
+          },
+          {
+            "va": "0x1400014a0",
+            "rva": "0x14a0",
+            "bytes": "ef",
+            "text": "out dx, eax"
+          },
+          {
+            "va": "0x1400014a1",
+            "rva": "0x14a1",
+            "bytes": "6b0100",
+            "text": "imul eax, dword ptr [rcx], 0"
+          },
+          {
+            "va": "0x1400014a4",
+            "rva": "0x14a4",
+            "bytes": "3018",
+            "text": "xor byte ptr [rax], bl"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x4e63a",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x14004e63a",
+              "rva": "0x4e63a",
+              "bytes": "4989d1",
+              "text": "mov r9, rdx"
+            },
+            {
+              "va": "0x14004e63d",
+              "rva": "0x4e63d",
+              "bytes": "410fbfc4",
+              "text": "movsx eax, r12w"
+            },
+            {
+              "va": "0x14004e641",
+              "rva": "0x4e641",
+              "bytes": "4889c8",
+              "text": "mov rax, rcx"
+            },
+            {
+              "va": "0x14004e644",
+              "rva": "0x4e644",
+              "bytes": "410fabf2",
+              "text": "bts r10d, esi"
+            },
+            {
+              "va": "0x14004e648",
+              "rva": "0x4e648",
+              "bytes": "660fa4daa4",
+              "text": "shld dx, bx, 0xa4"
+            },
+            {
+              "va": "0x14004e64d",
+              "rva": "0x4e64d",
+              "bytes": "41c0d296",
+              "text": "rcl r10b, 0x96"
+            },
+            {
+              "va": "0x14004e651",
+              "rva": "0x4e651",
+              "bytes": "4889ca",
+              "text": "mov rdx, rcx"
+            },
+            {
+              "va": "0x14004e654",
+              "rva": "0x4e654",
+              "bytes": "6641ba9438",
+              "text": "mov r10w, 0x3894"
+            },
+            {
+              "va": "0x14004e659",
+              "rva": "0x4e659",
+              "bytes": "84cc",
+              "text": "test ah, cl"
+            },
+            {
+              "va": "0x14004e65b",
+              "rva": "0x4e65b",
+              "bytes": "f8",
+              "text": "clc"
+            }
+          ]
+        }
+      },
+      "fn_branch_loop": {
+        "rva": "0x1520",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1520",
+            "end": "0x15b6",
+            "size": 150,
+            "unwind": "0x7070"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001520",
+            "rva": "0x1520",
+            "bytes": "e93ccc0400",
+            "text": "jmp 0x14004e161"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x4e161",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x14004e161",
+              "rva": "0x4e161",
+              "bytes": "85d2",
+              "text": "test edx, edx"
+            },
+            {
+              "va": "0x14004e163",
+              "rva": "0x4e163",
+              "bytes": "e900000000",
+              "text": "jmp 0x14004e168"
+            },
+            {
+              "va": "0x14004e168",
+              "rva": "0x4e168",
+              "bytes": "0f84fe000000",
+              "text": "je 0x14004e26c"
+            },
+            {
+              "va": "0x14004e16e",
+              "rva": "0x4e16e",
+              "bytes": "69d293010001",
+              "text": "imul edx, edx, 0x1000193"
+            },
+            {
+              "va": "0x14004e174",
+              "rva": "0x4e174",
+              "bytes": "4189c8",
+              "text": "mov r8d, ecx"
+            },
+            {
+              "va": "0x14004e177",
+              "rva": "0x4e177",
+              "bytes": "4d0fb3f9",
+              "text": "btr r9, r15"
+            },
+            {
+              "va": "0x14004e17b",
+              "rva": "0x4e17b",
+              "bytes": "4531d2",
+              "text": "xor r10d, r10d"
+            },
+            {
+              "va": "0x14004e17e",
+              "rva": "0x4e17e",
+              "bytes": "450fbfcf",
+              "text": "movsx r9d, r15w"
+            },
+            {
+              "va": "0x14004e182",
+              "rva": "0x4e182",
+              "bytes": "4d63ca",
+              "text": "movsxd r9, r10d"
+            },
+            {
+              "va": "0x14004e185",
+              "rva": "0x4e185",
+              "bytes": "66410fc9",
+              "text": "bswap r9w"
+            }
+          ]
+        }
+      },
+      "fn_switch": {
+        "rva": "0x15c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x15c0",
+            "end": "0x16f8",
+            "size": 312,
+            "unwind": "0x7074"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x1400015c0",
+            "rva": "0x15c0",
+            "bytes": "e9150c0500",
+            "text": "jmp 0x1400521da"
+          },
+          {
+            "va": "0x1400015c5",
+            "rva": "0x15c5",
+            "bytes": "084b0c",
+            "text": "or byte ptr [rbx + 0xc], cl"
+          },
+          {
+            "va": "0x1400015c8",
+            "rva": "0x15c8",
+            "bytes": "2100",
+            "text": "and dword ptr [rax], eax"
+          },
+          {
+            "va": "0x1400015ca",
+            "rva": "0x15ca",
+            "bytes": "0200",
+            "text": "add al, byte ptr [rax]"
+          },
+          {
+            "va": "0x1400015cc",
+            "rva": "0x15cc",
+            "bytes": "00640e00",
+            "text": "add byte ptr [rsi + rcx], ah"
+          },
+          {
+            "va": "0x1400015d0",
+            "rva": "0x15d0",
+            "bytes": "305e01",
+            "text": "xor byte ptr [rsi + 1], bl"
+          },
+          {
+            "va": "0x1400015d3",
+            "rva": "0x15d3",
+            "bytes": "00c9",
+            "text": "add cl, cl"
+          },
+          {
+            "va": "0x1400015d5",
+            "rva": "0x15d5",
+            "bytes": "5e",
+            "text": "pop rsi"
+          },
+          {
+            "va": "0x1400015d6",
+            "rva": "0x15d6",
+            "bytes": "0100",
+            "text": "add dword ptr [rax], eax"
+          },
+          {
+            "va": "0x1400015d8",
+            "rva": "0x15d8",
+            "bytes": "d8ce",
+            "text": "fmul st(6)"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x521da",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x1400521da",
+              "rva": "0x521da",
+              "bytes": "83f907",
+              "text": "cmp ecx, 7"
+            },
+            {
+              "va": "0x1400521dd",
+              "rva": "0x521dd",
+              "bytes": "4c0fb7cb",
+              "text": "movzx r9, bx"
+            },
+            {
+              "va": "0x1400521e1",
+              "rva": "0x521e1",
+              "bytes": "4189d1",
+              "text": "mov r9d, edx"
+            },
+            {
+              "va": "0x1400521e4",
+              "rva": "0x521e4",
+              "bytes": "e900000000",
+              "text": "jmp 0x1400521e9"
+            },
+            {
+              "va": "0x1400521e9",
+              "rva": "0x521e9",
+              "bytes": "0f87f1010000",
+              "text": "ja 0x1400523e0"
+            },
+            {
+              "va": "0x1400521ef",
+              "rva": "0x521ef",
+              "bytes": "488d150a2efbff",
+              "text": "lea rdx, [rip - 0x4d1f6]"
+            },
+            {
+              "va": "0x1400521f6",
+              "rva": "0x521f6",
+              "bytes": "8ae6",
+              "text": "mov ah, dh"
+            },
+            {
+              "va": "0x1400521f8",
+              "rva": "0x521f8",
+              "bytes": "89c8",
+              "text": "mov eax, ecx"
+            },
+            {
+              "va": "0x1400521fa",
+              "rva": "0x521fa",
+              "bytes": "f8",
+              "text": "clc"
+            },
+            {
+              "va": "0x1400521fb",
+              "rva": "0x521fb",
+              "bytes": "486384828c980000",
+              "text": "movsxd rax, dword ptr [rdx + rax*4 + 0x988c]"
+            }
+          ]
+        }
+      },
+      "fn_mem_struct": {
+        "rva": "0x1700",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1700",
+            "end": "0x17bb",
+            "size": 187,
+            "unwind": "0x7078"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001700",
+            "rva": "0x1700",
+            "bytes": "e9f60c0500",
+            "text": "jmp 0x1400523fb"
+          },
+          {
+            "va": "0x140001705",
+            "rva": "0x1705",
+            "bytes": "9b",
+            "text": "wait"
+          },
+          {
+            "va": "0x140001706",
+            "rva": "0x1706",
+            "bytes": "b8e4480510",
+            "text": "mov eax, 0x100548e4"
+          },
+          {
+            "va": "0x14000170b",
+            "rva": "0x170b",
+            "bytes": "9b",
+            "text": "wait"
+          },
+          {
+            "va": "0x14000170c",
+            "rva": "0x170c",
+            "bytes": "20e4",
+            "text": "and ah, ah"
+          },
+          {
+            "va": "0x14000170e",
+            "rva": "0x170e",
+            "bytes": "90",
+            "text": "nop"
+          },
+          {
+            "va": "0x14000170f",
+            "rva": "0x170f",
+            "bytes": "05409b80e4",
+            "text": "add eax, 0xe4809b40"
+          },
+          {
+            "va": "0x140001714",
+            "rva": "0x1714",
+            "bytes": "98",
+            "text": "cwde"
+          },
+          {
+            "va": "0x140001715",
+            "rva": "0x1715",
+            "bytes": "05389b60e4",
+            "text": "add eax, 0xe4609b38"
+          },
+          {
+            "va": "0x14000171a",
+            "rva": "0x171a",
+            "bytes": "a805",
+            "text": "test al, 5"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x523fb",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x1400523fb",
+              "rva": "0x523fb",
+              "bytes": "4155",
+              "text": "push r13"
+            },
+            {
+              "va": "0x1400523fd",
+              "rva": "0x523fd",
+              "bytes": "41d2eb",
+              "text": "shr r11b, cl"
+            },
+            {
+              "va": "0x140052400",
+              "rva": "0x52400",
+              "bytes": "6641c1cb9b",
+              "text": "ror r11w, 0x9b"
+            },
+            {
+              "va": "0x140052405",
+              "rva": "0x52405",
+              "bytes": "4154",
+              "text": "push r12"
+            },
+            {
+              "va": "0x140052407",
+              "rva": "0x52407",
+              "bytes": "490fabdb",
+              "text": "bts r11, rbx"
+            },
+            {
+              "va": "0x14005240b",
+              "rva": "0x5240b",
+              "bytes": "55",
+              "text": "push rbp"
+            },
+            {
+              "va": "0x14005240c",
+              "rva": "0x5240c",
+              "bytes": "49c1db1a",
+              "text": "rcr r11, 0x1a"
+            },
+            {
+              "va": "0x140052410",
+              "rva": "0x52410",
+              "bytes": "4d0fbdd8",
+              "text": "bsr r11, r8"
+            },
+            {
+              "va": "0x140052414",
+              "rva": "0x52414",
+              "bytes": "57",
+              "text": "push rdi"
+            },
+            {
+              "va": "0x140052415",
+              "rva": "0x52415",
+              "bytes": "410fabc3",
+              "text": "bts r11d, eax"
+            }
+          ]
+        }
+      },
+      "fn_helper": {
+        "rva": "0x17c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x17c0",
+            "end": "0x17f2",
+            "size": 50,
+            "unwind": "0x7088"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x1400017c0",
+            "rva": "0x17c0",
+            "bytes": "48b81ddd6c4f91f44525",
+            "text": "movabs rax, 0x2545f4914f6cdd1d"
+          },
+          {
+            "va": "0x1400017ca",
+            "rva": "0x17ca",
+            "bytes": "4989d0",
+            "text": "mov r8, rdx"
+          },
+          {
+            "va": "0x1400017cd",
+            "rva": "0x17cd",
+            "bytes": "48ba950a2227b7c17c51",
+            "text": "movabs rdx, 0x517cc1b727220a95"
+          },
+          {
+            "va": "0x1400017d7",
+            "rva": "0x17d7",
+            "bytes": "490fafc0",
+            "text": "imul rax, r8"
+          },
+          {
+            "va": "0x1400017db",
+            "rva": "0x17db",
+            "bytes": "4831ca",
+            "text": "xor rdx, rcx"
+          },
+          {
+            "va": "0x1400017de",
+            "rva": "0x17de",
+            "bytes": "4801c2",
+            "text": "add rdx, rax"
+          },
+          {
+            "va": "0x1400017e1",
+            "rva": "0x17e1",
+            "bytes": "4889c8",
+            "text": "mov rax, rcx"
+          },
+          {
+            "va": "0x1400017e4",
+            "rva": "0x17e4",
+            "bytes": "4c21c0",
+            "text": "and rax, r8"
+          },
+          {
+            "va": "0x1400017e7",
+            "rva": "0x17e7",
+            "bytes": "4831d0",
+            "text": "xor rax, rdx"
+          },
+          {
+            "va": "0x1400017ea",
+            "rva": "0x17ea",
+            "bytes": "48c1ea1b",
+            "text": "shr rdx, 0x1b"
+          }
+        ],
+        "immediate_redirect": null
+      },
+      "fn_call_chain": {
+        "rva": "0x1800",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1800",
+            "end": "0x183e",
+            "size": 62,
+            "unwind": "0x708c"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001800",
+            "rva": "0x1800",
+            "bytes": "e93efa0400",
+            "text": "jmp 0x140051243"
+          },
+          {
+            "va": "0x140001805",
+            "rva": "0x1805",
+            "bytes": "39fb",
+            "text": "cmp ebx, edi"
+          },
+          {
+            "va": "0x140001807",
+            "rva": "0x1807",
+            "bytes": "7022",
+            "text": "jo 0x14000182b"
+          },
+          {
+            "va": "0x140001809",
+            "rva": "0x1809",
+            "bytes": "0593190200",
+            "text": "add eax, 0x21993"
+          },
+          {
+            "va": "0x14000180e",
+            "rva": "0x180e",
+            "bytes": "0000",
+            "text": "add byte ptr [rax], al"
+          },
+          {
+            "va": "0x140001810",
+            "rva": "0x1810",
+            "bytes": "b064",
+            "text": "mov al, 0x64"
+          },
+          {
+            "va": "0x140001812",
+            "rva": "0x1812",
+            "bytes": "0800",
+            "text": "or byte ptr [rax], al"
+          },
+          {
+            "va": "0x140001814",
+            "rva": "0x1814",
+            "bytes": "0000",
+            "text": "add byte ptr [rax], al"
+          },
+          {
+            "va": "0x140001816",
+            "rva": "0x1816",
+            "bytes": "0000",
+            "text": "add byte ptr [rax], al"
+          },
+          {
+            "va": "0x140001818",
+            "rva": "0x1818",
+            "bytes": "0000",
+            "text": "add byte ptr [rax], al"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x51243",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x140051243",
+              "rva": "0x51243",
+              "bytes": "4883ec28",
+              "text": "sub rsp, 0x28"
+            },
+            {
+              "va": "0x140051247",
+              "rva": "0x51247",
+              "bytes": "4989d2",
+              "text": "mov r10, rdx"
+            },
+            {
+              "va": "0x14005124a",
+              "rva": "0x5124a",
+              "bytes": "48baf0debc9a78563412",
+              "text": "movabs rdx, 0x123456789abcdef0"
+            },
+            {
+              "va": "0x140051254",
+              "rva": "0x51254",
+              "bytes": "4c31d2",
+              "text": "xor rdx, r10"
+            },
+            {
+              "va": "0x140051257",
+              "rva": "0x51257",
+              "bytes": "e86405fbff",
+              "text": "call 0x1400017c0"
+            },
+            {
+              "va": "0x14005125c",
+              "rva": "0x5125c",
+              "bytes": "4889ca",
+              "text": "mov rdx, rcx"
+            },
+            {
+              "va": "0x14005125f",
+              "rva": "0x5125f",
+              "bytes": "4989c1",
+              "text": "mov r9, rax"
+            },
+            {
+              "va": "0x140051262",
+              "rva": "0x51262",
+              "bytes": "66443bca",
+              "text": "cmp r9w, dx"
+            },
+            {
+              "va": "0x140051266",
+              "rva": "0x51266",
+              "bytes": "f9",
+              "text": "stc"
+            },
+            {
+              "va": "0x140051267",
+              "rva": "0x51267",
+              "bytes": "f8",
+              "text": "clc"
+            }
+          ]
+        }
+      },
+      "main": {
+        "rva": "0x2fd0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x2fd0",
+            "end": "0x3227",
+            "size": 599,
+            "unwind": "0x70ac"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140002fd0",
+            "rva": "0x2fd0",
+            "bytes": "4156",
+            "text": "push r14"
+          },
+          {
+            "va": "0x140002fd2",
+            "rva": "0x2fd2",
+            "bytes": "55",
+            "text": "push rbp"
+          },
+          {
+            "va": "0x140002fd3",
+            "rva": "0x2fd3",
+            "bytes": "57",
+            "text": "push rdi"
+          },
+          {
+            "va": "0x140002fd4",
+            "rva": "0x2fd4",
+            "bytes": "56",
+            "text": "push rsi"
+          },
+          {
+            "va": "0x140002fd5",
+            "rva": "0x2fd5",
+            "bytes": "53",
+            "text": "push rbx"
+          },
+          {
+            "va": "0x140002fd6",
+            "rva": "0x2fd6",
+            "bytes": "4883ec70",
+            "text": "sub rsp, 0x70"
+          },
+          {
+            "va": "0x140002fda",
+            "rva": "0x2fda",
+            "bytes": "89cb",
+            "text": "mov ebx, ecx"
+          },
+          {
+            "va": "0x140002fdc",
+            "rva": "0x2fdc",
+            "bytes": "4889d7",
+            "text": "mov rdi, rdx"
+          },
+          {
+            "va": "0x140002fdf",
+            "rva": "0x2fdf",
+            "bytes": "e8aceaffff",
+            "text": "call 0x140001a90"
+          },
+          {
+            "va": "0x140002fe4",
+            "rva": "0x2fe4",
+            "bytes": "488d442448",
+            "text": "lea rax, [rsp + 0x48]"
+          }
+        ],
+        "immediate_redirect": null
+      }
+    }
+  },
+  {
+    "file": "case0_virt.exe",
+    "path": "F:\\0-\u5de5\u5177\u96c6\\vmp\u7814\u7a76\\samples\\case0_micro\\case0_virt.exe",
+    "file_size": 1214976,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x11e725",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "va_rva": "0x1000",
+        "vsize": 8768,
+        "raw_ptr": "0x400",
+        "raw_size": 9216,
+        "perms": "R-X",
+        "characteristics": "0x60000020",
+        "entropy": 5.9753
+      },
+      {
+        "name": ".data",
+        "va_rva": "0x4000",
+        "vsize": 160,
+        "raw_ptr": "0x2800",
+        "raw_size": 512,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.5817
+      },
+      {
+        "name": ".rdata",
+        "va_rva": "0x5000",
+        "vsize": 1880,
+        "raw_ptr": "0x2a00",
+        "raw_size": 2048,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 4.3549
+      },
+      {
+        "name": ".pdata",
+        "va_rva": "0x6000",
+        "vsize": 660,
+        "raw_ptr": "0x3200",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 3.8077
+      },
+      {
+        "name": ".xdata",
+        "va_rva": "0x7000",
+        "vsize": 524,
+        "raw_ptr": "0x3600",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 2.4623
+      },
+      {
+        "name": ".bss",
+        "va_rva": "0x8000",
+        "vsize": 384,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "RW-",
+        "characteristics": "0xc0000080",
+        "entropy": 0.0
+      },
+      {
+        "name": ".edata",
+        "va_rva": "0x9000",
+        "vsize": 197,
+        "raw_ptr": "0x3a00",
+        "raw_size": 512,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 2.1406
+      },
+      {
+        "name": ".idata",
+        "va_rva": "0xa000",
+        "vsize": 2364,
+        "raw_ptr": "0x3c00",
+        "raw_size": 2560,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 5.8147
+      },
+      {
+        "name": ".tls",
+        "va_rva": "0xb000",
+        "vsize": 16,
+        "raw_ptr": "0x4600",
+        "raw_size": 512,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".vmp0",
+        "va_rva": "0xc000",
+        "vsize": 939629,
+        "raw_ptr": "0x4800",
+        "raw_size": 940032,
+        "perms": "R-X",
+        "characteristics": "0x60000020",
+        "entropy": 5.7476
+      },
+      {
+        "name": ".vmp1",
+        "va_rva": "0xf2000",
+        "vsize": 1288,
+        "raw_ptr": "0xea000",
+        "raw_size": 1536,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 2.6884
+      },
+      {
+        "name": ".vmp2",
+        "va_rva": "0xf3000",
+        "vsize": 253472,
+        "raw_ptr": "0xea600",
+        "raw_size": 253952,
+        "perms": "R-X",
+        "characteristics": "0x68000060",
+        "entropy": 5.806
+      },
+      {
+        "name": ".reloc",
+        "va_rva": "0x131000",
+        "vsize": 704,
+        "raw_ptr": "0x128600",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x42000040",
+        "entropy": 4.1489
+      }
+    ],
+    "pdata_count": 1056,
+    "pdata_total_bytes": 233279,
+    "pdata_by_section": {
+      ".text": 55,
+      ".vmp0": 976,
+      ".vmp2": 25
+    },
+    "import_descriptor_count": 11,
+    "import_dll_count": 10,
+    "import_func_count": 150,
+    "imports": {
+      "KERNEL32.dll": [
+        "DeleteCriticalSection",
+        "EnterCriticalSection",
+        "GetLastError",
+        "InitializeCriticalSection",
+        "LeaveCriticalSection",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "SetUnhandledExceptionFilter",
+        "Sleep",
+        "TlsGetValue",
+        "VirtualProtect",
+        "VirtualQuery",
+        "GetSystemTimeAsFileTime",
+        "CreateEventA",
+        "GetModuleHandleA",
+        "TerminateProcess",
+        "WriteProcessMemory",
+        "VirtualProtect",
+        "VirtualAlloc",
+        "GetSystemInfo",
+        "VirtualFree",
+        "CloseHandle",
+        "Thread32Next",
+        "OpenThread",
+        "GetCurrentThreadId",
+        "GetCurrentProcessId",
+        "Thread32First",
+        "CreateToolhelp32Snapshot",
+        "SuspendThread",
+        "ResumeThread",
+        "Sleep",
+        "SetThreadAffinityMask",
+        "GetProcessAffinityMask",
+        "GetTickCount",
+        "FreeLibrary",
+        "GlobalFree",
+        "FileTimeToSystemTime",
+        "SystemTimeToFileTime",
+        "LoadLibraryA",
+        "HeapAlloc",
+        "HeapFree",
+        "GetProcAddress",
+        "ExitProcess",
+        "MultiByteToWideChar",
+        "WideCharToMultiByte",
+        "LoadResource",
+        "GetSystemDefaultLCID",
+        "GetUserDefaultLCID",
+        "GetThreadLocale",
+        "EnumResourceNamesA",
+        "EnumResourceNamesW",
+        "EnumResourceLanguagesA",
+        "EnumResourceLanguagesW",
+        "EnumResourceTypesA",
+        "EnumResourceTypesW",
+        "FindResourceExW",
+        "FindResourceExA",
+        "CreateFileW",
+        "GetLastError",
+        "LoadLibraryW",
+        "FlushFileBuffers",
+        "RtlLookupFunctionEntry",
+        "RtlUnwindEx",
+        "FlsSetValue",
+        "GetCommandLineA",
+        "GetCPInfo",
+        "GetACP",
+        "GetOEMCP",
+        "IsValidCodePage",
+        "EncodePointer",
+        "DecodePointer",
+        "FlsGetValue",
+        "FlsFree",
+        "SetLastError",
+        "FlsAlloc",
+        "GetCurrentProcess",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "IsDebuggerPresent",
+        "RtlVirtualUnwind",
+        "RtlCaptureContext",
+        "RaiseException",
+        "RtlPcToFileHeader",
+        "GetModuleHandleW",
+        "SetHandleCount",
+        "GetStdHandle",
+        "GetFileType",
+        "GetStartupInfoA",
+        "DeleteCriticalSection",
+        "GetModuleFileNameA",
+        "FreeEnvironmentStringsA",
+        "GetEnvironmentStrings",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "HeapSetInformation",
+        "HeapCreate",
+        "HeapDestroy",
+        "QueryPerformanceCounter",
+        "LCMapStringA",
+        "LCMapStringW",
+        "GetStringTypeA",
+        "GetStringTypeW",
+        "LeaveCriticalSection",
+        "EnterCriticalSection",
+        "GetLocaleInfoA",
+        "HeapSize",
+        "WriteFile",
+        "SetFilePointer",
+        "GetConsoleCP",
+        "GetConsoleMode",
+        "HeapReAlloc",
+        "InitializeCriticalSectionAndSpinCount",
+        "SetStdHandle",
+        "WriteConsoleA",
+        "GetConsoleOutputCP",
+        "WriteConsoleW",
+        "CreateFileA"
+      ],
+      "api-ms-win-crt-convert-l1-1-0.dll": [
+        "strtoul"
+      ],
+      "api-ms-win-crt-environment-l1-1-0.dll": [
+        "__p__environ"
+      ],
+      "api-ms-win-crt-heap-l1-1-0.dll": [
+        "_set_new_mode",
+        "calloc",
+        "free",
+        "malloc"
+      ],
+      "api-ms-win-crt-locale-l1-1-0.dll": [
+        "_configthreadlocale"
+      ],
+      "api-ms-win-crt-math-l1-1-0.dll": [
+        "__setusermatherr"
+      ],
+      "api-ms-win-crt-private-l1-1-0.dll": [
+        "__C_specific_handler",
+        "memcpy"
+      ],
+      "api-ms-win-crt-runtime-l1-1-0.dll": [
+        "__p___argc",
+        "__p___argv",
+        "_cexit",
+        "_configure_narrow_argv",
+        "_crt_atexit",
+        "_exit",
+        "_initialize_narrow_environment",
+        "_set_app_type",
+        "_initterm",
+        "_initterm_e",
+        "_set_invalid_parameter_handler",
+        "abort",
+        "exit",
+        "signal"
+      ],
+      "api-ms-win-crt-stdio-l1-1-0.dll": [
+        "__acrt_iob_func",
+        "__p__commode",
+        "__p__fmode",
+        "__stdio_common_vfprintf",
+        "fflush",
+        "setvbuf"
+      ],
+      "api-ms-win-crt-string-l1-1-0.dll": [
+        "strcmp",
+        "strlen",
+        "strncmp"
+      ]
+    },
+    "export_count": 6,
+    "exports": {
+      "fn_arith_mba": "0x1490",
+      "fn_branch_loop": "0x1520",
+      "fn_call_chain": "0x1800",
+      "fn_helper": "0x17c0",
+      "fn_mem_struct": "0x1700",
+      "fn_switch": "0x15c0"
+    },
+    "tls_callbacks": [
+      "0x1109de",
+      "0x1ae0",
+      "0x1ac0"
+    ],
+    "functions": {
+      "fn_arith_mba": {
+        "rva": "0x1490",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1490",
+            "end": "0x1517",
+            "size": 135,
+            "unwind": "0x706c"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001490",
+            "rva": "0x1490",
+            "bytes": "e9ee4c0100",
+            "text": "jmp 0x140016183"
+          },
+          {
+            "va": "0x140001495",
+            "rva": "0x1495",
+            "bytes": "1868a5",
+            "text": "sbb byte ptr [rax - 0x5b], ch"
+          },
+          {
+            "va": "0x140001498",
+            "rva": "0x1498",
+            "bytes": "b81850a5b0",
+            "text": "mov eax, 0xb0a55018"
+          },
+          {
+            "va": "0x14000149d",
+            "rva": "0x149d",
+            "bytes": "1898a5281860",
+            "text": "sbb byte ptr [rax + 0x601828a5], bl"
+          },
+          {
+            "va": "0x1400014a3",
+            "rva": "0x14a3",
+            "bytes": "a5",
+            "text": "movsd dword ptr [rdi], dword ptr [rsi]"
+          },
+          {
+            "va": "0x1400014a4",
+            "rva": "0x14a4",
+            "bytes": "2018",
+            "text": "and byte ptr [rax], bl"
+          },
+          {
+            "va": "0x1400014a6",
+            "rva": "0x14a6",
+            "bytes": "38a5401878a5",
+            "text": "cmp byte ptr [rbp - 0x5a87e7c0], ah"
+          },
+          {
+            "va": "0x1400014ac",
+            "rva": "0x14ac",
+            "bytes": "1018",
+            "text": "adc byte ptr [rax], bl"
+          },
+          {
+            "va": "0x1400014ae",
+            "rva": "0x14ae",
+            "bytes": "88a5a81848a5",
+            "text": "mov byte ptr [rbp - 0x5ab7e758], ah"
+          },
+          {
+            "va": "0x1400014b4",
+            "rva": "0x14b4",
+            "bytes": "a018300b0b15014001",
+            "text": "movabs al, byte ptr [0x14001150b0b3018]"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x16183",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x140016183",
+              "rva": "0x16183",
+              "bytes": "680cb44af3",
+              "text": "push -0xcb54bf4"
+            },
+            {
+              "va": "0x140016188",
+              "rva": "0x16188",
+              "bytes": "e83d490300",
+              "text": "call 0x14004aaca"
+            },
+            {
+              "va": "0x14001618d",
+              "rva": "0x1618d",
+              "bytes": "9b",
+              "text": "wait"
+            },
+            {
+              "va": "0x14001618e",
+              "rva": "0x1618e",
+              "bytes": "99",
+              "text": "cdq"
+            },
+            {
+              "va": "0x14001618f",
+              "rva": "0x1618f",
+              "bytes": "bc2acfc6cc",
+              "text": "mov esp, 0xccc6cf2a"
+            },
+            {
+              "va": "0x140016194",
+              "rva": "0x16194",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x140016195",
+              "rva": "0x16195",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x140016196",
+              "rva": "0x16196",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x140016197",
+              "rva": "0x16197",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x140016198",
+              "rva": "0x16198",
+              "bytes": "cc",
+              "text": "int3"
+            }
+          ]
+        }
+      },
+      "fn_branch_loop": {
+        "rva": "0x1520",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1520",
+            "end": "0x15b6",
+            "size": 150,
+            "unwind": "0x7070"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001520",
+            "rva": "0x1520",
+            "bytes": "e9e3000100",
+            "text": "jmp 0x140011608"
+          },
+          {
+            "va": "0x140001525",
+            "rva": "0x1525",
+            "bytes": "f3c3",
+            "text": "repz ret"
+          },
+          {
+            "va": "0x140001527",
+            "rva": "0x1527",
+            "bytes": "c3",
+            "text": "ret"
+          },
+          {
+            "va": "0x140001528",
+            "rva": "0x1528",
+            "bytes": "210502000574",
+            "text": "and dword ptr [rip + 0x74050002], eax"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x11608",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x140011608",
+              "rva": "0x11608",
+              "bytes": "6850624e73",
+              "text": "push 0x734e6250"
+            },
+            {
+              "va": "0x14001160d",
+              "rva": "0x1160d",
+              "bytes": "e8b8940300",
+              "text": "call 0x14004aaca"
+            },
+            {
+              "va": "0x140011612",
+              "rva": "0x11612",
+              "bytes": "6806ce4ef3",
+              "text": "push -0xcb131fa"
+            },
+            {
+              "va": "0x140011617",
+              "rva": "0x11617",
+              "bytes": "e8ae940300",
+              "text": "call 0x14004aaca"
+            },
+            {
+              "va": "0x14001161c",
+              "rva": "0x1161c",
+              "bytes": "ee",
+              "text": "out dx, al"
+            },
+            {
+              "va": "0x14001161d",
+              "rva": "0x1161d",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001161e",
+              "rva": "0x1161e",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001161f",
+              "rva": "0x1161f",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x140011620",
+              "rva": "0x11620",
+              "bytes": "e9af090100",
+              "text": "jmp 0x140021fd4"
+            },
+            {
+              "va": "0x140011625",
+              "rva": "0x11625",
+              "bytes": "1868a5",
+              "text": "sbb byte ptr [rax - 0x5b], ch"
+            }
+          ]
+        }
+      },
+      "fn_switch": {
+        "rva": "0x15c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x15c0",
+            "end": "0x16f8",
+            "size": 312,
+            "unwind": "0x7074"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x1400015c0",
+            "rva": "0x15c0",
+            "bytes": "e903e50100",
+            "text": "jmp 0x14001fac8"
+          },
+          {
+            "va": "0x1400015c5",
+            "rva": "0x15c5",
+            "bytes": "52",
+            "text": "push rdx"
+          },
+          {
+            "va": "0x1400015c6",
+            "rva": "0x15c6",
+            "bytes": "92",
+            "text": "xchg edx, eax"
+          },
+          {
+            "va": "0x1400015c7",
+            "rva": "0x15c7",
+            "bytes": "dc88e52f6ff0",
+            "text": "fmul qword ptr [rax - 0xf90d01b]"
+          },
+          {
+            "va": "0x1400015cd",
+            "rva": "0x15cd",
+            "bytes": "f5",
+            "text": "cmc"
+          },
+          {
+            "va": "0x1400015ce",
+            "rva": "0x15ce",
+            "bytes": "ad",
+            "text": "lodsd eax, dword ptr [rsi]"
+          },
+          {
+            "va": "0x1400015cf",
+            "rva": "0x15cf",
+            "bytes": "e048",
+            "text": "loopne 0x140001619"
+          },
+          {
+            "va": "0x1400015d1",
+            "rva": "0x15d1",
+            "bytes": "68cbb34df3",
+            "text": "push -0xcb24c35"
+          },
+          {
+            "va": "0x1400015d6",
+            "rva": "0x15d6",
+            "bytes": "e8ef940400",
+            "text": "call 0x14004aaca"
+          },
+          {
+            "va": "0x1400015db",
+            "rva": "0x15db",
+            "bytes": "99",
+            "text": "cdq"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x1fac8",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x14001fac8",
+              "rva": "0x1fac8",
+              "bytes": "6813cc4ef3",
+              "text": "push -0xcb133ed"
+            },
+            {
+              "va": "0x14001facd",
+              "rva": "0x1facd",
+              "bytes": "e8f8af0200",
+              "text": "call 0x14004aaca"
+            },
+            {
+              "va": "0x14001fad2",
+              "rva": "0x1fad2",
+              "bytes": "bbcccccccc",
+              "text": "mov ebx, 0xcccccccc"
+            },
+            {
+              "va": "0x14001fad7",
+              "rva": "0x1fad7",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001fad8",
+              "rva": "0x1fad8",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001fad9",
+              "rva": "0x1fad9",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001fada",
+              "rva": "0x1fada",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001fadb",
+              "rva": "0x1fadb",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001fadc",
+              "rva": "0x1fadc",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001fadd",
+              "rva": "0x1fadd",
+              "bytes": "cc",
+              "text": "int3"
+            }
+          ]
+        }
+      },
+      "fn_mem_struct": {
+        "rva": "0x1700",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1700",
+            "end": "0x17bb",
+            "size": 187,
+            "unwind": "0x7078"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001700",
+            "rva": "0x1700",
+            "bytes": "e920fc0000",
+            "text": "jmp 0x140011325"
+          },
+          {
+            "va": "0x140001705",
+            "rva": "0x1705",
+            "bytes": "1860a5",
+            "text": "sbb byte ptr [rax - 0x5b], ah"
+          },
+          {
+            "va": "0x140001708",
+            "rva": "0x1708",
+            "bytes": "a818",
+            "text": "test al, 0x18"
+          },
+          {
+            "va": "0x14000170a",
+            "rva": "0x170a",
+            "bytes": "48a5",
+            "text": "movsq qword ptr [rdi], qword ptr [rsi]"
+          },
+          {
+            "va": "0x14000170c",
+            "rva": "0x170c",
+            "bytes": "98",
+            "text": "cwde"
+          },
+          {
+            "va": "0x14000170d",
+            "rva": "0x170d",
+            "bytes": "1890a5381888",
+            "text": "sbb byte ptr [rax - 0x77e7c75b], dl"
+          },
+          {
+            "va": "0x140001713",
+            "rva": "0x1713",
+            "bytes": "a5",
+            "text": "movsd dword ptr [rdi], dword ptr [rsi]"
+          },
+          {
+            "va": "0x140001714",
+            "rva": "0x1714",
+            "bytes": "b018",
+            "text": "mov al, 0x18"
+          },
+          {
+            "va": "0x140001716",
+            "rva": "0x1716",
+            "bytes": "68a5301850",
+            "text": "push 0x501830a5"
+          },
+          {
+            "va": "0x14000171b",
+            "rva": "0x171b",
+            "bytes": "a5",
+            "text": "movsd dword ptr [rdi], dword ptr [rsi]"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x11325",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x140011325",
+              "rva": "0x11325",
+              "bytes": "686e6e4e73",
+              "text": "push 0x734e6e6e"
+            },
+            {
+              "va": "0x14001132a",
+              "rva": "0x1132a",
+              "bytes": "e89b970300",
+              "text": "call 0x14004aaca"
+            },
+            {
+              "va": "0x14001132f",
+              "rva": "0x1132f",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x140011330",
+              "rva": "0x11330",
+              "bytes": "4883ec38",
+              "text": "sub rsp, 0x38"
+            },
+            {
+              "va": "0x140011334",
+              "rva": "0x11334",
+              "bytes": "488b442460",
+              "text": "mov rax, qword ptr [rsp + 0x60]"
+            },
+            {
+              "va": "0x140011339",
+              "rva": "0x11339",
+              "bytes": "4889442428",
+              "text": "mov qword ptr [rsp + 0x28], rax"
+            },
+            {
+              "va": "0x14001133e",
+              "rva": "0x1133e",
+              "bytes": "44894c2420",
+              "text": "mov dword ptr [rsp + 0x20], r9d"
+            },
+            {
+              "va": "0x140011343",
+              "rva": "0x11343",
+              "bytes": "4d8bc8",
+              "text": "mov r9, r8"
+            },
+            {
+              "va": "0x140011346",
+              "rva": "0x11346",
+              "bytes": "448bc2",
+              "text": "mov r8d, edx"
+            },
+            {
+              "va": "0x140011349",
+              "rva": "0x11349",
+              "bytes": "488bd1",
+              "text": "mov rdx, rcx"
+            }
+          ]
+        }
+      },
+      "fn_helper": {
+        "rva": "0x17c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x17c0",
+            "end": "0x17f2",
+            "size": 50,
+            "unwind": "0x7088"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x1400017c0",
+            "rva": "0x17c0",
+            "bytes": "48b81ddd6c4f91f44525",
+            "text": "movabs rax, 0x2545f4914f6cdd1d"
+          },
+          {
+            "va": "0x1400017ca",
+            "rva": "0x17ca",
+            "bytes": "4989d0",
+            "text": "mov r8, rdx"
+          },
+          {
+            "va": "0x1400017cd",
+            "rva": "0x17cd",
+            "bytes": "48ba950a2227b7c17c51",
+            "text": "movabs rdx, 0x517cc1b727220a95"
+          },
+          {
+            "va": "0x1400017d7",
+            "rva": "0x17d7",
+            "bytes": "490fafc0",
+            "text": "imul rax, r8"
+          },
+          {
+            "va": "0x1400017db",
+            "rva": "0x17db",
+            "bytes": "4831ca",
+            "text": "xor rdx, rcx"
+          },
+          {
+            "va": "0x1400017de",
+            "rva": "0x17de",
+            "bytes": "4801c2",
+            "text": "add rdx, rax"
+          },
+          {
+            "va": "0x1400017e1",
+            "rva": "0x17e1",
+            "bytes": "4889c8",
+            "text": "mov rax, rcx"
+          },
+          {
+            "va": "0x1400017e4",
+            "rva": "0x17e4",
+            "bytes": "4c21c0",
+            "text": "and rax, r8"
+          },
+          {
+            "va": "0x1400017e7",
+            "rva": "0x17e7",
+            "bytes": "4831d0",
+            "text": "xor rax, rdx"
+          },
+          {
+            "va": "0x1400017ea",
+            "rva": "0x17ea",
+            "bytes": "48c1ea1b",
+            "text": "shr rdx, 0x1b"
+          }
+        ],
+        "immediate_redirect": null
+      },
+      "fn_call_chain": {
+        "rva": "0x1800",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1800",
+            "end": "0x183e",
+            "size": 62,
+            "unwind": "0x708c"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001800",
+            "rva": "0x1800",
+            "bytes": "e93f0c0100",
+            "text": "jmp 0x140012444"
+          },
+          {
+            "va": "0x140001805",
+            "rva": "0x1805",
+            "bytes": "4b24a1",
+            "text": "and al, 0xa1"
+          },
+          {
+            "va": "0x140001808",
+            "rva": "0x1808",
+            "bytes": "2105020005f4",
+            "text": "and dword ptr [rip - 0xbfafffe], eax"
+          },
+          {
+            "va": "0x14000180e",
+            "rva": "0x180e",
+            "bytes": "0b00",
+            "text": "or eax, dword ptr [rax]"
+          },
+          {
+            "va": "0x140001810",
+            "rva": "0x1810",
+            "bytes": "e030",
+            "text": "loopne 0x140001842"
+          },
+          {
+            "va": "0x140001812",
+            "rva": "0x1812",
+            "bytes": "0100",
+            "text": "add dword ptr [rax], eax"
+          },
+          {
+            "va": "0x140001814",
+            "rva": "0x1814",
+            "bytes": "15320100e0",
+            "text": "adc eax, 0xe0000132"
+          },
+          {
+            "va": "0x140001819",
+            "rva": "0x1819",
+            "bytes": "e700",
+            "text": "out 0, eax"
+          },
+          {
+            "va": "0x14000181b",
+            "rva": "0x181b",
+            "bytes": "0001",
+            "text": "add byte ptr [rcx], al"
+          },
+          {
+            "va": "0x14000181d",
+            "rva": "0x181d",
+            "bytes": "1d0b001d74",
+            "text": "sbb eax, 0x741d000b"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x12444",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x140012444",
+              "rva": "0x12444",
+              "bytes": "6883c34c73",
+              "text": "push 0x734cc383"
+            },
+            {
+              "va": "0x140012449",
+              "rva": "0x12449",
+              "bytes": "e87c860300",
+              "text": "call 0x14004aaca"
+            },
+            {
+              "va": "0x14001244e",
+              "rva": "0x1244e",
+              "bytes": "68a24651f3",
+              "text": "push -0xcaeb95e"
+            },
+            {
+              "va": "0x140012453",
+              "rva": "0x12453",
+              "bytes": "e872860300",
+              "text": "call 0x14004aaca"
+            },
+            {
+              "va": "0x140012458",
+              "rva": "0x12458",
+              "bytes": "2100",
+              "text": "and dword ptr [rax], eax"
+            },
+            {
+              "va": "0x14001245a",
+              "rva": "0x1245a",
+              "bytes": "0000",
+              "text": "add byte ptr [rax], al"
+            }
+          ]
+        }
+      },
+      "main": {
+        "rva": "0x2fd0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x2fd0",
+            "end": "0x3227",
+            "size": 599,
+            "unwind": "0x70ac"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140002fd0",
+            "rva": "0x2fd0",
+            "bytes": "4156",
+            "text": "push r14"
+          },
+          {
+            "va": "0x140002fd2",
+            "rva": "0x2fd2",
+            "bytes": "55",
+            "text": "push rbp"
+          },
+          {
+            "va": "0x140002fd3",
+            "rva": "0x2fd3",
+            "bytes": "57",
+            "text": "push rdi"
+          },
+          {
+            "va": "0x140002fd4",
+            "rva": "0x2fd4",
+            "bytes": "56",
+            "text": "push rsi"
+          },
+          {
+            "va": "0x140002fd5",
+            "rva": "0x2fd5",
+            "bytes": "53",
+            "text": "push rbx"
+          },
+          {
+            "va": "0x140002fd6",
+            "rva": "0x2fd6",
+            "bytes": "4883ec70",
+            "text": "sub rsp, 0x70"
+          },
+          {
+            "va": "0x140002fda",
+            "rva": "0x2fda",
+            "bytes": "89cb",
+            "text": "mov ebx, ecx"
+          },
+          {
+            "va": "0x140002fdc",
+            "rva": "0x2fdc",
+            "bytes": "4889d7",
+            "text": "mov rdi, rdx"
+          },
+          {
+            "va": "0x140002fdf",
+            "rva": "0x2fdf",
+            "bytes": "e8aceaffff",
+            "text": "call 0x140001a90"
+          },
+          {
+            "va": "0x140002fe4",
+            "rva": "0x2fe4",
+            "bytes": "488d442448",
+            "text": "lea rax, [rsp + 0x48]"
+          }
+        ],
+        "immediate_redirect": null
+      }
+    }
+  },
+  {
+    "file": "case0_ultra.exe",
+    "path": "F:\\0-\u5de5\u5177\u96c6\\vmp\u7814\u7a76\\samples\\case0_micro\\case0_ultra.exe",
+    "file_size": 1232384,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x10313f",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "va_rva": "0x1000",
+        "vsize": 8768,
+        "raw_ptr": "0x400",
+        "raw_size": 9216,
+        "perms": "R-X",
+        "characteristics": "0x60000020",
+        "entropy": 5.9794
+      },
+      {
+        "name": ".data",
+        "va_rva": "0x4000",
+        "vsize": 160,
+        "raw_ptr": "0x2800",
+        "raw_size": 512,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.5817
+      },
+      {
+        "name": ".rdata",
+        "va_rva": "0x5000",
+        "vsize": 1880,
+        "raw_ptr": "0x2a00",
+        "raw_size": 2048,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 4.369
+      },
+      {
+        "name": ".pdata",
+        "va_rva": "0x6000",
+        "vsize": 660,
+        "raw_ptr": "0x3200",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 3.7775
+      },
+      {
+        "name": ".xdata",
+        "va_rva": "0x7000",
+        "vsize": 524,
+        "raw_ptr": "0x3600",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 2.4623
+      },
+      {
+        "name": ".bss",
+        "va_rva": "0x8000",
+        "vsize": 384,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "RW-",
+        "characteristics": "0xc0000080",
+        "entropy": 0.0
+      },
+      {
+        "name": ".edata",
+        "va_rva": "0x9000",
+        "vsize": 197,
+        "raw_ptr": "0x3a00",
+        "raw_size": 512,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 2.1406
+      },
+      {
+        "name": ".idata",
+        "va_rva": "0xa000",
+        "vsize": 2364,
+        "raw_ptr": "0x3c00",
+        "raw_size": 2560,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 5.9438
+      },
+      {
+        "name": ".tls",
+        "va_rva": "0xb000",
+        "vsize": 16,
+        "raw_ptr": "0x4600",
+        "raw_size": 512,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".vmp0",
+        "va_rva": "0xc000",
+        "vsize": 957336,
+        "raw_ptr": "0x4800",
+        "raw_size": 957440,
+        "perms": "R-X",
+        "characteristics": "0x60000020",
+        "entropy": 5.9203
+      },
+      {
+        "name": ".vmp1",
+        "va_rva": "0xf6000",
+        "vsize": 1288,
+        "raw_ptr": "0xee400",
+        "raw_size": 1536,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 2.7039
+      },
+      {
+        "name": ".vmp2",
+        "va_rva": "0xf7000",
+        "vsize": 253472,
+        "raw_ptr": "0xeea00",
+        "raw_size": 253952,
+        "perms": "R-X",
+        "characteristics": "0x68000060",
+        "entropy": 5.975
+      },
+      {
+        "name": ".reloc",
+        "va_rva": "0x135000",
+        "vsize": 704,
+        "raw_ptr": "0x12ca00",
+        "raw_size": 1024,
+        "perms": "R--",
+        "characteristics": "0x42000040",
+        "entropy": 4.1598
+      }
+    ],
+    "pdata_count": 1056,
+    "pdata_total_bytes": 232725,
+    "pdata_by_section": {
+      ".text": 55,
+      ".vmp0": 976,
+      ".vmp2": 25
+    },
+    "import_descriptor_count": 11,
+    "import_dll_count": 10,
+    "import_func_count": 150,
+    "imports": {
+      "KERNEL32.dll": [
+        "DeleteCriticalSection",
+        "EnterCriticalSection",
+        "GetLastError",
+        "InitializeCriticalSection",
+        "LeaveCriticalSection",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "SetUnhandledExceptionFilter",
+        "Sleep",
+        "TlsGetValue",
+        "VirtualProtect",
+        "VirtualQuery",
+        "GetSystemTimeAsFileTime",
+        "CreateEventA",
+        "GetModuleHandleA",
+        "TerminateProcess",
+        "WriteProcessMemory",
+        "VirtualProtect",
+        "VirtualAlloc",
+        "GetSystemInfo",
+        "VirtualFree",
+        "CloseHandle",
+        "Thread32Next",
+        "OpenThread",
+        "GetCurrentThreadId",
+        "GetCurrentProcessId",
+        "Thread32First",
+        "CreateToolhelp32Snapshot",
+        "SuspendThread",
+        "ResumeThread",
+        "Sleep",
+        "SetThreadAffinityMask",
+        "GetProcessAffinityMask",
+        "GetTickCount",
+        "FreeLibrary",
+        "GlobalFree",
+        "FileTimeToSystemTime",
+        "SystemTimeToFileTime",
+        "LoadLibraryA",
+        "HeapAlloc",
+        "HeapFree",
+        "GetProcAddress",
+        "ExitProcess",
+        "MultiByteToWideChar",
+        "WideCharToMultiByte",
+        "LoadResource",
+        "GetSystemDefaultLCID",
+        "GetUserDefaultLCID",
+        "GetThreadLocale",
+        "EnumResourceNamesA",
+        "EnumResourceNamesW",
+        "EnumResourceLanguagesA",
+        "EnumResourceLanguagesW",
+        "EnumResourceTypesA",
+        "EnumResourceTypesW",
+        "FindResourceExW",
+        "FindResourceExA",
+        "CreateFileW",
+        "GetLastError",
+        "LoadLibraryW",
+        "FlushFileBuffers",
+        "RtlLookupFunctionEntry",
+        "RtlUnwindEx",
+        "FlsSetValue",
+        "GetCommandLineA",
+        "GetCPInfo",
+        "GetACP",
+        "GetOEMCP",
+        "IsValidCodePage",
+        "EncodePointer",
+        "DecodePointer",
+        "FlsGetValue",
+        "FlsFree",
+        "SetLastError",
+        "FlsAlloc",
+        "GetCurrentProcess",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "IsDebuggerPresent",
+        "RtlVirtualUnwind",
+        "RtlCaptureContext",
+        "RaiseException",
+        "RtlPcToFileHeader",
+        "GetModuleHandleW",
+        "SetHandleCount",
+        "GetStdHandle",
+        "GetFileType",
+        "GetStartupInfoA",
+        "DeleteCriticalSection",
+        "GetModuleFileNameA",
+        "FreeEnvironmentStringsA",
+        "GetEnvironmentStrings",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "HeapSetInformation",
+        "HeapCreate",
+        "HeapDestroy",
+        "QueryPerformanceCounter",
+        "LCMapStringA",
+        "LCMapStringW",
+        "GetStringTypeA",
+        "GetStringTypeW",
+        "LeaveCriticalSection",
+        "EnterCriticalSection",
+        "GetLocaleInfoA",
+        "HeapSize",
+        "WriteFile",
+        "SetFilePointer",
+        "GetConsoleCP",
+        "GetConsoleMode",
+        "HeapReAlloc",
+        "InitializeCriticalSectionAndSpinCount",
+        "SetStdHandle",
+        "WriteConsoleA",
+        "GetConsoleOutputCP",
+        "WriteConsoleW",
+        "CreateFileA"
+      ],
+      "api-ms-win-crt-convert-l1-1-0.dll": [
+        "strtoul"
+      ],
+      "api-ms-win-crt-environment-l1-1-0.dll": [
+        "__p__environ"
+      ],
+      "api-ms-win-crt-heap-l1-1-0.dll": [
+        "_set_new_mode",
+        "calloc",
+        "free",
+        "malloc"
+      ],
+      "api-ms-win-crt-locale-l1-1-0.dll": [
+        "_configthreadlocale"
+      ],
+      "api-ms-win-crt-math-l1-1-0.dll": [
+        "__setusermatherr"
+      ],
+      "api-ms-win-crt-private-l1-1-0.dll": [
+        "__C_specific_handler",
+        "memcpy"
+      ],
+      "api-ms-win-crt-runtime-l1-1-0.dll": [
+        "__p___argc",
+        "__p___argv",
+        "_cexit",
+        "_configure_narrow_argv",
+        "_crt_atexit",
+        "_exit",
+        "_initialize_narrow_environment",
+        "_set_app_type",
+        "_initterm",
+        "_initterm_e",
+        "_set_invalid_parameter_handler",
+        "abort",
+        "exit",
+        "signal"
+      ],
+      "api-ms-win-crt-stdio-l1-1-0.dll": [
+        "__acrt_iob_func",
+        "__p__commode",
+        "__p__fmode",
+        "__stdio_common_vfprintf",
+        "fflush",
+        "setvbuf"
+      ],
+      "api-ms-win-crt-string-l1-1-0.dll": [
+        "strcmp",
+        "strlen",
+        "strncmp"
+      ]
+    },
+    "export_count": 6,
+    "exports": {
+      "fn_arith_mba": "0x1490",
+      "fn_branch_loop": "0x1520",
+      "fn_call_chain": "0x1800",
+      "fn_helper": "0x17c0",
+      "fn_mem_struct": "0x1700",
+      "fn_switch": "0x15c0"
+    },
+    "tls_callbacks": [
+      "0x1072aa",
+      "0x1ae0",
+      "0x1ac0"
+    ],
+    "functions": {
+      "fn_arith_mba": {
+        "rva": "0x1490",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1490",
+            "end": "0x1517",
+            "size": 135,
+            "unwind": "0x706c"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001490",
+            "rva": "0x1490",
+            "bytes": "e997f20100",
+            "text": "jmp 0x14002072c"
+          },
+          {
+            "va": "0x140001495",
+            "rva": "0x1495",
+            "bytes": "a930380880",
+            "text": "test eax, 0x80083830"
+          },
+          {
+            "va": "0x14000149a",
+            "rva": "0x149a",
+            "bytes": "90",
+            "text": "nop"
+          },
+          {
+            "va": "0x14000149b",
+            "rva": "0x149b",
+            "bytes": "a918382080",
+            "text": "test eax, 0x80203818"
+          },
+          {
+            "va": "0x1400014a0",
+            "rva": "0x14a0",
+            "bytes": "a0a94838988060a928",
+            "text": "movabs al, byte ptr [0x28a96080983848a9]"
+          },
+          {
+            "va": "0x1400014a9",
+            "rva": "0x14a9",
+            "bytes": "38888058a970",
+            "text": "cmp byte ptr [rax + 0x70a95880], cl"
+          },
+          {
+            "va": "0x1400014af",
+            "rva": "0x14af",
+            "bytes": "384080",
+            "text": "cmp byte ptr [rax - 0x80], al"
+          },
+          {
+            "va": "0x1400014b2",
+            "rva": "0x14b2",
+            "bytes": "00a9b038b80d",
+            "text": "add byte ptr [rcx + 0xdb838b0], ch"
+          },
+          {
+            "va": "0x1400014b8",
+            "rva": "0x14b8",
+            "bytes": "0000",
+            "text": "add byte ptr [rax], al"
+          },
+          {
+            "va": "0x1400014ba",
+            "rva": "0x14ba",
+            "bytes": "0000",
+            "text": "add byte ptr [rax], al"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x2072c",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x14002072c",
+              "rva": "0x2072c",
+              "bytes": "683f0bc34b",
+              "text": "push 0x4bc30b3f"
+            },
+            {
+              "va": "0x140020731",
+              "rva": "0x20731",
+              "bytes": "e83ca50200",
+              "text": "call 0x14004ac72"
+            },
+            {
+              "va": "0x140020736",
+              "rva": "0x20736",
+              "bytes": "792f",
+              "text": "jns 0x140020767"
+            },
+            {
+              "va": "0x140020738",
+              "rva": "0x20738",
+              "bytes": "5d",
+              "text": "pop rbp"
+            },
+            {
+              "va": "0x140020739",
+              "rva": "0x20739",
+              "bytes": "54",
+              "text": "push rsp"
+            },
+            {
+              "va": "0x14002073a",
+              "rva": "0x2073a",
+              "bytes": "99",
+              "text": "cdq"
+            },
+            {
+              "va": "0x14002073b",
+              "rva": "0x2073b",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14002073c",
+              "rva": "0x2073c",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14002073d",
+              "rva": "0x2073d",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14002073e",
+              "rva": "0x2073e",
+              "bytes": "cc",
+              "text": "int3"
+            }
+          ]
+        }
+      },
+      "fn_branch_loop": {
+        "rva": "0x1520",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1520",
+            "end": "0x15b6",
+            "size": 150,
+            "unwind": "0x7070"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001520",
+            "rva": "0x1520",
+            "bytes": "e90b7b0100",
+            "text": "jmp 0x140019030"
+          },
+          {
+            "va": "0x140001525",
+            "rva": "0x1525",
+            "bytes": "9b",
+            "text": "wait"
+          },
+          {
+            "va": "0x140001526",
+            "rva": "0x1526",
+            "bytes": "d01f",
+            "text": "rcr byte ptr [rdi], 1"
+          },
+          {
+            "va": "0x140001528",
+            "rva": "0x1528",
+            "bytes": "2349ed",
+            "text": "and ecx, dword ptr [rcx - 0x13]"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x19030",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x140019030",
+              "rva": "0x19030",
+              "bytes": "683f0ab2bf",
+              "text": "push -0x404df5c1"
+            },
+            {
+              "va": "0x140019035",
+              "rva": "0x19035",
+              "bytes": "e8381c0300",
+              "text": "call 0x14004ac72"
+            },
+            {
+              "va": "0x14001903a",
+              "rva": "0x1903a",
+              "bytes": "40b601",
+              "text": "mov sil, 1"
+            },
+            {
+              "va": "0x14001903d",
+              "rva": "0x1903d",
+              "bytes": "0d05000d01",
+              "text": "or eax, 0x10d0005"
+            },
+            {
+              "va": "0x140019042",
+              "rva": "0x19042",
+              "bytes": "1c00",
+              "text": "sbb al, 0"
+            }
+          ]
+        }
+      },
+      "fn_switch": {
+        "rva": "0x15c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x15c0",
+            "end": "0x16f8",
+            "size": 312,
+            "unwind": "0x7074"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x1400015c0",
+            "rva": "0x15c0",
+            "bytes": "e98bda0100",
+            "text": "jmp 0x14001f050"
+          },
+          {
+            "va": "0x1400015c5",
+            "rva": "0x15c5",
+            "bytes": "9b",
+            "text": "wait"
+          },
+          {
+            "va": "0x1400015c6",
+            "rva": "0x15c6",
+            "bytes": "d01f",
+            "text": "rcr byte ptr [rdi], 1"
+          },
+          {
+            "va": "0x1400015c8",
+            "rva": "0x15c8",
+            "bytes": "2349ed",
+            "text": "and ecx, dword ptr [rcx - 0x13]"
+          },
+          {
+            "va": "0x1400015cb",
+            "rva": "0x15cb",
+            "bytes": "441bcc",
+            "text": "sbb r9d, esp"
+          },
+          {
+            "va": "0x1400015ce",
+            "rva": "0x15ce",
+            "bytes": "64f23b1447",
+            "text": "cmp edx, dword ptr fs:[rdi + rax*2]"
+          },
+          {
+            "va": "0x1400015d3",
+            "rva": "0x15d3",
+            "bytes": "2a5671",
+            "text": "sub dl, byte ptr [rsi + 0x71]"
+          },
+          {
+            "va": "0x1400015d6",
+            "rva": "0x15d6",
+            "bytes": "7bc2",
+            "text": "jnp 0x14000159a"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x1f050",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x14001f050",
+              "rva": "0x1f050",
+              "bytes": "683f0595b5",
+              "text": "push -0x4a6afac1"
+            },
+            {
+              "va": "0x14001f055",
+              "rva": "0x1f055",
+              "bytes": "e818bc0200",
+              "text": "call 0x14004ac72"
+            },
+            {
+              "va": "0x14001f05a",
+              "rva": "0x1f05a",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001f05b",
+              "rva": "0x1f05b",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001f05c",
+              "rva": "0x1f05c",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001f05d",
+              "rva": "0x1f05d",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001f05e",
+              "rva": "0x1f05e",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001f05f",
+              "rva": "0x1f05f",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x14001f060",
+              "rva": "0x1f060",
+              "bytes": "48895c2408",
+              "text": "mov qword ptr [rsp + 8], rbx"
+            },
+            {
+              "va": "0x14001f065",
+              "rva": "0x1f065",
+              "bytes": "57",
+              "text": "push rdi"
+            }
+          ]
+        }
+      },
+      "fn_mem_struct": {
+        "rva": "0x1700",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1700",
+            "end": "0x17bb",
+            "size": 187,
+            "unwind": "0x7078"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001700",
+            "rva": "0x1700",
+            "bytes": "e9980e0200",
+            "text": "jmp 0x14002259d"
+          },
+          {
+            "va": "0x140001705",
+            "rva": "0x1705",
+            "bytes": "a950389880",
+            "text": "test eax, 0x80983850"
+          },
+          {
+            "va": "0x14000170a",
+            "rva": "0x170a",
+            "bytes": "70a9",
+            "text": "jo 0x1400016b5"
+          },
+          {
+            "va": "0x14000170c",
+            "rva": "0x170c",
+            "bytes": "58",
+            "text": "pop rax"
+          },
+          {
+            "va": "0x14000170d",
+            "rva": "0x170d",
+            "bytes": "38a880b8a900",
+            "text": "cmp byte ptr [rax + 0xa9b880], ch"
+          },
+          {
+            "va": "0x140001713",
+            "rva": "0x1713",
+            "bytes": "386080",
+            "text": "cmp byte ptr [rax - 0x80], ah"
+          },
+          {
+            "va": "0x140001716",
+            "rva": "0x1716",
+            "bytes": "90",
+            "text": "nop"
+          },
+          {
+            "va": "0x140001717",
+            "rva": "0x1717",
+            "bytes": "a92838b080",
+            "text": "test eax, 0x80b03828"
+          },
+          {
+            "va": "0x14000171c",
+            "rva": "0x171c",
+            "bytes": "48a978386880",
+            "text": "test rax, -0x7f97c788"
+          },
+          {
+            "va": "0x140001722",
+            "rva": "0x1722",
+            "bytes": "30a98038a07b",
+            "text": "xor byte ptr [rcx + 0x7ba03880], ch"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x2259d",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x14002259d",
+              "rva": "0x2259d",
+              "bytes": "683f06e253",
+              "text": "push 0x53e2063f"
+            },
+            {
+              "va": "0x1400225a2",
+              "rva": "0x225a2",
+              "bytes": "e8cb860200",
+              "text": "call 0x14004ac72"
+            },
+            {
+              "va": "0x1400225a7",
+              "rva": "0x225a7",
+              "bytes": "f2cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400225a9",
+              "rva": "0x225a9",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400225aa",
+              "rva": "0x225aa",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400225ab",
+              "rva": "0x225ab",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400225ac",
+              "rva": "0x225ac",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400225ad",
+              "rva": "0x225ad",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400225ae",
+              "rva": "0x225ae",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400225af",
+              "rva": "0x225af",
+              "bytes": "cc",
+              "text": "int3"
+            }
+          ]
+        }
+      },
+      "fn_helper": {
+        "rva": "0x17c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x17c0",
+            "end": "0x17f2",
+            "size": 50,
+            "unwind": "0x7088"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x1400017c0",
+            "rva": "0x17c0",
+            "bytes": "48b81ddd6c4f91f44525",
+            "text": "movabs rax, 0x2545f4914f6cdd1d"
+          },
+          {
+            "va": "0x1400017ca",
+            "rva": "0x17ca",
+            "bytes": "4989d0",
+            "text": "mov r8, rdx"
+          },
+          {
+            "va": "0x1400017cd",
+            "rva": "0x17cd",
+            "bytes": "48ba950a2227b7c17c51",
+            "text": "movabs rdx, 0x517cc1b727220a95"
+          },
+          {
+            "va": "0x1400017d7",
+            "rva": "0x17d7",
+            "bytes": "490fafc0",
+            "text": "imul rax, r8"
+          },
+          {
+            "va": "0x1400017db",
+            "rva": "0x17db",
+            "bytes": "4831ca",
+            "text": "xor rdx, rcx"
+          },
+          {
+            "va": "0x1400017de",
+            "rva": "0x17de",
+            "bytes": "4801c2",
+            "text": "add rdx, rax"
+          },
+          {
+            "va": "0x1400017e1",
+            "rva": "0x17e1",
+            "bytes": "4889c8",
+            "text": "mov rax, rcx"
+          },
+          {
+            "va": "0x1400017e4",
+            "rva": "0x17e4",
+            "bytes": "4c21c0",
+            "text": "and rax, r8"
+          },
+          {
+            "va": "0x1400017e7",
+            "rva": "0x17e7",
+            "bytes": "4831d0",
+            "text": "xor rax, rdx"
+          },
+          {
+            "va": "0x1400017ea",
+            "rva": "0x17ea",
+            "bytes": "48c1ea1b",
+            "text": "shr rdx, 0x1b"
+          }
+        ],
+        "immediate_redirect": null
+      },
+      "fn_call_chain": {
+        "rva": "0x1800",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1800",
+            "end": "0x183e",
+            "size": 62,
+            "unwind": "0x708c"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140001800",
+            "rva": "0x1800",
+            "bytes": "e9b34c0100",
+            "text": "jmp 0x1400164b8"
+          },
+          {
+            "va": "0x140001805",
+            "rva": "0x1805",
+            "bytes": "30da",
+            "text": "xor dl, bl"
+          }
+        ],
+        "immediate_redirect": {
+          "target_rva": "0x164b8",
+          "target_section": ".vmp0",
+          "target_preview": [
+            {
+              "va": "0x1400164b8",
+              "rva": "0x164b8",
+              "bytes": "683f0652d2",
+              "text": "push -0x2dadf9c1"
+            },
+            {
+              "va": "0x1400164bd",
+              "rva": "0x164bd",
+              "bytes": "e8b0470300",
+              "text": "call 0x14004ac72"
+            },
+            {
+              "va": "0x1400164c2",
+              "rva": "0x164c2",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400164c3",
+              "rva": "0x164c3",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400164c4",
+              "rva": "0x164c4",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400164c5",
+              "rva": "0x164c5",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400164c6",
+              "rva": "0x164c6",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400164c7",
+              "rva": "0x164c7",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400164c8",
+              "rva": "0x164c8",
+              "bytes": "cc",
+              "text": "int3"
+            },
+            {
+              "va": "0x1400164c9",
+              "rva": "0x164c9",
+              "bytes": "cc",
+              "text": "int3"
+            }
+          ]
+        }
+      },
+      "main": {
+        "rva": "0x2fd0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x2fd0",
+            "end": "0x3227",
+            "size": 599,
+            "unwind": "0x70ac"
+          }
+        ],
+        "preview": [
+          {
+            "va": "0x140002fd0",
+            "rva": "0x2fd0",
+            "bytes": "4156",
+            "text": "push r14"
+          },
+          {
+            "va": "0x140002fd2",
+            "rva": "0x2fd2",
+            "bytes": "55",
+            "text": "push rbp"
+          },
+          {
+            "va": "0x140002fd3",
+            "rva": "0x2fd3",
+            "bytes": "57",
+            "text": "push rdi"
+          },
+          {
+            "va": "0x140002fd4",
+            "rva": "0x2fd4",
+            "bytes": "56",
+            "text": "push rsi"
+          },
+          {
+            "va": "0x140002fd5",
+            "rva": "0x2fd5",
+            "bytes": "53",
+            "text": "push rbx"
+          },
+          {
+            "va": "0x140002fd6",
+            "rva": "0x2fd6",
+            "bytes": "4883ec70",
+            "text": "sub rsp, 0x70"
+          },
+          {
+            "va": "0x140002fda",
+            "rva": "0x2fda",
+            "bytes": "89cb",
+            "text": "mov ebx, ecx"
+          },
+          {
+            "va": "0x140002fdc",
+            "rva": "0x2fdc",
+            "bytes": "4889d7",
+            "text": "mov rdi, rdx"
+          },
+          {
+            "va": "0x140002fdf",
+            "rva": "0x2fdf",
+            "bytes": "e8aceaffff",
+            "text": "call 0x140001a90"
+          },
+          {
+            "va": "0x140002fe4",
+            "rva": "0x2fe4",
+            "bytes": "488d442448",
+            "text": "lea rax, [rsp + 0x48]"
+          }
+        ],
+        "immediate_redirect": null
+      }
+    }
+  },
+  {
+    "file": "case0_virt_packed.exe",
+    "path": "F:\\0-\u5de5\u5177\u96c6\\vmp\u7814\u7a76\\samples\\case0_micro\\case0_virt_packed.exe",
+    "file_size": 652800,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x12bf79",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "va_rva": "0x1000",
+        "vsize": 8768,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "R-X",
+        "characteristics": "0x60000020",
+        "entropy": 0.0
+      },
+      {
+        "name": ".data",
+        "va_rva": "0x4000",
+        "vsize": 160,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".rdata",
+        "va_rva": "0x5000",
+        "vsize": 1880,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".pdata",
+        "va_rva": "0x6000",
+        "vsize": 660,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".xdata",
+        "va_rva": "0x7000",
+        "vsize": 524,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".bss",
+        "va_rva": "0x8000",
+        "vsize": 384,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "RW-",
+        "characteristics": "0xc0000080",
+        "entropy": 0.0
+      },
+      {
+        "name": ".edata",
+        "va_rva": "0x9000",
+        "vsize": 197,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".idata",
+        "va_rva": "0xa000",
+        "vsize": 2364,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "R--",
+        "characteristics": "0x40000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".tls",
+        "va_rva": "0xb000",
+        "vsize": 16,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 0.0
+      },
+      {
+        "name": ".vmp0",
+        "va_rva": "0xc000",
+        "vsize": 936977,
+        "raw_ptr": "0x0",
+        "raw_size": 0,
+        "perms": "R-X",
+        "characteristics": "0x60000020",
+        "entropy": 0.0
+      },
+      {
+        "name": ".vmp1",
+        "va_rva": "0xf1000",
+        "vsize": 1296,
+        "raw_ptr": "0x400",
+        "raw_size": 1536,
+        "perms": "RW-",
+        "characteristics": "0xc0000040",
+        "entropy": 2.6824
+      },
+      {
+        "name": ".vmp2",
+        "va_rva": "0xf2000",
+        "vsize": 649248,
+        "raw_ptr": "0xa00",
+        "raw_size": 649728,
+        "perms": "R-X",
+        "characteristics": "0x68000060",
+        "entropy": 7.5405
+      },
+      {
+        "name": ".reloc",
+        "va_rva": "0x191000",
+        "vsize": 36,
+        "raw_ptr": "0x9f400",
+        "raw_size": 512,
+        "perms": "R--",
+        "characteristics": "0x42000040",
+        "entropy": 0.4169
+      }
+    ],
+    "pdata_count": 1056,
+    "pdata_total_bytes": 228207,
+    "pdata_by_section": {
+      ".text": 55,
+      ".vmp0": 976,
+      ".vmp2": 25
+    },
+    "import_descriptor_count": 11,
+    "import_dll_count": 10,
+    "import_func_count": 150,
+    "imports": {
+      "KERNEL32.dll": [
+        "DeleteCriticalSection",
+        "EnterCriticalSection",
+        "GetLastError",
+        "InitializeCriticalSection",
+        "LeaveCriticalSection",
+        "QueryPerformanceCounter",
+        "QueryPerformanceFrequency",
+        "SetUnhandledExceptionFilter",
+        "Sleep",
+        "TlsGetValue",
+        "VirtualProtect",
+        "VirtualQuery",
+        "GetSystemTimeAsFileTime",
+        "CreateEventA",
+        "GetModuleHandleA",
+        "TerminateProcess",
+        "WriteProcessMemory",
+        "VirtualProtect",
+        "VirtualAlloc",
+        "GetSystemInfo",
+        "VirtualFree",
+        "CloseHandle",
+        "Thread32Next",
+        "OpenThread",
+        "GetCurrentThreadId",
+        "GetCurrentProcessId",
+        "Thread32First",
+        "CreateToolhelp32Snapshot",
+        "SuspendThread",
+        "ResumeThread",
+        "Sleep",
+        "SetThreadAffinityMask",
+        "GetProcessAffinityMask",
+        "GetTickCount",
+        "FreeLibrary",
+        "GlobalFree",
+        "FileTimeToSystemTime",
+        "SystemTimeToFileTime",
+        "LoadLibraryA",
+        "HeapAlloc",
+        "HeapFree",
+        "GetProcAddress",
+        "ExitProcess",
+        "MultiByteToWideChar",
+        "WideCharToMultiByte",
+        "LoadResource",
+        "GetSystemDefaultLCID",
+        "GetUserDefaultLCID",
+        "GetThreadLocale",
+        "EnumResourceNamesA",
+        "EnumResourceNamesW",
+        "EnumResourceLanguagesA",
+        "EnumResourceLanguagesW",
+        "EnumResourceTypesA",
+        "EnumResourceTypesW",
+        "FindResourceExW",
+        "FindResourceExA",
+        "CreateFileW",
+        "GetLastError",
+        "LoadLibraryW",
+        "FlushFileBuffers",
+        "RtlLookupFunctionEntry",
+        "RtlUnwindEx",
+        "FlsSetValue",
+        "GetCommandLineA",
+        "GetCPInfo",
+        "GetACP",
+        "GetOEMCP",
+        "IsValidCodePage",
+        "EncodePointer",
+        "DecodePointer",
+        "FlsGetValue",
+        "FlsFree",
+        "SetLastError",
+        "FlsAlloc",
+        "GetCurrentProcess",
+        "UnhandledExceptionFilter",
+        "SetUnhandledExceptionFilter",
+        "IsDebuggerPresent",
+        "RtlVirtualUnwind",
+        "RtlCaptureContext",
+        "RaiseException",
+        "RtlPcToFileHeader",
+        "GetModuleHandleW",
+        "SetHandleCount",
+        "GetStdHandle",
+        "GetFileType",
+        "GetStartupInfoA",
+        "DeleteCriticalSection",
+        "GetModuleFileNameA",
+        "FreeEnvironmentStringsA",
+        "GetEnvironmentStrings",
+        "FreeEnvironmentStringsW",
+        "GetEnvironmentStringsW",
+        "HeapSetInformation",
+        "HeapCreate",
+        "HeapDestroy",
+        "QueryPerformanceCounter",
+        "LCMapStringA",
+        "LCMapStringW",
+        "GetStringTypeA",
+        "GetStringTypeW",
+        "LeaveCriticalSection",
+        "EnterCriticalSection",
+        "GetLocaleInfoA",
+        "HeapSize",
+        "WriteFile",
+        "SetFilePointer",
+        "GetConsoleCP",
+        "GetConsoleMode",
+        "HeapReAlloc",
+        "InitializeCriticalSectionAndSpinCount",
+        "SetStdHandle",
+        "WriteConsoleA",
+        "GetConsoleOutputCP",
+        "WriteConsoleW",
+        "CreateFileA"
+      ],
+      "api-ms-win-crt-convert-l1-1-0.dll": [
+        "strtoul"
+      ],
+      "api-ms-win-crt-environment-l1-1-0.dll": [
+        "__p__environ"
+      ],
+      "api-ms-win-crt-heap-l1-1-0.dll": [
+        "_set_new_mode",
+        "calloc",
+        "free",
+        "malloc"
+      ],
+      "api-ms-win-crt-locale-l1-1-0.dll": [
+        "_configthreadlocale"
+      ],
+      "api-ms-win-crt-math-l1-1-0.dll": [
+        "__setusermatherr"
+      ],
+      "api-ms-win-crt-private-l1-1-0.dll": [
+        "__C_specific_handler",
+        "memcpy"
+      ],
+      "api-ms-win-crt-runtime-l1-1-0.dll": [
+        "__p___argc",
+        "__p___argv",
+        "_cexit",
+        "_configure_narrow_argv",
+        "_crt_atexit",
+        "_exit",
+        "_initialize_narrow_environment",
+        "_set_app_type",
+        "_initterm",
+        "_initterm_e",
+        "_set_invalid_parameter_handler",
+        "abort",
+        "exit",
+        "signal"
+      ],
+      "api-ms-win-crt-stdio-l1-1-0.dll": [
+        "__acrt_iob_func",
+        "__p__commode",
+        "__p__fmode",
+        "__stdio_common_vfprintf",
+        "fflush",
+        "setvbuf"
+      ],
+      "api-ms-win-crt-string-l1-1-0.dll": [
+        "strcmp",
+        "strlen",
+        "strncmp"
+      ]
+    },
+    "export_count": 6,
+    "exports": {
+      "fn_arith_mba": "0x1490",
+      "fn_branch_loop": "0x1520",
+      "fn_call_chain": "0x1800",
+      "fn_helper": "0x17c0",
+      "fn_mem_struct": "0x1700",
+      "fn_switch": "0x15c0"
+    },
+    "tls_callbacks": [
+      "0x10eb2d",
+      "0x1ae0",
+      "0x1ac0"
+    ],
+    "functions": {
+      "fn_arith_mba": {
+        "rva": "0x1490",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1490",
+            "end": "0x1517",
+            "size": 135,
+            "unwind": "0x706c"
+          }
+        ],
+        "preview": [],
+        "immediate_redirect": null
+      },
+      "fn_branch_loop": {
+        "rva": "0x1520",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1520",
+            "end": "0x15b6",
+            "size": 150,
+            "unwind": "0x7070"
+          }
+        ],
+        "preview": [],
+        "immediate_redirect": null
+      },
+      "fn_switch": {
+        "rva": "0x15c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x15c0",
+            "end": "0x16f8",
+            "size": 312,
+            "unwind": "0x7074"
+          }
+        ],
+        "preview": [],
+        "immediate_redirect": null
+      },
+      "fn_mem_struct": {
+        "rva": "0x1700",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1700",
+            "end": "0x17bb",
+            "size": 187,
+            "unwind": "0x7078"
+          }
+        ],
+        "preview": [],
+        "immediate_redirect": null
+      },
+      "fn_helper": {
+        "rva": "0x17c0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x17c0",
+            "end": "0x17f2",
+            "size": 50,
+            "unwind": "0x7088"
+          }
+        ],
+        "preview": [],
+        "immediate_redirect": null
+      },
+      "fn_call_chain": {
+        "rva": "0x1800",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x1800",
+            "end": "0x183e",
+            "size": 62,
+            "unwind": "0x708c"
+          }
+        ],
+        "preview": [],
+        "immediate_redirect": null
+      },
+      "main": {
+        "rva": "0x2fd0",
+        "section": ".text",
+        "pdata": [
+          {
+            "begin": "0x2fd0",
+            "end": "0x3227",
+            "size": 599,
+            "unwind": "0x70ac"
+          }
+        ],
+        "preview": [],
+        "immediate_redirect": null
+      }
+    }
+  }
+]

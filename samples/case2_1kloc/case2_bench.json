@@ -1,0 +1,122 @@
+{
+  "case2_orig.exe": {
+    "returncode": 0,
+    "stdout": "name    = alice\nscore   = 98.5\nactive  = 1\nb64     = Hello VMP\nglob    = 2\nmerged  = {\"user\":{\"name\":\"alice\",\"id\":99,\"score\":98.5,\"active\":true,\"role\":\"researcher\"},\"tags\":[\"vmp\",\"glq\",\"ir\"],\"payload\":\"SGVsbG8gVk1Q\",\"active\":false}\ndigest  = 0xA8A24DB4752A02CE\nSTATUS  = PASS\n",
+    "stderr": "",
+    "bench_iters": 20,
+    "bench_samples_us": [
+      5.67,
+      5.885,
+      5.35
+    ],
+    "bench_median_us": 5.67,
+    "bench_mean_us": 5.635,
+    "bench_raw": [
+      "BENCH iters=20 total_us=113.40 avg_us=5.6700 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=117.70 avg_us=5.8850 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=107.00 avg_us=5.3500 sink=DDB63809BB015138"
+    ],
+    "demo_dialogs_acked": 0,
+    "matches_orig": true
+  },
+  "case2_virt_1fn.exe": {
+    "returncode": 0,
+    "stdout": "name    = alice\nscore   = 98.5\nactive  = 1\nb64     = Hello VMP\nglob    = 2\nmerged  = {\"user\":{\"name\":\"alice\",\"id\":99,\"score\":98.5,\"active\":true,\"role\":\"researcher\"},\"tags\":[\"vmp\",\"glq\",\"ir\"],\"payload\":\"SGVsbG8gVk1Q\",\"active\":false}\ndigest  = 0xA8A24DB4752A02CE\nSTATUS  = PASS\n",
+    "stderr": "",
+    "bench_iters": 20,
+    "bench_samples_us": [
+      7508.265,
+      7055.385,
+      7223.565
+    ],
+    "bench_median_us": 7223.565,
+    "bench_mean_us": 7262.405,
+    "bench_raw": [
+      "BENCH iters=20 total_us=150165.30 avg_us=7508.2650 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=141107.70 avg_us=7055.3850 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=144471.30 avg_us=7223.5650 sink=DDB63809BB015138"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case2_mut.exe": {
+    "returncode": 0,
+    "stdout": "name    = alice\nscore   = 98.5\nactive  = 1\nb64     = Hello VMP\nglob    = 2\nmerged  = {\"user\":{\"name\":\"alice\",\"id\":99,\"score\":98.5,\"active\":true,\"role\":\"researcher\"},\"tags\":[\"vmp\",\"glq\",\"ir\"],\"payload\":\"SGVsbG8gVk1Q\",\"active\":false}\ndigest  = 0xA8A24DB4752A02CE\nSTATUS  = PASS\n",
+    "stderr": "",
+    "bench_iters": 20,
+    "bench_samples_us": [
+      9.69,
+      14.88,
+      9.14
+    ],
+    "bench_median_us": 9.69,
+    "bench_mean_us": 11.2367,
+    "bench_raw": [
+      "BENCH iters=20 total_us=193.80 avg_us=9.6900 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=297.60 avg_us=14.8800 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=182.80 avg_us=9.1400 sink=DDB63809BB015138"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case2_virt.exe": {
+    "returncode": 0,
+    "stdout": "name    = alice\nscore   = 98.5\nactive  = 1\nb64     = Hello VMP\nglob    = 2\nmerged  = {\"user\":{\"name\":\"alice\",\"id\":99,\"score\":98.5,\"active\":true,\"role\":\"researcher\"},\"tags\":[\"vmp\",\"glq\",\"ir\"],\"payload\":\"SGVsbG8gVk1Q\",\"active\":false}\ndigest  = 0xA8A24DB4752A02CE\nSTATUS  = PASS\n",
+    "stderr": "",
+    "bench_iters": 20,
+    "bench_samples_us": [
+      5445.355,
+      6453.025,
+      5515.83
+    ],
+    "bench_median_us": 5515.83,
+    "bench_mean_us": 5804.7367,
+    "bench_raw": [
+      "BENCH iters=20 total_us=108907.10 avg_us=5445.3550 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=129060.50 avg_us=6453.0250 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=110316.60 avg_us=5515.8300 sink=DDB63809BB015138"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case2_ultra.exe": {
+    "returncode": 0,
+    "stdout": "name    = alice\nscore   = 98.5\nactive  = 1\nb64     = Hello VMP\nglob    = 2\nmerged  = {\"user\":{\"name\":\"alice\",\"id\":99,\"score\":98.5,\"active\":true,\"role\":\"researcher\"},\"tags\":[\"vmp\",\"glq\",\"ir\"],\"payload\":\"SGVsbG8gVk1Q\",\"active\":false}\ndigest  = 0xA8A24DB4752A02CE\nSTATUS  = PASS\n",
+    "stderr": "",
+    "bench_iters": 20,
+    "bench_samples_us": [
+      10544.475,
+      10302.74,
+      10684.965
+    ],
+    "bench_median_us": 10544.475,
+    "bench_mean_us": 10510.7267,
+    "bench_raw": [
+      "BENCH iters=20 total_us=210889.50 avg_us=10544.4750 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=206054.80 avg_us=10302.7400 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=213699.30 avg_us=10684.9650 sink=DDB63809BB015138"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case2_virt_all20.exe": {
+    "returncode": 0,
+    "stdout": "name    = alice\nscore   = 98.5\nactive  = 1\nb64     = Hello VMP\nglob    = 2\nmerged  = {\"user\":{\"name\":\"alice\",\"id\":99,\"score\":98.5,\"active\":true,\"role\":\"researcher\"},\"tags\":[\"vmp\",\"glq\",\"ir\"],\"payload\":\"SGVsbG8gVk1Q\",\"active\":false}\ndigest  = 0xA8A24DB4752A02CE\nSTATUS  = PASS\n",
+    "stderr": "",
+    "bench_iters": 20,
+    "bench_samples_us": [
+      5508.9,
+      5318.66,
+      5353.91
+    ],
+    "bench_median_us": 5353.91,
+    "bench_mean_us": 5393.8233,
+    "bench_raw": [
+      "BENCH iters=20 total_us=110178.00 avg_us=5508.9000 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=106373.20 avg_us=5318.6600 sink=DDB63809BB015138",
+      "BENCH iters=20 total_us=107078.20 avg_us=5353.9100 sink=DDB63809BB015138"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  }
+}

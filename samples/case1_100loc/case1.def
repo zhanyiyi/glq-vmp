@@ -1,0 +1,5 @@
+EXPORTS
+    sha256_init
+    sha256_update
+    sha256_final
+    sha256_transform

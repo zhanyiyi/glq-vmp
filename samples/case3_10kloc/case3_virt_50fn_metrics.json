@@ -1,0 +1,385 @@
+{
+  "funcs": [
+    "adler32_z",
+    "adler32",
+    "adler32_combine",
+    "adler32_combine64",
+    "adler32_simd_built",
+    "compress2_z",
+    "compress2",
+    "compress_z",
+    "compress",
+    "compressBound_z",
+    "compressBound",
+    "get_crc_table",
+    "crc32_z",
+    "crc32",
+    "crc32_combine_gen64",
+    "crc32_combine_gen",
+    "crc32_combine_op",
+    "crc32_combine64",
+    "crc32_combine",
+    "crc32_hw_built",
+    "deflateSetDictionary",
+    "deflateGetDictionary",
+    "deflateResetKeep",
+    "deflateReset",
+    "deflateSetHeader",
+    "deflatePending",
+    "deflateUsed",
+    "deflatePrime",
+    "deflateTune",
+    "deflateBound_z",
+    "deflateBound",
+    "deflate",
+    "deflateParams",
+    "deflateEnd",
+    "deflateInit2_",
+    "deflateInit_",
+    "deflateCopy",
+    "gzclose",
+    "gzopen",
+    "gzopen64",
+    "gzdopen",
+    "gzopen_w",
+    "gzbuffer",
+    "gzrewind",
+    "gzseek64",
+    "gzseek",
+    "gztell64",
+    "gztell",
+    "gzoffset64",
+    "gzoffset"
+  ],
+  "build_s": 31.61,
+  "size": 1605632,
+  "bench": {
+    "returncode": 0,
+    "stdout": "zlib_version = 1.4.0.1-motley\ncrc32        = 0xC44AAFE1\nadler32      = 0x8F6CF84D\ncomp_len     = 474\ndigest       = 0xC44AA13D4C4BF84D\nSTATUS       = PASS\n",
+    "stderr": "",
+    "bench_iters": 3,
+    "bench_samples_us": [
+      1046.6333,
+      1137.6667,
+      1222.6
+    ],
+    "bench_median_us": 1137.6667,
+    "bench_mean_us": 1135.6333,
+    "bench_raw": [
+      "BENCH iters=3 total_us=3139.90 avg_us=1046.6333 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=3413.00 avg_us=1137.6667 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=3667.80 avg_us=1222.6000 sink=81CFF56E2BDB58B7"
+    ],
+    "demo_dialogs_acked": 4
+  },
+  "matches_orig": true,
+  "pe": {
+    "file": "case3_virt_50fn.exe",
+    "path": "F:\\0-\u5de5\u5177\u96c6\\vmp\u7814\u7a76\\samples\\case3_10kloc\\case3_virt_50fn.exe",
+    "file_size": 1605632,
+    "file_entropy": 5.9178,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x15b857",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "vsize": 73936,
+        "raw_size": 74240,
+        "entropy": 6.4339,
+        "flags": "RX"
+      },
+      {
+        "name": ".data",
+        "rva": 81920,
+        "vsize": 160,
+        "raw_size": 512,
+        "entropy": 0.649,
+        "flags": "RW"
+      },
+      {
+        "name": ".rdata",
+        "rva": 86016,
+        "vsize": 20696,
+        "raw_size": 20992,
+        "entropy": 6.8249,
+        "flags": "R"
+      },
+      {
+        "name": ".pdata",
+        "rva": 110592,
+        "vsize": 2400,
+        "raw_size": 2560,
+        "entropy": 5.2168,
+        "flags": "R"
+      },
+      {
+        "name": ".xdata",
+        "rva": 114688,
+        "vsize": 2220,
+        "raw_size": 2560,
+        "entropy": 4.0361,
+        "flags": "R"
+      },
+      {
+        "name": ".bss",
+        "rva": 118784,
+        "vsize": 416,
+        "raw_size": 0,
+        "entropy": 0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".edata",
+        "rva": 122880,
+        "vsize": 415,
+        "raw_size": 512,
+        "entropy": 4.2497,
+        "flags": "R"
+      },
+      {
+        "name": ".idata",
+        "rva": 126976,
+        "vsize": 2804,
+        "raw_size": 3072,
+        "entropy": 5.9831,
+        "flags": "R"
+      },
+      {
+        "name": ".tls",
+        "rva": 131072,
+        "vsize": 16,
+        "raw_size": 512,
+        "entropy": -0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp0",
+        "rva": 135168,
+        "vsize": 1241684,
+        "raw_size": 1242112,
+        "entropy": 5.7839,
+        "flags": "RX"
+      },
+      {
+        "name": ".vmp1",
+        "rva": 1380352,
+        "vsize": 1400,
+        "raw_size": 1536,
+        "entropy": 2.8932,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp2",
+        "rva": 1384448,
+        "vsize": 254760,
+        "raw_size": 254976,
+        "entropy": 5.935,
+        "flags": "RX"
+      },
+      {
+        "name": ".reloc",
+        "rva": 1642496,
+        "vsize": 792,
+        "raw_size": 1024,
+        "entropy": 4.5166,
+        "flags": "R"
+      }
+    ],
+    "import_dll_count": 11,
+    "import_func_count": 164,
+    "import_dlls": [
+      {
+        "dll": "KERNEL32.dll",
+        "count": 12
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "count": 2
+      },
+      {
+        "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "count": 4
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-private-l1-1-0.dll",
+        "count": 5
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "count": 16
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "count": 13
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "count": 4
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "count": 105
+      }
+    ],
+    "export_count": 17,
+    "pdata_count": 1246,
+    "targets": {
+      "adler32_z": {
+        "rva": "0x1830",
+        "va": "0x140001830",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x1830",
+          "end": "0x1ca0",
+          "size": 1136,
+          "unwind": "0x1c098"
+        },
+        "first_bytes": "e95350000044286e68d710f99044b06e",
+        "stub_insns": [
+          "0x1830: jmp 0x140006888",
+          "0x1835: sub byte ptr [rsi + 0x68], r13b",
+          "0x1839: xlatb",
+          "0x183a: adc cl, bh",
+          "0x183c: nop",
+          "0x183d: mov al, 0x6e",
+          "0x1840: push rax",
+          "0x1841: xlatb"
+        ],
+        "first_branch_target": {
+          "rva": "0x6888",
+          "section": ".text"
+        }
+      },
+      "crc32_z": {
+        "rva": "0x2f40",
+        "va": "0x140002f40",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x2f40",
+          "end": "0x2fd2",
+          "size": 146,
+          "unwind": "0x1c134"
+        },
+        "first_bytes": "e93e2d0000d7fe312205931902000000",
+        "stub_insns": [
+          "0x2f40: jmp 0x140005c83",
+          "0x2f45: xlatb"
+        ],
+        "first_branch_target": {
+          "rva": "0x5c83",
+          "section": ".text"
+        }
+      },
+      "compress2": {
+        "rva": "0x1fa0",
+        "va": "0x140001fa0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x1fa0",
+          "end": "0x1fd1",
+          "size": 49,
+          "unwind": "0x1c0d4"
+        },
+        "first_bytes": "e9aa000000e3123a2110040010e41f00",
+        "stub_insns": [
+          "0x1fa0: jmp 0x14000204f",
+          "0x1fa5: jrcxz 0x140001fb9",
+          "0x1fa7: cmp ah, byte ptr [rcx]",
+          "0x1fa9: adc byte ptr [rax + rax], al",
+          "0x1fac: adc ah, ah"
+        ],
+        "first_branch_target": {
+          "rva": "0x204f",
+          "section": ".text"
+        }
+      },
+      "uncompress": {
+        "rva": "0x116d0",
+        "va": "0x1400116d0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x116d0",
+          "end": "0x11703",
+          "size": 51,
+          "unwind": "0x1c71c"
+        },
+        "first_bytes": "534883ec308b024889d3488944242044",
+        "stub_insns": [
+          "0x116d0: push rbx",
+          "0x116d1: sub rsp, 0x30",
+          "0x116d5: mov eax, dword ptr [rdx]",
+          "0x116d7: mov rbx, rdx",
+          "0x116da: mov qword ptr [rsp + 0x20], rax",
+          "0x116df: mov eax, r9d",
+          "0x116e2: lea rdx, [rsp + 0x20]",
+          "0x116e7: mov qword ptr [rsp + 0x28], rax"
+        ],
+        "first_branch_target": null
+      },
+      "deflate": {
+        "rva": "0x5940",
+        "va": "0x140005940",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x5940",
+          "end": "0x6ad5",
+          "size": 4501,
+          "unwind": "0x1c2a8"
+        },
+        "first_bytes": "e9c9b701006eb8d790f94044386e28d7",
+        "stub_insns": [
+          "0x5940: jmp 0x14002110e",
+          "0x5945: outsb dx, byte ptr [rsi]",
+          "0x5946: mov eax, 0x40f990d7",
+          "0x594b: cmp byte ptr [rsi + 0x28], r13b",
+          "0x594f: xlatb",
+          "0x5950: movabs al, byte ptr [0x68d7206e6044a8f9]",
+          "0x5959: stc",
+          "0x595a: sbb byte ptr [rax + rdi*2 + 0x6e], al"
+        ],
+        "first_branch_target": {
+          "rva": "0x2110e",
+          "section": ".vmp0"
+        }
+      },
+      "inflate": {
+        "rva": "0xc730",
+        "va": "0x14000c730",
+        "section": ".text",
+        "pdata": {
+          "begin": "0xc730",
+          "end": "0xe765",
+          "size": 8245,
+          "unwind": "0x1c5c8"
+        },
+        "first_bytes": "4157415641554154555756534883ec78",
+        "stub_insns": [
+          "0xc730: push r15",
+          "0xc732: push r14",
+          "0xc734: push r13",
+          "0xc736: push r12",
+          "0xc738: push rbp",
+          "0xc739: push rdi",
+          "0xc73a: push rsi",
+          "0xc73b: push rbx"
+        ],
+        "first_branch_target": null
+      }
+    }
+  }
+}

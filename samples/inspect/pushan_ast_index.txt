@@ -1,0 +1,649 @@
+﻿=== vm_deobfuscation\vm_deobfuscation.py (7262 lines) ===
+  class AndingSimSolver(SimSolver) @ L65-114
+    def merge(self, others, merge_conditions, common_ancestor) @ L66-114
+  class DataSensitiveU64(pyvex.const.U64) @ L116-119
+    def __init__(self, value, block_id) @ L117-119
+  class DataSensitiveU32(pyvex.const.U32) @ L122-125
+    def __init__(self, value, block_id) @ L123-125
+  class IndSensitiveCodeLocation(CodeLocation) @ L129-134
+    def __init__(self, block_addr, stmt_idx, ins_ind, sim_procedure, ins_addr, context, block_idx) @ L130-134
+  class StatementNode() @ L137-153
+    def __init__(self, stmt, codeloc, def_atom) @ L138-144
+    def __repr__(self) @ L146-147
+    def __eq__(self, other) @ L149-150
+    def __hash__(self) @ L152-153
+  class StatementGraph() @ L155-177
+    def __init__(self, graph) @ L156-161
+    def graph(self) @ L164-165
+    def add_edge(self, src_node, dst_node) @ L167-168
+    def add_node(self, node) @ L170-171
+    def nodes(self) @ L173-174
+    def subgraph(self, nodes) @ L176-177
+  class InputConcretizeEngine(SimEngineFailure, SimEngineSyscall, HooksMixin, SimEngineUnicorn, SuperFastpathMixin, SimInspectMixin, HeavyResilienceMixin, SootMixin, HeavyVEXMixin) @ L181-485
+    def __init__(self) @ L184-185
+    def _handle_vex_expr_DataSensitiveRdTmp(self, expr) @ L187-188
+    def _handle_vex_expr_Load(self, expr) @ L190-191
+    def custom_simplify_ast(self, old_ast) @ L193-206
+    def _perform_vex_expr_Load(self, addr, ty, endness) @ L208-485
+  def save_vm_vpc(state) @ L487-504
+  def activate_save_vm_vpc(state) @ L506-529
+  def save_vpc_at_loc(state) @ L532-544
+  def save_vpc_at_mem_loc(state) @ L547-558
+  def remove_breakpoints(state) @ L560-570
+  def _project_int_attr(project, name, default) @ L579-583
+  def _project_bool_attr(project, name, default) @ L586-590
+  def _cfg_shape(cfg) @ L593-610
+  def detects_changes(func) @ L613-627
+  def skip_if_unchanged(func) @ L630-656
+  def logtime(func) @ L659-699
+  class VMDeobfuscation(Analysis) @ L700-7259
+    def __init__(self, vsp_reg, prev_unroll_vm_addrs, start_addr, start_state, cfg_fast_graph, avoid_runs, vm_start_addr) @ L702-1260
+    def _note_change(self, node) @ L1266-1280
+    def _node_is_clean(self, pass_name, node) @ L1282-1292
+    def _mark_node_clean(self, pass_name, node, epoch, counter) @ L1294-1297
+    def _converged(self) @ L1299-1304
+    def remove_vmp_semantic_same_branches(self, cfg) @ L1306-1356
+    def _collect_unique_path_nodes(self, cfg, start_node, nodes_to_remove) @ L1358-1382
+    def faster_eliminate_dead_assignments(self, cfg, proj, keep_sp_changes_dae) @ L1435-1721
+    def remove_action_tracking(self, state) @ L1723-1738
+    def vmp_remove_bt_rdtsc_insts(self, cfg, inst_to_remove, rdtsc_ins_addr) @ L1739-1774
+    def inst_count(self, cfg) @ L1775-1784
+    def log_timing_results(self) @ L1786-1804
+    def merge_symbolic_expr_locations(self, all_symbolic_expr_locations, cur_symbolic_expr_locations) @ L1807-1811
+    def remove_redundant_ip_assignement(self, cfg) @ L1829-1855
+    def split_redundant_branch_themida(self, cfg) @ L1857-1950
+    def split_redundant_branch_obf(self, cfg, saved_same_guard_cond_to_merge) @ L1952-2038
+    def remove_segment_selector_vex_inst(self, cfg) @ L2040-2058
+    def pickle_dump_load_cfg(self, cfg, pickled_file_name, dump_or_load, force) @ L2060-2087
+    def try_decompilation(self, new_cfg, decomp_start_end_node_str, decomp_function_addresses, decomp_function_prototypes, semantic_verf_hooks, decomp_main_func_prototype, calls_as_rets) @ L2090-2314
+    def CAS_to_mov_simplification(self, cfg, proj) @ L2318-2347
+    def emulated_stack_pointer_tracker(self, cfg, proj, start_state, start_addr) @ L2348-2358
+    def create_virtualized_func_svg(self, virt_func, decomp_function_addresses) @ L2359-2399
+    def find_exit_stmt(self, irsb) @ L2401-2407
+    def create_new_node_with_block_id_addr(self, old_node, new_model, old_graph, new_block_id_embed_dict, end_node_block_ids, decomp_function_addresses, calls_as_rets) @ L2409-2553
+    def convert_addr_to_int(self, addr, block_id, stmt_idx) @ L2555-2561
+    def remove_call_to_next_addr(self, cfg) @ L2564-2578
+    def replace_jumpkinds(self, new_cfg) @ L2581-2604
+    def symbolizer(self, cfg, proj, start_addr, q, start_state, options, prev_symbolic_expr_locations) @ L2607-2789
+    def symbolify_exprs(self, proj, symbolic_expr_locations, start_addr, start_state, cfg_fast_graph, remove_insts, avoid_runs) @ L2792-2821
+    def remove_push_ret(self, cfg, proj, start_addr, start_state, options, decomp_function_addresses) @ L2826-2882
+    def keep_only_one_graph(self, cfg, start_addr) @ L2886-2898
+    def remove_non_local_variable_dep_branches(self, cfg, proj, start_state, start_addr, user_input, cfg_fast_graph, avoid_runs) @ L2900-3041
+    def remove_useless_jump_instructions(self, cfg, keep_sp_changes_dae) @ L3046-3097
+    def remove_vex_bs(self, cfg, proj, start_addr, start_state, orig_cfg) @ L3101-3155
+    def join_basic_blocks(self, cfg, proj, start_addr, start_state, skip_call_ret) @ L3161-3271
+    def _is_vex_atomic_retry_exit(irsb, exit_stmt, stmt_idx) @ L3274-3289
+    def convert_to_data_sensitive_irsb(self, cfg, proj, start_state) @ L3292-3406
+    def perform_semantic_verification(self, cfg, proj, start_state, start_addr, semantic_verf_hooks) @ L3408-3457
+    def convert_to_atom(self, vex_inst, tyenv, byte_width) @ L3460-3467
+    def simplify_vex_expr_to_ast(self, expr, tyenv, byte_width, node, sub_graph, cur_stmt_node) @ L3469-3514
+    def remove_redundant_Get_Put(self, cfg, proj, start_state) @ L3518-3622
+    def _vex_const_value(expr) @ L3627-3628
+    def _vex_expr_key(expr) @ L3631-3642
+    def _vex_zero_const_for_tmp(tyenv, tmp_idx) @ L3645-3647
+    def _vex_bits_for_tmp(tyenv, tmp_idx) @ L3650-3654
+    def _vex_mask_for_tmp(tyenv, tmp_idx) @ L3657-3659
+    def _vex_make_const_like(const_expr, value) @ L3662-3667
+    def _vex_const_and_var_arg(expr) @ L3670-3678
+    def _vex_expr_depth(expr) @ L3681-3686
+    def _vex_inline_expr_children(expr) @ L3689-3695
+    def _vex_inline_expr_depth(expr) @ L3698-3704
+    def _vex_inline_expr_size(expr) @ L3707-3713
+    def _vex_pure_operand_inline_allowed(expr) @ L3716-3736
+    def _vex_get_offsets(expr) @ L3739-3745
+    def _vex_has_put_barrier(statements, start_idx, end_idx, get_offsets) @ L3748-3754
+    def _vex_const_binop_inline_allowed(expr) @ L3757-3763
+    def _vex_same_value_exprs(self, expr0, expr1, tmp_expr_keys) @ L3765-3775
+    def _vex_identity_replacement(self, stmt, tmp_expr_keys, tyenv) @ L3777-3807
+    def _vex_const_chain_replacement(self, stmt, tmp_exprs, tyenv) @ L3809-3853
+    def _vex_shift_expr(self, expr, tmp_exprs) @ L3855-3874
+    def _vex_rotate_replacement(self, stmt, tmp_exprs, tyenv) @ L3876-3909
+    def _vex_masked_shift_replacement(self, stmt, tmp_exprs) @ L3911-3927
+    def _vex_inline_single_use_const_binop_predecessors(self, node) @ L3929-3988
+    def _vex_inline_single_use_pure_operands(self, node, max_pred_depth, max_result_depth, max_result_size, max_replacements_per_stmt) @ L3990-4070
+    def simplify_or_zero_vex_inst(self, cfg) @ L4073-4178
+    def run_pre_decompilation_vex_simplifications(self, cfg, proj, start_state, keep_sp_changes_dae) @ L4181-4204
+    def _vex_expr_uses_get_offset(expr, reg_offset) @ L4207-4222
+    def _vex_stmt_uses_get_offset(stmt, reg_offset) @ L4225-4229
+    def _vex_stmt_may_observe_sp(stmt) @ L4232-4233
+    def remove_overwritten_sp_updates(self, cfg, proj) @ L4236-4282
+    def _vex_stmt_count(cfg) @ L4285-4290
+    def run_post_sp_cleanup_dae(self, cfg, proj, keep_sp_changes_dae, iterations) @ L4293-4308
+    def _vex_type_size(self, ty) @ L4310-4316
+    def _vex_expr_size(self, expr, tyenv) @ L4318-4322
+    def _vex_expr_has_load(expr) @ L4325-4331
+    def _vex_stmt_has_load(stmt) @ L4334-4338
+    def _vex_get_ranges(expr, tyenv) @ L4341-4351
+    def _vex_put_may_overlap_get_ranges(put_offset, put_size, get_ranges) @ L4354-4364
+    def _invalidate_local_memory_facts_for_put(self, pending_stores, stmt, tyenv) @ L4366-4370
+    def _collect_conservative_local_memory_rewrites(self, irsb) @ L4372-4428
+    def remove_conservative_local_memory_redundancies(self, cfg) @ L4431-4478
+    def remove_redundant_assignment(self, cfg, proj, start_state) @ L4482-4580
+    def _vex_type_size(self, ty) @ L4582-4588
+    def _memory_atom_addr_key(atom) @ L4591-4602
+    def _is_zero_vex_expr(expr) @ L4605-4606
+    def _is_same_vex_addr(a, b) @ L4609-4610
+    def _vex_expr_size(self, expr, tyenv) @ L4612-4616
+    def _vex_const_signed_value(self, const) @ L4618-4627
+    def _vex_const_expr_signed_value(self, expr, tmp_constants) @ L4629-4634
+    def _vex_stack_addr_offset(self, expr, tmp_stack_offsets, reg_stack_offsets, tmp_constants) @ L4636-4667
+    def _remove_overlapping_stack_stores(stores, offset, size) @ L4670-4676
+    def _try_make_local_stack_replacement(self, stores, offset, load_size, load_endness) @ L4678-4696
+    def _collect_local_store_load_replacements(self, irsb) @ L4698-4762
+    def _try_make_redundant_store_load_replacement(self, irsb, defs_at_use, use_stmt_idx) @ L4764-4822
+    def remove_redundant_store_load(self, cfg, proj, start_state) @ L4826-4951
+    def testing_new_improved_whole_vm_RDA_deadassignment_elimination(self, cfg, proj, keep_sp_changes_dae) @ L4958-5109
+    def eliminate_dead_simprocedures(self, cfg, proj, simprocedures_to_remove) @ L5111-5148
+    def _eliminate_dead_assignments(self, cfg, proj, keep_sp_changes_dae) @ L5153-5407
+    def find_index_of_IMark(self, imark_addr, statements, stmt_idx) @ L5408-5415
+    def block_arithmetic_simplifications_using_dep_graph(self, cfg, proj) @ L5419-5845
+    def block_arithmetic_simplifications(self, cfg, proj, start_state) @ L5848-6200
+    def new_model_without_fakeret(self, old_graph, proj, identifier) @ L6202-6260
+    def new_model_without_terminator_graph(self, old_graph, proj, identifier) @ L6263-6307
+    def new_model_graph(self, old_graph, proj, identifier) @ L6310-6348
+    def release_memory(self, cfg, proj) @ L6355-6364
+    def data_sensitive_graph(self, filename, start_addr, start_state, cfg_fast_graph, avoid_runs, remove_insts, unroll_same_vpc_loop) @ L6368-6408
+    def constant_propagation(self, cfg, proj, start_addr, q, start_state, options, prev_symbolic_expr_locations_blockwise) @ L6411-6529
+    def remove_junk(self, cfg, proj, start_addr, start_state) @ L6532-6583
+    def add_fake_node_for_DCE(self, cfg) @ L6617-6643
+    def dead_code_elimination(self, cfg, proj, start_addr, start_state) @ L6647-6757
+    def super_graph(self, cfg) @ L6761-6781
+    def draw_graph(self, cfg, filename, start_node_str, without_insts, super_graph_only) @ L6783-6849
+    def draw_png_graph(self, cfg, filename) @ L6851-6864
+    def draw_original_graph(self, cfg, filename, proj) @ L6867-6893
+    def compare_vex(self, initial_cfg, final_cfg, folder_name) @ L6896-7033
+    def pattern_match_to_x86_instructions(self, final_cfg, orig_cfg, proj, folder_name) @ L7035-7259
+=== cfg\cfg_vm_deobfuscation.py (4670 lines) ===
+  class DataSensitiveEngine(SimEngineFailure, SimEngineSyscall, HooksMixin, SimEngineUnicorn, SuperFastpathMixin, TrackActionsMixin, SimInspectMixin, HeavyResilienceMixin, SootMixin, DataSensitiveHeavyVEXMixin) @ L44-45
+  def annotate_with_new_replacements(state, variable, annotation) @ L47-54
+  class VMProgramCounterAnnotation(claripy.Annotation) @ L56-70
+    def __init__(self, taint) @ L57-59
+    def eliminatable(self) @ L62-63
+    def relocatable(self) @ L66-67
+    def relocate(self, src, dst) @ L69-70
+  class DataRegionAnnotation(claripy.Annotation) @ L72-86
+    def __init__(self, taint) @ L73-75
+    def eliminatable(self) @ L78-79
+    def relocatable(self) @ L82-83
+    def relocate(self, src, dst) @ L85-86
+  class VMStackVariableAnnotation(claripy.Annotation) @ L88-102
+    def __init__(self, taint) @ L89-91
+    def eliminatable(self) @ L94-95
+    def relocatable(self) @ L98-99
+    def relocate(self, src, dst) @ L101-102
+  class StackTouchedAnnotation(claripy.Annotation) @ L105-119
+    def __init__(self, taint) @ L106-108
+    def eliminatable(self) @ L111-112
+    def relocatable(self) @ L115-116
+    def relocate(self, src, dst) @ L118-119
+  class StackPointerAnnotation(claripy.Annotation) @ L121-135
+    def __init__(self, taint) @ L122-124
+    def eliminatable(self) @ L127-128
+    def relocatable(self) @ L131-132
+    def relocate(self, src, dst) @ L134-135
+  class VMInstructionAnnotation(claripy.Annotation) @ L137-151
+    def __init__(self, taint) @ L138-140
+    def eliminatable(self) @ L143-144
+    def relocatable(self) @ L147-148
+    def relocate(self, src, dst) @ L150-151
+  class EmulatedCFGVisitor(GraphVisitor) @ L154-176
+    def __init__(self, graph, start) @ L156-161
+    def startpoints(self) @ L163-164
+    def successors(self, node) @ L166-167
+    def predecessors(self, node) @ L169-170
+    def sort_nodes(self, nodes) @ L172-176
+  class StorageState() @ L179-234
+    def __init__(self, concrete_states) @ L181-182
+    def __repr__(self) @ L184-185
+    def copy(self) @ L187-188
+    def merge(self, other) @ L190-192
+    def _merge_concrete_states(self, other) @ L194-209
+    def concrete_states(self) @ L212-213
+    def concrete_states(self, v) @ L216-217
+    def get_concrete_state(self, block_id) @ L219-234
+  class CFGJob(CFGJobBase) @ L237-273
+    def __init__(self) @ L238-258
+    def block_id(self) @ L261-266
+    def is_syscall(self) @ L269-270
+    def __hash__(self) @ L272-273
+  class PendingJob() @ L276-323
+    def __init__(self, caller_func_addr, returning_source, state, src_block_id, src_exit_stmt_idx, src_exit_ins_addr, call_stack) @ L277-304
+    def __repr__(self) @ L306-308
+    def __hash__(self) @ L310-314
+    def __eq__(self, other) @ L316-323
+  class CFGVMDeobfuscation(ForwardAnalysis, CFGBase) @ L326-4667
+    def __init__(self, context_sensitivity_level, data_sensitive, start, avoid_runs, enable_function_hints, call_depth, call_tracing_filter) @ L333-578
+    def copy(self) @ L584-610
+    def resume(self, starts, max_steps) @ L612-634
+    def remove_cycles(self) @ L636-660
+    def downsize(self) @ L662-670
+    def unroll_loops(self, max_loop_unrolling_times) @ L672-725
+    def force_unroll_loops(self, max_loop_unrolling_times) @ L727-843
+    def immediate_dominators(self, start, target_graph) @ L845-855
+    def immediate_postdominators(self, end, target_graph) @ L857-867
+    def remove_fakerets(self) @ L869-877
+    def get_topological_order(self, cfg_node) @ L879-890
+    def get_subgraph(self, starting_node, block_addresses) @ L892-927
+    def get_function_subgraph(self, start, max_call_depth) @ L929-983
+    def context_sensitivity_level(self) @ L986-987
+    def __setstate__(self, s) @ L993-1001
+    def __getstate__(self) @ L1003-1016
+    def graph(self) @ L1023-1024
+    def unresolvables(self) @ L1027-1034
+    def deadends(self) @ L1037-1049
+    def _sanitize_parameters(self) @ L1057-1090
+    def _sanitize_starts(self) @ L1092-1118
+    def _job_key(self, job) @ L1123-1132
+    def _job_sorting_key(self, job) @ L1134-1152
+    def is_annotation_touched(self, expr, annotation_type) @ L1154-1158
+    def annotate_vm_instruction(self, state) @ L1160-1163
+    def annotate_stack_read_value(self, state) @ L1165-1167
+    def disable_indirect_jumps(self, state) @ L1170-1171
+    def _initial_abstract_state(self, node) @ L1173-1185
+    def _merge_states(self, node) @ L1187-1188
+    def _run_on_node(self, node, abstract_state) @ L1194-1242
+    def _pre_analysis(self) @ L1244-1276
+    def show_annotations(self, state) @ L1279-1282
+    def _intra_analysis(self) @ L1284-1293
+    def _job_queue_empty(self) @ L1295-1302
+    def _create_initial_state(self, ip, jumpkind) @ L1315-1352
+    def _get_one_pending_job(self) @ L1354-1401
+    def _process_hints(self, analyzed_addrs) @ L1403-1431
+    def _post_analysis(self) @ L1433-1456
+    def _ctf_unwrap_expr(expr) @ L1461-1465
+    def _ctf_project_fd_read_pos_mode_enabled(project, setting) @ L1468-1485
+    def _ctf_eval_state_one(cls, state, expr) @ L1488-1510
+    def _ctf_state_fd_positions(cls, state) @ L1513-1537
+    def _ctf_fd_read_pos_finder_enabled_for_state(self, state) @ L1539-1550
+    def _ctf_update_fd_read_pos_successors(self, initial_state, sim_successors) @ L1552-1632
+    def _state_cur_vm_reg(state) @ L1635-1639
+    def _record_vpc_reg_for_merge_point(self, block_id, is_merge_point, states) @ L1641-1667
+    def _pre_job_handling(self, job) @ L1669-2406
+    def _merge_jobs(self) @ L2408-2430
+    def _get_successors(self, job) @ L2432-2605
+    def _post_job_handling(self, job, new_jobs, successors) @ L2607-2626
+    def _post_process_successors(self, input_state, sim_successors, successors) @ L2628-2664
+    def _post_handle_job_debug(self, job, successors) @ L2666-2707
+    def _iteratively_clean_pending_exits(self) @ L2709-2744
+    def _clean_pending_exits(self) @ L2746-2802
+    def _pre_handle_successor_state(self, extra_info, jumpkind, target_addr) @ L2806-2821
+    def _handle_successor(self, job, successor, successors) @ L2823-3020
+    def _handle_job_without_successors(self, job, irsb, insn_addrs) @ L3022-3055
+    def _handle_actions(self, state, current_run, func, sp_addr, accessed_registers) @ L3059-3099
+    def _graph_get_node(self, node_key, terminator_for_nonexistent_node) @ L3103-3148
+    def _graph_add_edge(self, src_node_key, dst_node_key) @ L3150-3167
+    def _update_function_transition_graph(self, src_node_key, dst_node_key, jumpkind, ins_addr, stmt_idx, confirmed) @ L3169-3288
+    def _update_function_callsites(self, noreturns) @ L3290-3310
+    def _add_additional_edges(self, input_state, sim_successors, cfg_node, successors) @ L3312-3339
+    def _filter_insane_successors(self, successors) @ L3341-3376
+    def _remove_non_return_edges(self) @ L3378-3407
+    def _convert_indirect_jump_targets_to_states(job, indirect_jump_targets) @ L3418-3442
+    def _try_resolving_indirect_jumps(self, sim_successors, cfg_node, func_addr, successors, exception_info, artifacts) @ L3444-3604
+    def _backward_slice_indirect(self, cfgnode, sim_successors, current_function_addr) @ L3606-3721
+    def _symbolically_back_traverse(self, current_block, block_artifacts, cfg_node) @ L3723-3852
+    def _get_symbolic_function_initial_state(self, function_addr, fastpath_mode_state) @ L3854-3909
+    def _search_for_function_hints(self, successor_state) @ L3913-3961
+    def _get_simsuccessors(self, addr, job, current_function_addr) @ L3965-4142
+    def _create_new_call_stack(self, addr, all_jobs, job, exit_target, jumpkind) @ L4144-4244
+    def _create_cfgnode(self, sim_successors, call_stack, vm_vpc, func_addr, block_id, depth, exception_info) @ L4246-4314
+    def _detect_loops(self, loop_callback) @ L4318-4337
+    def _refine_function_arguments(self, func, callsites) @ L4342-4437
+    def _immediate_dominators(self, node, target_graph, reverse_graph) @ L4441-4498
+    def _is_indirect_jump(_, sim_successors) @ L4505-4519
+    def _generate_block_id(call_stack_suffix, vm_vpc, block_addr, is_syscall) @ L4522-4525
+    def _block_id_repr(block_id) @ L4528-4529
+    def _block_id_callstack_key(block_id) @ L4532-4533
+    def _block_id_addr(block_id) @ L4536-4537
+    def _block_id_current_func_addr(block_id) @ L4540-4551
+    def _is_call_jumpkind(jumpkind) @ L4558-4561
+    def _push_unresolvable_run(self, block_address) @ L4563-4569
+    def _is_address_executable(self, address) @ L4571-4582
+    def _update_thumb_addrs(self, simsuccessors, state) @ L4584-4594
+    def _get_callsites(self, function_address) @ L4596-4610
+    def _get_nx_paths(self, begin, end) @ L4612-4630
+    def _quasi_topological_sort(self) @ L4632-4654
+    def _reset_state_mode(self, state, mode) @ L4656-4667
+=== cfg\cfg_concrete_execution.py (3628 lines) ===
+  class EmulatedCFGVisitor(GraphVisitor) @ L41-73
+    def __init__(self, graph, start) @ L43-47
+    def startpoints(self) @ L49-50
+    def successors(self, node) @ L52-53
+    def next_node(self, node) @ L55-64
+    def predecessors(self, node) @ L66-67
+    def sort_nodes(self, nodes) @ L69-73
+  class CFGJob(CFGJobBase) @ L75-111
+    def __init__(self) @ L76-96
+    def block_id(self) @ L99-104
+    def is_syscall(self) @ L107-108
+    def __hash__(self) @ L110-111
+  class PendingJob() @ L114-159
+    def __init__(self, caller_func_addr, returning_source, state, src_block_id, src_exit_stmt_idx, src_exit_ins_addr, call_stack) @ L115-140
+    def __repr__(self) @ L142-144
+    def __hash__(self) @ L146-150
+    def __eq__(self, other) @ L152-159
+  class CFGConcreteExecution(ForwardAnalysis, CFGBase) @ L162-3625
+    def __init__(self, context_sensitivity_level, start, avoid_runs, enable_function_hints, call_depth, call_tracing_filter, initial_state) @ L169-355
+    def copy(self) @ L361-387
+    def resume(self, starts, max_steps) @ L389-411
+    def remove_cycles(self) @ L413-437
+    def downsize(self) @ L439-447
+    def unroll_loops(self, max_loop_unrolling_times) @ L449-502
+    def force_unroll_loops(self, max_loop_unrolling_times) @ L504-620
+    def immediate_dominators(self, start, target_graph) @ L622-632
+    def immediate_postdominators(self, end, target_graph) @ L634-644
+    def remove_fakerets(self) @ L646-654
+    def get_topological_order(self, cfg_node) @ L656-667
+    def get_subgraph(self, starting_node, block_addresses) @ L669-704
+    def get_function_subgraph(self, start, max_call_depth) @ L706-760
+    def context_sensitivity_level(self) @ L763-764
+    def __setstate__(self, s) @ L770-778
+    def __getstate__(self) @ L780-793
+    def graph(self) @ L800-801
+    def unresolvables(self) @ L804-811
+    def deadends(self) @ L814-826
+    def _sanitize_parameters(self) @ L834-867
+    def _sanitize_starts(self) @ L869-895
+    def _job_key(self, job) @ L900-909
+    def _job_sorting_key(self, job) @ L911-929
+    def _initial_abstract_state(self, node) @ L931-935
+    def _merge_states(self, node) @ L937-938
+    def _analysis_core_graph(self) @ L940-967
+    def _run_on_node(self, node, abstract_state) @ L970-1037
+    def _pre_analysis(self) @ L1039-1071
+    def _intra_analysis(self) @ L1073-1082
+    def _job_queue_empty(self) @ L1084-1101
+    def _create_initial_state(self, ip, jumpkind) @ L1103-1140
+    def _get_one_pending_job(self) @ L1142-1187
+    def _process_hints(self, analyzed_addrs) @ L1189-1217
+    def _post_analysis(self) @ L1219-1239
+    def _pre_job_handling(self, job) @ L1243-1422
+    def _get_successors(self, job) @ L1424-1592
+    def _post_job_handling(self, job, new_jobs, successors) @ L1594-1613
+    def _post_process_successors(self, input_state, sim_successors, successors) @ L1615-1651
+    def _post_handle_job_debug(self, job, successors) @ L1653-1694
+    def _iteratively_clean_pending_exits(self) @ L1696-1731
+    def _clean_pending_exits(self) @ L1733-1789
+    def _pre_handle_successor_state(self, extra_info, jumpkind, target_addr) @ L1793-1808
+    def _handle_successor(self, job, successor, successors) @ L1810-1996
+    def _handle_job_without_successors(self, job, irsb, insn_addrs) @ L1998-2031
+    def _handle_actions(self, state, current_run, func, sp_addr, accessed_registers) @ L2035-2075
+    def _graph_get_node(self, node_key, terminator_for_nonexistent_node) @ L2079-2123
+    def _graph_add_edge(self, src_node_key, dst_node_key) @ L2125-2142
+    def _update_function_transition_graph(self, src_node_key, dst_node_key, jumpkind, ins_addr, stmt_idx, confirmed) @ L2144-2263
+    def _update_function_callsites(self, noreturns) @ L2265-2285
+    def _add_additional_edges(self, input_state, sim_successors, cfg_node, successors) @ L2287-2314
+    def _filter_insane_successors(self, successors) @ L2316-2350
+    def _remove_non_return_edges(self) @ L2352-2381
+    def _convert_indirect_jump_targets_to_states(job, indirect_jump_targets) @ L2392-2416
+    def _try_resolving_indirect_jumps(self, sim_successors, cfg_node, func_addr, successors, exception_info, artifacts) @ L2418-2578
+    def _backward_slice_indirect(self, cfgnode, sim_successors, current_function_addr) @ L2580-2695
+    def _symbolically_back_traverse(self, current_block, block_artifacts, cfg_node) @ L2697-2826
+    def _get_symbolic_function_initial_state(self, function_addr, fastpath_mode_state) @ L2828-2883
+    def _search_for_function_hints(self, successor_state) @ L2887-2935
+    def _get_simsuccessors(self, addr, job, current_function_addr) @ L2939-3102
+    def _create_new_call_stack(self, addr, all_jobs, job, exit_target, jumpkind) @ L3104-3204
+    def _create_cfgnode(self, sim_successors, call_stack, func_addr, block_id, depth, exception_info) @ L3206-3272
+    def _detect_loops(self, loop_callback) @ L3276-3295
+    def _refine_function_arguments(self, func, callsites) @ L3300-3395
+    def _immediate_dominators(self, node, target_graph, reverse_graph) @ L3399-3456
+    def _is_indirect_jump(_, sim_successors) @ L3463-3477
+    def _generate_block_id(call_stack_suffix, block_addr, is_syscall) @ L3480-3483
+    def _block_id_repr(block_id) @ L3486-3487
+    def _block_id_callstack_key(block_id) @ L3490-3491
+    def _block_id_addr(block_id) @ L3494-3495
+    def _block_id_current_func_addr(block_id) @ L3498-3509
+    def _is_call_jumpkind(jumpkind) @ L3516-3519
+    def _push_unresolvable_run(self, block_address) @ L3521-3527
+    def _is_address_executable(self, address) @ L3529-3540
+    def _update_thumb_addrs(self, simsuccessors, state) @ L3542-3552
+    def _get_callsites(self, function_address) @ L3554-3568
+    def _get_nx_paths(self, begin, end) @ L3570-3588
+    def _quasi_topological_sort(self) @ L3590-3612
+    def _reset_state_mode(self, state, mode) @ L3614-3625
+=== cfg\emulated_stack_pointer_tracker.py (3774 lines) ===
+  class BottomType() @ L48-54
+    def __repr__(self) @ L53-54
+  class SpTrackerEngine(SimEngineFailure, SimEngineSyscall, HooksMixin, SimEngineUnicorn, SuperFastpathMixin, TrackActionsMixin, SimInspectMixin, HeavyResilienceMixin, SootMixin, DataSensitiveHeavyVEXMixin) @ L60-118
+    def _set_post_state(self, ins_addr, abstract_state) @ L62-78
+    def _set_pre_state(self, ins_addr, abstract_state) @ L79-94
+    def handle_vex_block(self, irsb) @ L95-118
+  class StorageState() @ L121-176
+    def __init__(self, concrete_states) @ L123-125
+    def __repr__(self) @ L126-127
+    def copy(self) @ L129-130
+    def merge(self, other) @ L132-134
+    def _merge_concrete_states(self, other) @ L136-151
+    def concrete_states(self) @ L154-155
+    def concrete_states(self, v) @ L158-159
+    def get_concrete_state(self, block_id) @ L161-176
+  class EmulatedCFGVisitor(GraphVisitor) @ L179-211
+    def __init__(self, graph, start) @ L181-185
+    def startpoints(self) @ L187-188
+    def successors(self, node) @ L190-191
+    def next_node(self, node) @ L193-202
+    def predecessors(self, node) @ L204-205
+    def sort_nodes(self, nodes) @ L207-211
+  class CFGJob(CFGJobBase) @ L213-249
+    def __init__(self) @ L214-234
+    def block_id(self) @ L237-242
+    def is_syscall(self) @ L245-246
+    def __hash__(self) @ L248-249
+  class PendingJob() @ L252-297
+    def __init__(self, caller_func_addr, returning_source, state, src_block_id, src_exit_stmt_idx, src_exit_ins_addr, call_stack) @ L253-278
+    def __repr__(self) @ L280-282
+    def __hash__(self) @ L284-288
+    def __eq__(self, other) @ L290-297
+  class EmulatedStackPointerTracker(ForwardAnalysis, CFGBase) @ L300-3771
+    def __init__(self, context_sensitivity_level, start, avoid_runs, enable_function_hints, call_depth, call_tracing_filter, initial_state) @ L307-493
+    def copy(self) @ L499-525
+    def resume(self, starts, max_steps) @ L527-549
+    def remove_cycles(self) @ L551-575
+    def downsize(self) @ L577-585
+    def unroll_loops(self, max_loop_unrolling_times) @ L587-640
+    def force_unroll_loops(self, max_loop_unrolling_times) @ L642-758
+    def immediate_dominators(self, start, target_graph) @ L760-770
+    def immediate_postdominators(self, end, target_graph) @ L772-782
+    def remove_fakerets(self) @ L784-792
+    def get_topological_order(self, cfg_node) @ L794-805
+    def get_subgraph(self, starting_node, block_addresses) @ L807-842
+    def get_function_subgraph(self, start, max_call_depth) @ L844-898
+    def _state_for(self, addr, pre_or_post) @ L900-908
+    def _offset_for(self, addr, pre_or_post, reg) @ L910-924
+    def offset_after(self, addr, reg) @ L926-927
+    def offset_before(self, addr, reg) @ L929-930
+    def context_sensitivity_level(self) @ L933-934
+    def __setstate__(self, s) @ L940-948
+    def __getstate__(self) @ L950-963
+    def graph(self) @ L970-971
+    def unresolvables(self) @ L974-981
+    def deadends(self) @ L984-996
+    def _sanitize_parameters(self) @ L1004-1037
+    def _sanitize_starts(self) @ L1039-1065
+    def _job_key(self, job) @ L1070-1079
+    def _job_sorting_key(self, job) @ L1081-1099
+    def _initial_abstract_state(self, node) @ L1101-1105
+    def _merge_states(self, node) @ L1107-1108
+    def _analysis_core_graph(self) @ L1110-1137
+    def _run_on_node(self, node, abstract_state) @ L1140-1183
+    def _pre_analysis(self) @ L1185-1217
+    def _intra_analysis(self) @ L1219-1228
+    def _job_queue_empty(self) @ L1230-1247
+    def _create_initial_state(self, ip, jumpkind) @ L1249-1286
+    def _get_one_pending_job(self) @ L1288-1333
+    def _process_hints(self, analyzed_addrs) @ L1335-1363
+    def _post_analysis(self) @ L1365-1385
+    def _pre_job_handling(self, job) @ L1389-1568
+    def _get_successors(self, job) @ L1570-1738
+    def _post_job_handling(self, job, new_jobs, successors) @ L1740-1759
+    def _post_process_successors(self, input_state, sim_successors, successors) @ L1761-1797
+    def _post_handle_job_debug(self, job, successors) @ L1799-1840
+    def _iteratively_clean_pending_exits(self) @ L1842-1877
+    def _clean_pending_exits(self) @ L1879-1935
+    def _pre_handle_successor_state(self, extra_info, jumpkind, target_addr) @ L1939-1954
+    def _handle_successor(self, job, successor, successors) @ L1956-2142
+    def _handle_job_without_successors(self, job, irsb, insn_addrs) @ L2144-2177
+    def _handle_actions(self, state, current_run, func, sp_addr, accessed_registers) @ L2181-2221
+    def _graph_get_node(self, node_key, terminator_for_nonexistent_node) @ L2225-2269
+    def _graph_add_edge(self, src_node_key, dst_node_key) @ L2271-2288
+    def _update_function_transition_graph(self, src_node_key, dst_node_key, jumpkind, ins_addr, stmt_idx, confirmed) @ L2290-2409
+    def _update_function_callsites(self, noreturns) @ L2411-2431
+    def _add_additional_edges(self, input_state, sim_successors, cfg_node, successors) @ L2433-2460
+    def _filter_insane_successors(self, successors) @ L2462-2496
+    def _remove_non_return_edges(self) @ L2498-2527
+    def _convert_indirect_jump_targets_to_states(job, indirect_jump_targets) @ L2538-2562
+    def _try_resolving_indirect_jumps(self, sim_successors, cfg_node, func_addr, successors, exception_info, artifacts) @ L2564-2724
+    def _backward_slice_indirect(self, cfgnode, sim_successors, current_function_addr) @ L2726-2841
+    def _symbolically_back_traverse(self, current_block, block_artifacts, cfg_node) @ L2843-2972
+    def _get_symbolic_function_initial_state(self, function_addr, fastpath_mode_state) @ L2974-3029
+    def _search_for_function_hints(self, successor_state) @ L3033-3081
+    def _get_simsuccessors(self, addr, job, current_function_addr) @ L3085-3248
+    def _create_new_call_stack(self, addr, all_jobs, job, exit_target, jumpkind) @ L3250-3350
+    def _create_cfgnode(self, sim_successors, call_stack, func_addr, block_id, depth, exception_info) @ L3352-3418
+    def _detect_loops(self, loop_callback) @ L3422-3441
+    def _refine_function_arguments(self, func, callsites) @ L3446-3541
+    def _immediate_dominators(self, node, target_graph, reverse_graph) @ L3545-3602
+    def _is_indirect_jump(_, sim_successors) @ L3609-3623
+    def _generate_block_id(call_stack_suffix, block_addr, is_syscall) @ L3626-3629
+    def _block_id_repr(block_id) @ L3632-3633
+    def _block_id_callstack_key(block_id) @ L3636-3637
+    def _block_id_addr(block_id) @ L3640-3641
+    def _block_id_current_func_addr(block_id) @ L3644-3655
+    def _is_call_jumpkind(jumpkind) @ L3662-3665
+    def _push_unresolvable_run(self, block_address) @ L3667-3673
+    def _is_address_executable(self, address) @ L3675-3686
+    def _update_thumb_addrs(self, simsuccessors, state) @ L3688-3698
+    def _get_callsites(self, function_address) @ L3700-3714
+    def _get_nx_paths(self, begin, end) @ L3716-3734
+    def _quasi_topological_sort(self) @ L3736-3758
+    def _reset_state_mode(self, state, mode) @ L3760-3771
+=== propagator_emulated\propagator_emulated.py (1346 lines) ===
+  class PropagatorEmulatedEngine(SimEngineFailure, SimEngineSyscall, HooksMixin, SimEngineUnicorn, SuperFastpathMixin, TrackActionsMixin, SimInspectMixin, HeavyResilienceMixin, SootMixin, HeavyVEXMixin) @ L37-433
+    def __init__(self) @ L38-39
+    def check_args_is_top(self, expr) @ L41-47
+    def _handle_vex_expr_Binop(self, expr) @ L50-58
+    def _handle_vex_expr_Triop(self, expr) @ L60-64
+    def _handle_vex_expr_Qop(self, expr) @ L66-70
+    def is_symbolized(self, expr) @ L72-76
+    def _handle_vex_expr(self, expr) @ L168-227
+    def _perform_vex_expr_Load(self, addr, ty, endness) @ L229-418
+    def _handle_vex_defaultexit(self, expr, jumpkind) @ L420-428
+    def _handle_vex_stmt_Exit(self, stmt) @ L430-433
+  class EmulatedCFGVisitor(GraphVisitor) @ L436-457
+    def __init__(self, graph, start) @ L438-442
+    def startpoints(self) @ L444-445
+    def successors(self, node) @ L447-448
+    def predecessors(self, node) @ L450-451
+    def sort_nodes(self, nodes) @ L453-457
+  class PropagatorState() @ L461-557
+    def __init__(self, arch, replacements, concrete_states) @ L464-468
+    def __repr__(self) @ L470-471
+    def copy(self) @ L473-474
+    def merge(self) @ L476-489
+    def add_replacement(self, codeloc, old, new) @ L492-493
+    def top(bits) @ L496-510
+    def is_top(expr) @ L513-528
+    def _get_weakref(self) @ L530-531
+    def concrete_states(self) @ L534-535
+    def concrete_states(self, v) @ L538-539
+    def get_concrete_state(self, block_id) @ L541-557
+  class PropagatorVEXState(PropagatorState) @ L561-684
+    def __init__(self, arch, replacements, concrete_states) @ L563-564
+    def __repr__(self) @ L567-568
+    def copy(self) @ L570-576
+    def merge(self, node) @ L578-629
+    def _merge_concrete_states(self, state0, state1) @ L631-643
+    def add_replacement(self, codeloc, old, new) @ L645-652
+    def _merge_replacements(self, replacements_0, replacements_1) @ L654-684
+  class PropagatorAILState(PropagatorState) @ L689-737
+    def __init__(self, arch, replacements) @ L691-693
+    def __repr__(self) @ L695-696
+    def copy(self) @ L698-704
+    def merge(self) @ L706-717
+    def store_variable(self, old, new) @ L719-721
+    def get_variable(self, old) @ L723-724
+    def remove_variable(self, old) @ L726-727
+    def filter_variables(self, atom) @ L729-737
+  class PropagatorEmulatedAnalysis(ForwardAnalysis, Analysis) @ L740-1344
+    def __init__(self, func, block, func_graph, base_state, max_iterations, load_callback, stack_pointer_tracker) @ L757-802
+    def _pre_analysis(self) @ L826-827
+    def _pre_job_handling(self, job) @ L829-830
+    def _initial_abstract_state(self, node) @ L832-846
+    def _merge_states(self, node) @ L848-856
+    def _run_on_node(self, node, abstract_state) @ L867-1269
+    def compare_concrete_states(self, abstract_state0, abstract_state1) @ L1271-1287
+    def _changed(self, replacements_0, replacements_1) @ L1289-1307
+    def _merge_replacements(self, replacements_0, replacements_1) @ L1309-1338
+    def _intra_analysis(self) @ L1340-1341
+    def _post_analysis(self) @ L1343-1344
+=== symbolizer\symbolizer.py (2080 lines) ===
+  def cur_time() @ L41-42
+  class PropagatorEmulatedEngine(SimEngineFailure, SimEngineSyscall, HooksMixin, SimEngineUnicorn, SuperFastpathMixin, SimInspectMixin, HeavyResilienceMixin, SootMixin, HeavyVEXMixin) @ L49-624
+    def __init__(self) @ L52-53
+    def _eval_solver_sig(sim_solver) @ L56-70
+    def _eval_cache_sig(self) @ L72-77
+    def _eval_one_cached(self, ast) @ L79-119
+    def _handle_vex_expr_DataSensitiveRdTmp(self, expr) @ L121-122
+    def is_symbolized(self, expr) @ L124-128
+    def _handle_vex_expr(self, expr) @ L129-258
+    def custom_simplify_ast(self, old_ast) @ L260-273
+    def _perform_vex_expr_Load(self, addr, ty, endness) @ L274-580
+    def should_replace_with_mba_var(self, expr_to_check, orig_addr, mba_split_cond) @ L582-609
+    def _handle_vex_defaultexit(self, expr, jumpkind) @ L611-619
+    def _handle_vex_stmt_Exit(self, stmt) @ L621-624
+  class EmulatedCFGVisitor(GraphVisitor) @ L627-648
+    def __init__(self, graph, start) @ L629-633
+    def startpoints(self) @ L635-636
+    def successors(self, node) @ L638-639
+    def predecessors(self, node) @ L641-642
+    def sort_nodes(self, nodes) @ L644-648
+  class PropagatorState() @ L652-745
+    def __init__(self, arch, replacements, concrete_states) @ L655-659
+    def __repr__(self) @ L661-662
+    def copy(self) @ L664-665
+    def merge(self) @ L667-680
+    def add_replacement(self, codeloc, old, new) @ L683-684
+    def top(bits) @ L687-700
+    def is_top(expr) @ L703-716
+    def _get_weakref(self) @ L718-719
+    def concrete_states(self) @ L722-723
+    def concrete_states(self, v) @ L726-727
+    def get_concrete_state(self, block_id) @ L729-745
+  class PropagatorVEXState(PropagatorState) @ L749-879
+    def __init__(self, arch, replacements, concrete_states) @ L751-752
+    def __repr__(self) @ L755-756
+    def copy(self) @ L758-763
+    def merge(self, node) @ L766-818
+    def _merge_concrete_states(self, state0, state1) @ L820-839
+    def add_replacement(self, codeloc, old, new) @ L841-848
+    def _merge_replacements(self, replacements_0, replacements_1) @ L850-874
+    def is_top_str(self, repl) @ L876-879
+  class PropagatorAILState(PropagatorState) @ L884-932
+    def __init__(self, arch, replacements) @ L886-888
+    def __repr__(self) @ L890-891
+    def copy(self) @ L893-899
+    def merge(self) @ L901-912
+    def store_variable(self, old, new) @ L914-916
+    def get_variable(self, old) @ L918-919
+    def remove_variable(self, old) @ L921-922
+    def filter_variables(self, atom) @ L924-932
+  class Symbolizer(ForwardAnalysis, Analysis) @ L935-2078
+    def __init__(self, func, block, func_graph, base_state, max_iterations, load_callback, stack_pointer_tracker) @ L952-1014
+    def _format_graph_start_candidates(candidates) @ L1039-1043
+    def _resolve_graph_start_node(G, start) @ L1046-1093
+    def back_edges_from_start(self, G, start) @ L1095-1133
+    def loop_headers_from_back_edges(self, back_edges) @ L1135-1139
+    def _get_and_update_input_state(self, node) @ L1141-1158
+    def _pre_analysis(self) @ L1160-1161
+    def _pre_job_handling(self, job) @ L1163-1164
+    def _mo_cmp(mo_self, mo_other, addr, size) @ L1168-1184
+    def _initial_abstract_state(self, node) @ L1186-1201
+    def _merge_states(self, node) @ L1203-1211
+    def _run_on_node(self, node, abstract_state) @ L1222-1913
+    def compare_concrete_states(self, conc_state0, conc_state1) @ L1920-1933
+    def changed_pages(self, plugin0, plugin1) @ L1935-1957
+    def changed_bytes(self, cur_page, other, page_addr) @ L1959-2022
+    def _changed(self, replacements_0, replacements_1) @ L2024-2025
+    def _merge_replacements(self, replacements_0, replacements_1) @ L2044-2066
+    def is_top_str(self, repl) @ L2068-2071
+    def _intra_analysis(self) @ L2074-2075
+    def _post_analysis(self) @ L2077-2078

@@ -1,0 +1,2843 @@
+{
+  "commit": "0fbbf3198af1d7dcef0c6270bf8b396477fff52b",
+  "selected_binaries_audited": 81,
+  "blind_pass": 0,
+  "blind_total": 236,
+  "programs": [
+    {
+      "program": "00-hello_world",
+      "orig_size": 4096,
+      "orig_ep": "0x1000",
+      "orig_pdata": 2,
+      "selected_count": 1,
+      "pdb_matched": 1,
+      "matched_rvas": {
+        "entry": "0x1000"
+      },
+      "variants": {
+        "A": {
+          "size": 2475520,
+          "ep": "0x1000",
+          "ep_same_as_orig": true,
+          "pdata": 5,
+          "vmp_sec": {
+            "name": ".'BZ",
+            "rva": "0x5000",
+            "raw_size": 2470912,
+            "entropy": 7.099
+          },
+          "blind_fns": {
+            "entry": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400d1c19, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2496000,
+          "ep": "0x1000",
+          "ep_same_as_orig": true,
+          "pdata": 5,
+          "vmp_sec": {
+            "name": ".w5m",
+            "rva": "0x5000",
+            "raw_size": 2491392,
+            "entropy": 7.104
+          },
+          "blind_fns": {
+            "entry": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14000e5da, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2455040,
+          "ep": "0x1000",
+          "ep_same_as_orig": true,
+          "pdata": 5,
+          "vmp_sec": {
+            "name": ".c /",
+            "rva": "0x5000",
+            "raw_size": 2450432,
+            "entropy": 7.12
+          },
+          "blind_fns": {
+            "entry": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "01-arithmetic",
+      "orig_size": 6144,
+      "orig_ep": "0x13a0",
+      "orig_pdata": 4,
+      "selected_count": 11,
+      "pdb_matched": 11,
+      "matched_rvas": {
+        "op_sub": "0x1010",
+        "op_mul": "0x1020",
+        "op_xor": "0x1030",
+        "op_and": "0x1040",
+        "op_or": "0x1050",
+        "op_not": "0x1060",
+        "op_neg": "0x1070",
+        "op_shl": "0x1080",
+        "op_shr": "0x1090",
+        "op_mixed": "0x10a0",
+        "op_xorshift": "0x10d0"
+      },
+      "variants": {
+        "A": {
+          "size": 2536448,
+          "ep": "0x13a0",
+          "ep_same_as_orig": true,
+          "pdata": 6,
+          "vmp_sec": {
+            "name": ".a6)",
+            "rva": "0x6000",
+            "raw_size": 2529792,
+            "entropy": 7.126
+          },
+          "blind_fns": {
+            "op_sub": {
+              "rva": "0x1010",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1010 (entry=0x140189f91, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_mul": {
+              "rva": "0x1020",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1020 (entry=0x1400d8551, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_xor": {
+              "rva": "0x1030",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1030 (entry=0x1400b2fe4, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_and": {
+              "rva": "0x1040",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1040 (entry=0x140189f91, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_or": {
+              "rva": "0x1050",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1050 (entry=0x1400d8551, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_not": {
+              "rva": "0x1060",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1060 (entry=0x140015631, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_neg": {
+              "rva": "0x1070",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1070 (entry=0x140015631, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_shl": {
+              "rva": "0x1080",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1080 (entry=0x1401d0abc, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_shr": {
+              "rva": "0x1090",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1090 (entry=0x140116912, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_mixed": {
+              "rva": "0x10a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10a0 (entry=0x1401d0abc, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_xorshift": {
+              "rva": "0x10d0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10d0 (entry=0x140015631, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2534400,
+          "ep": "0x13a0",
+          "ep_same_as_orig": true,
+          "pdata": 6,
+          "vmp_sec": {
+            "name": ".b D",
+            "rva": "0x6000",
+            "raw_size": 2527744,
+            "entropy": 7.118
+          },
+          "blind_fns": {
+            "op_sub": {
+              "rva": "0x1010",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1010 (entry=0x1400fefae, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_mul": {
+              "rva": "0x1020",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1020 (entry=0x1401d0099, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2537472,
+          "ep": "0x13a0",
+          "ep_same_as_orig": true,
+          "pdata": 6,
+          "vmp_sec": {
+            "name": ".m0T",
+            "rva": "0x6000",
+            "raw_size": 2530816,
+            "entropy": 7.125
+          },
+          "blind_fns": {
+            "op_sub": {
+              "rva": "0x1010",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1010 (entry=0x14026fbb5, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_mul": {
+              "rva": "0x1020",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1020 (entry=0x1401d9eb9, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "02-constants",
+      "orig_size": 6656,
+      "orig_ep": "0x15a0",
+      "orig_pdata": 7,
+      "selected_count": 8,
+      "pdb_matched": 8,
+      "matched_rvas": {
+        "is_magic": "0x1000",
+        "is_in_range": "0x1010",
+        "check_key": "0x1030",
+        "classify": "0x1050",
+        "scramble": "0x1090",
+        "mix64": "0x10b0",
+        "crc32": "0x10f0",
+        "table_lookup": "0x1330"
+      },
+      "variants": {
+        "A": {
+          "size": 2606080,
+          "ep": "0x15a0",
+          "ep_same_as_orig": true,
+          "pdata": 9,
+          "vmp_sec": {
+            "name": ".g|l",
+            "rva": "0x6000",
+            "raw_size": 2598912,
+            "entropy": 7.145
+          },
+          "blind_fns": {
+            "is_magic": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400b6983, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "is_in_range": {
+              "rva": "0x1010",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1010 (entry=0x1400d2c93, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "check_key": {
+              "rva": "0x1030",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1030 (entry=0x140090edd, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "classify": {
+              "rva": "0x1050",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1050 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "scramble": {
+              "rva": "0x1090",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1090 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "mix64": {
+              "rva": "0x10b0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10b0 (entry=0x14007ec9c, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "crc32": {
+              "rva": "0x10f0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10f0 (entry=0x1400b6983, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "table_lookup": {
+              "rva": "0x1330",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1330 (entry=0x1400133ca, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2585088,
+          "ep": "0x15a0",
+          "ep_same_as_orig": true,
+          "pdata": 9,
+          "vmp_sec": {
+            "name": ".\"G&",
+            "rva": "0x6000",
+            "raw_size": 2577920,
+            "entropy": 7.156
+          },
+          "blind_fns": {
+            "is_magic": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400cd42c, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "is_in_range": {
+              "rva": "0x1010",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1010 (entry=0x1400010f5, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2596864,
+          "ep": "0x15a0",
+          "ep_same_as_orig": true,
+          "pdata": 9,
+          "vmp_sec": {
+            "name": "./SF",
+            "rva": "0x6000",
+            "raw_size": 2589696,
+            "entropy": 7.149
+          },
+          "blind_fns": {
+            "is_magic": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1401c2e51, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "is_in_range": {
+              "rva": "0x1010",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1010 (entry=0x1400f9192, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "03-strings",
+      "orig_size": 7168,
+      "orig_ep": "0x11c0",
+      "orig_pdata": 10,
+      "selected_count": 7,
+      "pdb_matched": 7,
+      "matched_rvas": {
+        "check_password": "0x1000",
+        "pick_color": "0x1050",
+        "pick_planet": "0x1060",
+        "fnv1a": "0x1070",
+        "fnv1a_w": "0x10a0",
+        "resolve_api": "0x10d0",
+        "print_stack_string": "0x1110"
+      },
+      "variants": {
+        "A": {
+          "size": 2569216,
+          "ep": "0x11c0",
+          "ep_same_as_orig": true,
+          "pdata": 14,
+          "vmp_sec": {
+            "name": ". cM",
+            "rva": "0x6000",
+            "raw_size": 2562048,
+            "entropy": 7.152
+          },
+          "blind_fns": {
+            "check_password": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "pick_color": {
+              "rva": "0x1050",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1050 (entry=0x1400c59e2, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "pick_planet": {
+              "rva": "0x1060",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1060 (entry=0x1400f0850, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "fnv1a": {
+              "rva": "0x1070",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1070 (entry=0x140084de2, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "fnv1a_w": {
+              "rva": "0x10a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10a0 (entry=0x1400010a5, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "resolve_api": {
+              "rva": "0x10d0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10d0 (entry=0x140149446, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "print_stack_string": {
+              "rva": "0x1110",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1110 (entry=0x140149446, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2583552,
+          "ep": "0x11c0",
+          "ep_same_as_orig": true,
+          "pdata": 14,
+          "vmp_sec": {
+            "name": "..KZ",
+            "rva": "0x6000",
+            "raw_size": 2576384,
+            "entropy": 7.133
+          },
+          "blind_fns": {
+            "check_password": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400a9355, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "pick_color": {
+              "rva": "0x1050",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1050 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2579456,
+          "ep": "0x11c0",
+          "ep_same_as_orig": true,
+          "pdata": 14,
+          "vmp_sec": {
+            "name": ".}ez",
+            "rva": "0x6000",
+            "raw_size": 2572288,
+            "entropy": 7.125
+          },
+          "blind_fns": {
+            "check_password": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "pick_color": {
+              "rva": "0x1050",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1050 (entry=0x140277ba4, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "04-if_else",
+      "orig_size": 6656,
+      "orig_ep": "0x15e0",
+      "orig_pdata": 8,
+      "selected_count": 5,
+      "pdb_matched": 5,
+      "matched_rvas": {
+        "print_magnitude": "0x1000",
+        "print_sign": "0x1140",
+        "print_grade": "0x1200",
+        "print_char_class": "0x1310",
+        "print_parity": "0x14c0"
+      },
+      "variants": {
+        "A": {
+          "size": 2678784,
+          "ep": "0x15e0",
+          "ep_same_as_orig": true,
+          "pdata": 15,
+          "vmp_sec": {
+            "name": ".${l",
+            "rva": "0x6000",
+            "raw_size": 2671616,
+            "entropy": 7.212
+          },
+          "blind_fns": {
+            "print_magnitude": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "print_sign": {
+              "rva": "0x1140",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1140 (entry=0x14028e074, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "print_grade": {
+              "rva": "0x1200",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1200 (entry=0x140162b4c, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "print_char_class": {
+              "rva": "0x1310",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1310 (entry=0x1400ae7dc, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "print_parity": {
+              "rva": "0x14c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x14c0 (entry=0x1400de7c0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2711552,
+          "ep": "0x15e0",
+          "ep_same_as_orig": true,
+          "pdata": 15,
+          "vmp_sec": {
+            "name": ".-)>",
+            "rva": "0x6000",
+            "raw_size": 2704384,
+            "entropy": 7.2
+          },
+          "blind_fns": {
+            "print_magnitude": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14015903e, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "print_sign": {
+              "rva": "0x1140",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1140 (entry=0x140085888, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2691072,
+          "ep": "0x15e0",
+          "ep_same_as_orig": true,
+          "pdata": 15,
+          "vmp_sec": {
+            "name": ".rNM",
+            "rva": "0x6000",
+            "raw_size": 2683904,
+            "entropy": 7.187
+          },
+          "blind_fns": {
+            "print_magnitude": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400f3bb3, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "print_sign": {
+              "rva": "0x1140",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1140 (entry=0x14002488c, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "05-loops",
+      "orig_size": 6144,
+      "orig_ep": "0x1570",
+      "orig_pdata": 9,
+      "selected_count": 7,
+      "pdb_matched": 7,
+      "matched_rvas": {
+        "print_fizzbuzz": "0x1000",
+        "sum_primes": "0x1290",
+        "collatz_steps": "0x12e0",
+        "digit_sum": "0x1310",
+        "popcount": "0x1350",
+        "sum_of_squares": "0x1360",
+        "count_pairs": "0x13d0"
+      },
+      "variants": {
+        "A": {
+          "size": 2745344,
+          "ep": "0x1570",
+          "ep_same_as_orig": true,
+          "pdata": 17,
+          "vmp_sec": {
+            "name": ".-dC",
+            "rva": "0x6000",
+            "raw_size": 2738688,
+            "entropy": 7.18
+          },
+          "blind_fns": {
+            "print_fizzbuzz": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x140017ef1, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sum_primes": {
+              "rva": "0x1290",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1290 (entry=0x140017ef1, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "collatz_steps": {
+              "rva": "0x12e0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x12e0 (entry=0x140151e55, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "digit_sum": {
+              "rva": "0x1310",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1310 (entry=0x140001436, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "popcount": {
+              "rva": "0x1350",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1350 (entry=0x140017ef1, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sum_of_squares": {
+              "rva": "0x1360",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1360 (entry=0x14009f940, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "count_pairs": {
+              "rva": "0x13d0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x13d0 (entry=0x140151e55, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2728448,
+          "ep": "0x1570",
+          "ep_same_as_orig": true,
+          "pdata": 17,
+          "vmp_sec": {
+            "name": ".8|!",
+            "rva": "0x6000",
+            "raw_size": 2721792,
+            "entropy": 7.174
+          },
+          "blind_fns": {
+            "print_fizzbuzz": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14017f9af, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sum_primes": {
+              "rva": "0x1290",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1290 (entry=0x14017ffec, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2728448,
+          "ep": "0x1570",
+          "ep_same_as_orig": true,
+          "pdata": 17,
+          "vmp_sec": {
+            "name": ".8|!",
+            "rva": "0x6000",
+            "raw_size": 2721792,
+            "entropy": 7.174
+          },
+          "blind_fns": {
+            "print_fizzbuzz": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14017f9af, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sum_primes": {
+              "rva": "0x1290",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1290 (entry=0x14017ffec, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "06-switch",
+      "orig_size": 6144,
+      "orig_ep": "0x1320",
+      "orig_pdata": 8,
+      "selected_count": 4,
+      "pdb_matched": 4,
+      "matched_rvas": {
+        "print_day_name": "0x1000",
+        "month_days": "0x1140",
+        "apply_op": "0x11b0",
+        "op_name": "0x1280"
+      },
+      "variants": {
+        "A": {
+          "size": 2616832,
+          "ep": "0x1320",
+          "ep_same_as_orig": true,
+          "pdata": 11,
+          "vmp_sec": {
+            "name": ".F&=",
+            "rva": "0x6000",
+            "raw_size": 2610176,
+            "entropy": 7.145
+          },
+          "blind_fns": {
+            "print_day_name": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x140153a73, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "month_days": {
+              "rva": "0x1140",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1140 (entry=0x1401d16a3, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "apply_op": {
+              "rva": "0x11b0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x11b0 (entry=0x140008ba3, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_name": {
+              "rva": "0x1280",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1280 (entry=0x140161e04, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2624512,
+          "ep": "0x1320",
+          "ep_same_as_orig": true,
+          "pdata": 11,
+          "vmp_sec": {
+            "name": ".LFU",
+            "rva": "0x6000",
+            "raw_size": 2617856,
+            "entropy": 7.161
+          },
+          "blind_fns": {
+            "print_day_name": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x140035b67, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "month_days": {
+              "rva": "0x1140",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1140 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2618368,
+          "ep": "0x1320",
+          "ep_same_as_orig": true,
+          "pdata": 11,
+          "vmp_sec": {
+            "name": ".0p-",
+            "rva": "0x6000",
+            "raw_size": 2611712,
+            "entropy": 7.156
+          },
+          "blind_fns": {
+            "print_day_name": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x140017469, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "month_days": {
+              "rva": "0x1140",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1140 (entry=0x140186508, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "07-recursion",
+      "orig_size": 6144,
+      "orig_ep": "0x1350",
+      "orig_pdata": 16,
+      "selected_count": 7,
+      "pdb_matched": 7,
+      "matched_rvas": {
+        "factorial": "0x1000",
+        "fibonacci": "0x1030",
+        "ackermann": "0x1070",
+        "is_even": "0x10b0",
+        "is_odd": "0x10e0",
+        "power": "0x1110",
+        "hanoi": "0x1150"
+      },
+      "variants": {
+        "A": {
+          "size": 2546176,
+          "ep": "0x1350",
+          "ep_same_as_orig": true,
+          "pdata": 30,
+          "vmp_sec": {
+            "name": ".g'@",
+            "rva": "0x6000",
+            "raw_size": 2539520,
+            "entropy": 7.149
+          },
+          "blind_fns": {
+            "factorial": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1401f026a, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "fibonacci": {
+              "rva": "0x1030",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1030 (entry=0x140001155, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "ackermann": {
+              "rva": "0x1070",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1070 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "is_even": {
+              "rva": "0x10b0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10b0 (entry=0x1400635d3, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "is_odd": {
+              "rva": "0x10e0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10e0 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "power": {
+              "rva": "0x1110",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1110 (entry=0x14000117f, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "hanoi": {
+              "rva": "0x1150",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1150 (entry=0x14001a3aa, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2540544,
+          "ep": "0x1350",
+          "ep_same_as_orig": true,
+          "pdata": 30,
+          "vmp_sec": {
+            "name": ".N\"r",
+            "rva": "0x6000",
+            "raw_size": 2533888,
+            "entropy": 7.15
+          },
+          "blind_fns": {
+            "factorial": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "fibonacci": {
+              "rva": "0x1030",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1030 (entry=0x1401298a1, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2553344,
+          "ep": "0x1350",
+          "ep_same_as_orig": true,
+          "pdata": 30,
+          "vmp_sec": {
+            "name": ".dq-",
+            "rva": "0x6000",
+            "raw_size": 2546688,
+            "entropy": 7.128
+          },
+          "blind_fns": {
+            "factorial": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14002b325, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "fibonacci": {
+              "rva": "0x1030",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1030 (entry=0x1401d0830, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "08-crackme",
+      "orig_size": 5120,
+      "orig_ep": "0x1390",
+      "orig_pdata": 7,
+      "selected_count": 7,
+      "pdb_matched": 7,
+      "matched_rvas": {
+        "hex_digit": "0x1000",
+        "parse_serial": "0x1040",
+        "name_hash": "0x10e0",
+        "mix": "0x1120",
+        "checksum": "0x1160",
+        "expected_serial": "0x11d0",
+        "check_license": "0x1250"
+      },
+      "variants": {
+        "A": {
+          "size": 2598912,
+          "ep": "0x1390",
+          "ep_same_as_orig": true,
+          "pdata": 13,
+          "vmp_sec": {
+            "name": ".MO+",
+            "rva": "0x6000",
+            "raw_size": 2593280,
+            "entropy": 7.166
+          },
+          "blind_fns": {
+            "hex_digit": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400f885b, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "parse_serial": {
+              "rva": "0x1040",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1040 (entry=0x14015c399, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "name_hash": {
+              "rva": "0x10e0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10e0 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "mix": {
+              "rva": "0x1120",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1120 (entry=0x140104259, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "checksum": {
+              "rva": "0x1160",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1160 (entry=0x1400f885b, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "expected_serial": {
+              "rva": "0x11d0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x11d0 (entry=0x140001165, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "check_license": {
+              "rva": "0x1250",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1250 (entry=0x14014156f, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2610176,
+          "ep": "0x1390",
+          "ep_same_as_orig": true,
+          "pdata": 13,
+          "vmp_sec": {
+            "name": ".eI~",
+            "rva": "0x6000",
+            "raw_size": 2604544,
+            "entropy": 7.166
+          },
+          "blind_fns": {
+            "hex_digit": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1401af29d, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "parse_serial": {
+              "rva": "0x1040",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1040 (entry=0x1400e210e, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2627072,
+          "ep": "0x1390",
+          "ep_same_as_orig": true,
+          "pdata": 13,
+          "vmp_sec": {
+            "name": ".jd'",
+            "rva": "0x6000",
+            "raw_size": 2621440,
+            "entropy": 7.168
+          },
+          "blind_fns": {
+            "hex_digit": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400658a5, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "parse_serial": {
+              "rva": "0x1040",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1040 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "09-function_pointers",
+      "orig_size": 7680,
+      "orig_ep": "0x11b0",
+      "orig_pdata": 11,
+      "selected_count": 8,
+      "pdb_matched": 8,
+      "matched_rvas": {
+        "op_rotate": "0x1000",
+        "op_blend": "0x1010",
+        "op_scale": "0x1020",
+        "op_fold": "0x1030",
+        "select_op": "0x1050",
+        "reduce": "0x1070",
+        "for_each": "0x10b0",
+        "parity_machine": "0x1150"
+      },
+      "variants": {
+        "A": {
+          "size": 2543104,
+          "ep": "0x11b0",
+          "ep_same_as_orig": true,
+          "pdata": 16,
+          "vmp_sec": {
+            "name": ".zNB",
+            "rva": "0x6000",
+            "raw_size": 2535424,
+            "entropy": 7.122
+          },
+          "blind_fns": {
+            "op_rotate": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14007cbd9, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_blend": {
+              "rva": "0x1010",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1010 (entry=0x140051d45, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_scale": {
+              "rva": "0x1020",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1020 (entry=0x140043413, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_fold": {
+              "rva": "0x1030",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1030 (entry=0x14012270f, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "select_op": {
+              "rva": "0x1050",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1050 (entry=0x14007cbd9, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "reduce": {
+              "rva": "0x1070",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1070 (entry=0x140048394, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "for_each": {
+              "rva": "0x10b0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10b0 (entry=0x1401cfa84, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "parity_machine": {
+              "rva": "0x1150",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1150 (entry=0x14018d1c7, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2529792,
+          "ep": "0x11b0",
+          "ep_same_as_orig": true,
+          "pdata": 16,
+          "vmp_sec": {
+            "name": ".x2i",
+            "rva": "0x6000",
+            "raw_size": 2522112,
+            "entropy": 7.133
+          },
+          "blind_fns": {
+            "op_rotate": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400163a1, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_blend": {
+              "rva": "0x1010",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1010 (entry=0x1400581bb, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2507776,
+          "ep": "0x11b0",
+          "ep_same_as_orig": true,
+          "pdata": 16,
+          "vmp_sec": {
+            "name": ".?yo",
+            "rva": "0x6000",
+            "raw_size": 2500096,
+            "entropy": 7.132
+          },
+          "blind_fns": {
+            "op_rotate": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14016a8a9, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "op_blend": {
+              "rva": "0x1010",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1010 (entry=0x1401ef358, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "10-structs",
+      "orig_size": 10240,
+      "orig_ep": "0x1e60",
+      "orig_pdata": 15,
+      "selected_count": 4,
+      "pdb_matched": 4,
+      "matched_rvas": {
+        "make_records": "0x1000",
+        "sort": "0x1250",
+        "search": "0x1500",
+        "quarter_totals": "0x1c60"
+      },
+      "variants": {
+        "A": {
+          "size": 3076608,
+          "ep": "0x1e60",
+          "ep_same_as_orig": true,
+          "pdata": 22,
+          "vmp_sec": {
+            "name": ".&po",
+            "rva": "0x7000",
+            "raw_size": 3066368,
+            "entropy": 7.192
+          },
+          "blind_fns": {
+            "make_records": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400511b7, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sort": {
+              "rva": "0x1250",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1250 (entry=0x1402e6793, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "search": {
+              "rva": "0x1500",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1500 (entry=0x14017d9a9, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "quarter_totals": {
+              "rva": "0x1c60",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1c60 (entry=0x14016790f, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 3091968,
+          "ep": "0x1e60",
+          "ep_same_as_orig": true,
+          "pdata": 22,
+          "vmp_sec": {
+            "name": ".T\"/",
+            "rva": "0x7000",
+            "raw_size": 3081728,
+            "entropy": 7.183
+          },
+          "blind_fns": {
+            "make_records": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14007aade, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sort": {
+              "rva": "0x1250",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1250 (entry=0x14006a5f2, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 3091968,
+          "ep": "0x1e60",
+          "ep_same_as_orig": true,
+          "pdata": 22,
+          "vmp_sec": {
+            "name": ".T\"/",
+            "rva": "0x7000",
+            "raw_size": 3081728,
+            "entropy": 7.183
+          },
+          "blind_fns": {
+            "make_records": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14007aade, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sort": {
+              "rva": "0x1250",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1250 (entry=0x14006a5f2, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "11-float_simd",
+      "orig_size": 10240,
+      "orig_ep": "0x1b10",
+      "orig_pdata": 19,
+      "selected_count": 12,
+      "pdb_matched": 12,
+      "matched_rvas": {
+        "make_inputs": "0x1000",
+        "matmul_scalar": "0x10a0",
+        "matmul_sse": "0x1240",
+        "matmul_double_scalar": "0x1360",
+        "matmul_avx": "0x14f0",
+        "avx_supported": "0x1580",
+        "dot_sse": "0x15c0",
+        "newton_sqrt": "0x15e0",
+        "hardware_sqrt": "0x16a0",
+        "sin_taylor": "0x16b0",
+        "byte_sum_sse2": "0x1710",
+        "classify": "0x1850"
+      },
+      "variants": {
+        "A": {
+          "size": 6316032,
+          "ep": "0x1b10",
+          "ep_same_as_orig": true,
+          "pdata": 28,
+          "vmp_sec": {
+            "name": ".wQ{",
+            "rva": "0x7000",
+            "raw_size": 6305280,
+            "entropy": 7.171
+          },
+          "blind_fns": {
+            "make_inputs": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1405fbab4, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "matmul_scalar": {
+              "rva": "0x10a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10a0 (entry=0x140180686, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "matmul_sse": {
+              "rva": "0x1240",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1240 (entry=0x1402d7833, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "matmul_double_scalar": {
+              "rva": "0x1360",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1360 (entry=0x140007225, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "matmul_avx": {
+              "rva": "0x14f0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x14f0 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "avx_supported": {
+              "rva": "0x1580",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1580 (entry=0x140012509, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "dot_sse": {
+              "rva": "0x15c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x15c0 (entry=0x140226ba7, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "newton_sqrt": {
+              "rva": "0x15e0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x15e0 (entry=0x140226ba7, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "hardware_sqrt": {
+              "rva": "0x16a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x16a0 (entry=0x1401f6a42, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sin_taylor": {
+              "rva": "0x16b0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x16b0 (entry=0x140226ba7, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "byte_sum_sse2": {
+              "rva": "0x1710",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1710 (entry=0x140319511, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "classify": {
+              "rva": "0x1850",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1850 (entry=0x1405fb0f2, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 6302720,
+          "ep": "0x1b10",
+          "ep_same_as_orig": true,
+          "pdata": 28,
+          "vmp_sec": {
+            "name": ".@V=",
+            "rva": "0x7000",
+            "raw_size": 6291968,
+            "entropy": 7.157
+          },
+          "blind_fns": {
+            "make_inputs": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1404b9a9e, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "matmul_scalar": {
+              "rva": "0x10a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10a0 (entry=0x140448542, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 6292992,
+          "ep": "0x1b10",
+          "ep_same_as_orig": true,
+          "pdata": 28,
+          "vmp_sec": {
+            "name": ".lo[",
+            "rva": "0x7000",
+            "raw_size": 6282240,
+            "entropy": 7.157
+          },
+          "blind_fns": {
+            "make_inputs": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x140288df2, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "matmul_scalar": {
+              "rva": "0x10a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10a0 (entry=0x14028a2f0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "12-big_function",
+      "orig_size": 9216,
+      "orig_ep": "0x1e00",
+      "orig_pdata": 7,
+      "selected_count": 1,
+      "pdb_matched": 1,
+      "matched_rvas": {
+        "big_function": "0x1000"
+      },
+      "variants": {
+        "A": {
+          "size": 2796032,
+          "ep": "0x1e00",
+          "ep_same_as_orig": true,
+          "pdata": 10,
+          "vmp_sec": {
+            "name": ".]`2",
+            "rva": "0x7000",
+            "raw_size": 2786304,
+            "entropy": 7.237
+          },
+          "blind_fns": {
+            "big_function": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2793472,
+          "ep": "0x1e00",
+          "ep_same_as_orig": true,
+          "pdata": 10,
+          "vmp_sec": {
+            "name": ".\"kv",
+            "rva": "0x7000",
+            "raw_size": 2783744,
+            "entropy": 7.256
+          },
+          "blind_fns": {
+            "big_function": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14017461a, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2771456,
+          "ep": "0x1e00",
+          "ep_same_as_orig": true,
+          "pdata": 10,
+          "vmp_sec": {
+            "name": ".Qqk",
+            "rva": "0x7000",
+            "raw_size": 2761728,
+            "entropy": 7.245
+          },
+          "blind_fns": {
+            "big_function": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14012d0ce, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "13-tls",
+      "orig_size": 8704,
+      "orig_ep": "0x12d0",
+      "orig_pdata": 9,
+      "selected_count": 3,
+      "pdb_matched": 3,
+      "matched_rvas": {
+        "tls_callback": "0x2048",
+        "worker": "0x2148",
+        "next_id": "0x1070"
+      },
+      "variants": {
+        "A": {
+          "size": 2550272,
+          "ep": "0x12d0",
+          "ep_same_as_orig": true,
+          "pdata": 12,
+          "vmp_sec": {
+            "name": ".r`L",
+            "rva": "0x6000",
+            "raw_size": 2541568,
+            "entropy": 7.124
+          },
+          "blind_fns": {
+            "tls_callback": {
+              "rva": "0x2048",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2048 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "worker": {
+              "rva": "0x2148",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2148 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "next_id": {
+              "rva": "0x1070",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1070 (entry=0x1400ffcbc, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2542592,
+          "ep": "0x12d0",
+          "ep_same_as_orig": true,
+          "pdata": 12,
+          "vmp_sec": {
+            "name": ".m,z",
+            "rva": "0x6000",
+            "raw_size": 2533888,
+            "entropy": 7.124
+          },
+          "blind_fns": {
+            "tls_callback": {
+              "rva": "0x2048",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2048 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "worker": {
+              "rva": "0x2148",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2148 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2586112,
+          "ep": "0x12d0",
+          "ep_same_as_orig": true,
+          "pdata": 12,
+          "vmp_sec": {
+            "name": "._/X",
+            "rva": "0x6000",
+            "raw_size": 2577408,
+            "entropy": 7.112
+          },
+          "blind_fns": {
+            "tls_callback": {
+              "rva": "0x2048",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2048 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "worker": {
+              "rva": "0x2148",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2148 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "14-imports",
+      "orig_size": 7680,
+      "orig_ep": "0x13c0",
+      "orig_pdata": 15,
+      "selected_count": 5,
+      "pdb_matched": 5,
+      "matched_rvas": {
+        "build_content": "0x1000",
+        "file_round_trip": "0x1080",
+        "read_registry": "0x1210",
+        "dynamic_crc32": "0x12c0",
+        "dynamic_lower": "0x1310"
+      },
+      "variants": {
+        "A": {
+          "size": 2591744,
+          "ep": "0x13c0",
+          "ep_same_as_orig": true,
+          "pdata": 25,
+          "vmp_sec": {
+            "name": ".?j9",
+            "rva": "0x6000",
+            "raw_size": 2583552,
+            "entropy": 7.164
+          },
+          "blind_fns": {
+            "build_content": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14026ea44, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "file_round_trip": {
+              "rva": "0x1080",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1080 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "read_registry": {
+              "rva": "0x1210",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1210 (entry=0x1402732b8, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "dynamic_crc32": {
+              "rva": "0x12c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x12c0 (entry=0x14005c38b, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "dynamic_lower": {
+              "rva": "0x1310",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1310 (entry=0x1401a9d38, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2588160,
+          "ep": "0x13c0",
+          "ep_same_as_orig": true,
+          "pdata": 25,
+          "vmp_sec": {
+            "name": ".z=e",
+            "rva": "0x6000",
+            "raw_size": 2579968,
+            "entropy": 7.145
+          },
+          "blind_fns": {
+            "build_content": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x140202d7b, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "file_round_trip": {
+              "rva": "0x1080",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1080 (entry=0x140020816, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2578944,
+          "ep": "0x13c0",
+          "ep_same_as_orig": true,
+          "pdata": 25,
+          "vmp_sec": {
+            "name": ".%bY",
+            "rva": "0x6000",
+            "raw_size": 2570752,
+            "entropy": 7.163
+          },
+          "blind_fns": {
+            "build_content": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400172d7, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "file_round_trip": {
+              "rva": "0x1080",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1080 (entry=0x1401fd785, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "15-seh",
+      "orig_size": 146432,
+      "orig_ep": "0x16a0",
+      "orig_pdata": 436,
+      "selected_count": 6,
+      "pdb_matched": 6,
+      "matched_rvas": {
+        "access_violation": "0x1070",
+        "divide_by_zero": "0x10a0",
+        "raise_deep": "0x10c0",
+        "nested_handlers": "0x1150",
+        "continue_execution": "0x1190",
+        "finally_and_leave": "0x11e0"
+      },
+      "variants": {
+        "A": {
+          "size": 2713600,
+          "ep": "0x16a0",
+          "ep_same_as_orig": true,
+          "pdata": 451,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x26000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "access_violation": {
+              "rva": "0x1070",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1070 (entry=0x140031dd9, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "divide_by_zero": {
+              "rva": "0x10a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10a0 (entry=0x140107fbf, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "raise_deep": {
+              "rva": "0x10c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10c0 (entry=0x1400c2e54, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "nested_handlers": {
+              "rva": "0x1150",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1150 (entry=0x14008e04f, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "continue_execution": {
+              "rva": "0x1190",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1190 (entry=0x14009284c, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "finally_and_leave": {
+              "rva": "0x11e0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x11e0 (entry=0x140081f76, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2710528,
+          "ep": "0x16a0",
+          "ep_same_as_orig": true,
+          "pdata": 451,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x26000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "access_violation": {
+              "rva": "0x1070",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1070 (entry=0x1400732d5, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "divide_by_zero": {
+              "rva": "0x10a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10a0 (entry=0x1400b694d, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2723328,
+          "ep": "0x16a0",
+          "ep_same_as_orig": true,
+          "pdata": 451,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x26000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "access_violation": {
+              "rva": "0x1070",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1070 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "divide_by_zero": {
+              "rva": "0x10a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10a0 (entry=0x140153cae, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "16-cpp_classes",
+      "orig_size": 259584,
+      "orig_ep": "0x1f50",
+      "orig_pdata": 710,
+      "selected_count": 12,
+      "pdb_matched": 12,
+      "matched_rvas": {
+        "make_shape": "0x13c0",
+        "main": "0x15a0",
+        "Circle::area": "0x10b0",
+        "Circle::perimeter": "0x10d0",
+        "Rectangle::area": "0x1130",
+        "Rectangle::perimeter": "0x1140",
+        "Triangle::area": "0x11b0",
+        "Triangle::perimeter": "0x1210",
+        "Label::area": "0x1260",
+        "Label::perimeter": "0x12c0",
+        "Diamond::value": "0x1380",
+        "Diamond::extra": "0x13a0"
+      },
+      "variants": {
+        "A": {
+          "size": 3865088,
+          "ep": "0x1f50",
+          "ep_same_as_orig": true,
+          "pdata": 723,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x42000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "make_shape": {
+              "rva": "0x13c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x13c0 (entry=0x1401e1fdb, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "main": {
+              "rva": "0x15a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x15a0 (entry=0x1401144d3, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Circle::area": {
+              "rva": "0x10b0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10b0 (entry=0x1401a12bb, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Circle::perimeter": {
+              "rva": "0x10d0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x10d0 (entry=0x140215a31, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Rectangle::area": {
+              "rva": "0x1130",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1130 (entry=0x14026b4d8, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Rectangle::perimeter": {
+              "rva": "0x1140",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1140 (entry=0x140139416, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Triangle::area": {
+              "rva": "0x11b0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x11b0 (entry=0x14022868d, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Triangle::perimeter": {
+              "rva": "0x1210",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1210 (entry=0x14022868d, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Label::area": {
+              "rva": "0x1260",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1260 (entry=0x1402d068f, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Label::perimeter": {
+              "rva": "0x12c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x12c0 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Diamond::value": {
+              "rva": "0x1380",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1380 (entry=0x1401144d3, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "Diamond::extra": {
+              "rva": "0x13a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x13a0 (entry=0x1400b1724, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 3863040,
+          "ep": "0x1f50",
+          "ep_same_as_orig": true,
+          "pdata": 723,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x42000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "make_shape": {
+              "rva": "0x13c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x13c0 (entry=0x1400def78, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "main": {
+              "rva": "0x15a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x15a0 (entry=0x1402cc087, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 3886592,
+          "ep": "0x1f50",
+          "ep_same_as_orig": true,
+          "pdata": 723,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x42000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "make_shape": {
+              "rva": "0x13c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x13c0 (entry=0x14004e2c6, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "main": {
+              "rva": "0x15a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x15a0 (entry=0x1400f4539, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "17-cpp_stl",
+      "orig_size": 306688,
+      "orig_ep": "0xe920",
+      "orig_pdata": 954,
+      "selected_count": 6,
+      "pdb_matched": 2,
+      "matched_rvas": {
+        "guard::guard": "0x2640",
+        "guard::~guard": "0x27f0"
+      },
+      "variants": {
+        "A": {
+          "size": 3165184,
+          "ep": "0xe920",
+          "ep_same_as_orig": true,
+          "pdata": 963,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x4d000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "guard::guard": {
+              "rva": "0x2640",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2640 (entry=0x1400f3769, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "guard::~guard": {
+              "rva": "0x27f0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x27f0 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 3180544,
+          "ep": "0xe920",
+          "ep_same_as_orig": true,
+          "pdata": 963,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x4d000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "guard::guard": {
+              "rva": "0x2640",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2640 (entry=0x1400f9ecc, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "guard::~guard": {
+              "rva": "0x27f0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x27f0 (entry=0x140246b77, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 3153920,
+          "ep": "0xe920",
+          "ep_same_as_orig": true,
+          "pdata": 963,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x4d000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "guard::guard": {
+              "rva": "0x2640",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2640 (entry=0x14010dd57, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "guard::~guard": {
+              "rva": "0x27f0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x27f0 (entry=0x1401792c2, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "18-threads",
+      "orig_size": 8192,
+      "orig_ep": "0x1430",
+      "orig_pdata": 17,
+      "selected_count": 3,
+      "pdb_matched": 0,
+      "matched_rvas": {},
+      "variants": {
+        "A": {
+          "size": 2630144,
+          "ep": "0x1430",
+          "ep_same_as_orig": true,
+          "pdata": 28,
+          "vmp_sec": {
+            "name": ".NrA",
+            "rva": "0x6000",
+            "raw_size": 2621440,
+            "entropy": 7.147
+          },
+          "blind_fns": {}
+        },
+        "B": {
+          "size": 2634752,
+          "ep": "0x1430",
+          "ep_same_as_orig": true,
+          "pdata": 28,
+          "vmp_sec": {
+            "name": ".c7W",
+            "rva": "0x6000",
+            "raw_size": 2626048,
+            "entropy": 7.15
+          },
+          "blind_fns": {}
+        },
+        "C": {
+          "size": 2640896,
+          "ep": "0x1430",
+          "ep_same_as_orig": true,
+          "pdata": 28,
+          "vmp_sec": {
+            "name": ".4F#",
+            "rva": "0x6000",
+            "raw_size": 2632192,
+            "entropy": 7.142
+          },
+          "blind_fns": {}
+        }
+      }
+    },
+    {
+      "program": "19-hashes",
+      "orig_size": 11264,
+      "orig_ep": "0x1db0",
+      "orig_pdata": 24,
+      "selected_count": 7,
+      "pdb_matched": 7,
+      "matched_rvas": {
+        "crc32": "0x1000",
+        "crc32c_software": "0x1050",
+        "crc32c_hardware": "0x1110",
+        "sha256_compress": "0x11f0",
+        "sha256_update": "0x18b0",
+        "sha256_final": "0x1950",
+        "hmac_sha256": "0x1b80"
+      },
+      "variants": {
+        "A": {
+          "size": 3193856,
+          "ep": "0x1db0",
+          "ep_same_as_orig": true,
+          "pdata": 35,
+          "vmp_sec": {
+            "name": ".b;L",
+            "rva": "0x7000",
+            "raw_size": 3182080,
+            "entropy": 7.239
+          },
+          "blind_fns": {
+            "crc32": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x140307072, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "crc32c_software": {
+              "rva": "0x1050",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1050 (entry=0x140114c56, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "crc32c_hardware": {
+              "rva": "0x1110",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1110 (entry=0x1400aaecc, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sha256_compress": {
+              "rva": "0x11f0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x11f0 (entry=0x1402ede1c, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sha256_update": {
+              "rva": "0x18b0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x18b0 (entry=0x1402e479b, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "sha256_final": {
+              "rva": "0x1950",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1950 (entry=0x1401f980c, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "hmac_sha256": {
+              "rva": "0x1b80",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1b80 (entry=0x140114c56, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 3201536,
+          "ep": "0x1db0",
+          "ep_same_as_orig": true,
+          "pdata": 35,
+          "vmp_sec": {
+            "name": ".dZY",
+            "rva": "0x7000",
+            "raw_size": 3189760,
+            "entropy": 7.222
+          },
+          "blind_fns": {
+            "crc32": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x140038ac0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "crc32c_software": {
+              "rva": "0x1050",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1050 (entry=0x140304a4e, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 3248128,
+          "ep": "0x1db0",
+          "ep_same_as_orig": true,
+          "pdata": 35,
+          "vmp_sec": {
+            "name": ".@yF",
+            "rva": "0x7000",
+            "raw_size": 3236352,
+            "entropy": 7.224
+          },
+          "blind_fns": {
+            "crc32": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400602ad, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "crc32c_software": {
+              "rva": "0x1050",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1050 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "20-cipher",
+      "orig_size": 14336,
+      "orig_ep": "0x2d20",
+      "orig_pdata": 27,
+      "selected_count": 7,
+      "pdb_matched": 7,
+      "matched_rvas": {
+        "aes128_expand_key": "0x1000",
+        "aes128_encrypt_block": "0x17a0",
+        "aes128_decrypt_block": "0x1a00",
+        "aes128_cbc_encrypt": "0x1d10",
+        "aes128_cbc_decrypt": "0x1f50",
+        "chacha20_block": "0x20e0",
+        "chacha20_xor": "0x2730"
+      },
+      "variants": {
+        "A": {
+          "size": 3127296,
+          "ep": "0x2d20",
+          "ep_same_as_orig": true,
+          "pdata": 40,
+          "vmp_sec": {
+            "name": ".YSF",
+            "rva": "0x8000",
+            "raw_size": 3112448,
+            "entropy": 7.279
+          },
+          "blind_fns": {
+            "aes128_expand_key": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400ef816, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "aes128_encrypt_block": {
+              "rva": "0x17a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x17a0 (entry=0x14014f7f0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "aes128_decrypt_block": {
+              "rva": "0x1a00",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1a00 (entry=0x1401746d9, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "aes128_cbc_encrypt": {
+              "rva": "0x1d10",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1d10 (entry=0x14002d774, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "aes128_cbc_decrypt": {
+              "rva": "0x1f50",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1f50 (entry=0x1401746d9, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "chacha20_block": {
+              "rva": "0x20e0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x20e0 (entry=0x1400ef816, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "chacha20_xor": {
+              "rva": "0x2730",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2730 (entry=0x140009654, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 3128832,
+          "ep": "0x2d20",
+          "ep_same_as_orig": true,
+          "pdata": 40,
+          "vmp_sec": {
+            "name": ".UI)",
+            "rva": "0x8000",
+            "raw_size": 3113984,
+            "entropy": 7.277
+          },
+          "blind_fns": {
+            "aes128_expand_key": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14002e310, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "aes128_encrypt_block": {
+              "rva": "0x17a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x17a0 (entry=0x140158234, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 3115008,
+          "ep": "0x2d20",
+          "ep_same_as_orig": true,
+          "pdata": 40,
+          "vmp_sec": {
+            "name": ".\\L:",
+            "rva": "0x8000",
+            "raw_size": 3100160,
+            "entropy": 7.288
+          },
+          "blind_fns": {
+            "aes128_expand_key": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1401f327c, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "aes128_encrypt_block": {
+              "rva": "0x17a0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x17a0 (entry=0x1401802e5, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "21-compression",
+      "orig_size": 17408,
+      "orig_ep": "0x3730",
+      "orig_pdata": 17,
+      "selected_count": 5,
+      "pdb_matched": 5,
+      "matched_rvas": {
+        "lzss_compress": "0x1000",
+        "lzss_decompress": "0x1ad0",
+        "huffman_code_lengths": "0x2020",
+        "huffman_compress": "0x24d0",
+        "huffman_decompress": "0x2b80"
+      },
+      "variants": {
+        "A": {
+          "size": 3696640,
+          "ep": "0x3730",
+          "ep_same_as_orig": true,
+          "pdata": 24,
+          "vmp_sec": {
+            "name": ".&9o",
+            "rva": "0x1f000",
+            "raw_size": 3679232,
+            "entropy": 7.39
+          },
+          "blind_fns": {
+            "lzss_compress": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1401f0dcc, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "lzss_decompress": {
+              "rva": "0x1ad0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1ad0 (entry=0x1402412e2, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "huffman_code_lengths": {
+              "rva": "0x2020",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2020 (entry=0x1400021fd, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "huffman_compress": {
+              "rva": "0x24d0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x24d0 (entry=0x14004e8c1, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "huffman_decompress": {
+              "rva": "0x2b80",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2b80 (entry=0x1401f0dcc, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 3662848,
+          "ep": "0x3730",
+          "ep_same_as_orig": true,
+          "pdata": 24,
+          "vmp_sec": {
+            "name": ".|k(",
+            "rva": "0x1f000",
+            "raw_size": 3645440,
+            "entropy": 7.395
+          },
+          "blind_fns": {
+            "lzss_compress": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1400e3a03, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "lzss_decompress": {
+              "rva": "0x1ad0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1ad0 (entry=0x1401d73b0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 3707904,
+          "ep": "0x3730",
+          "ep_same_as_orig": true,
+          "pdata": 24,
+          "vmp_sec": {
+            "name": ".dq5",
+            "rva": "0x1f000",
+            "raw_size": 3690496,
+            "entropy": 7.391
+          },
+          "blind_fns": {
+            "lzss_compress": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "lzss_decompress": {
+              "rva": "0x1ad0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1ad0 (entry=0x1402b615d, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "22-interpreter",
+      "orig_size": 14336,
+      "orig_ep": "0x2980",
+      "orig_pdata": 11,
+      "selected_count": 3,
+      "pdb_matched": 3,
+      "matched_rvas": {
+        "assemble": "0x1890",
+        "vm_run": "0x1c10",
+        "bf_run": "0x2200"
+      },
+      "variants": {
+        "A": {
+          "size": 2917376,
+          "ep": "0x2980",
+          "ep_same_as_orig": true,
+          "pdata": 16,
+          "vmp_sec": {
+            "name": ".ihp",
+            "rva": "0x10000",
+            "raw_size": 2903040,
+            "entropy": 7.278
+          },
+          "blind_fns": {
+            "assemble": {
+              "rva": "0x1890",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1890 (entry=0x140116256, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "vm_run": {
+              "rva": "0x1c10",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1c10 (entry=0x140047450, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "bf_run": {
+              "rva": "0x2200",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2200 (entry=0x140116256, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2914304,
+          "ep": "0x2980",
+          "ep_same_as_orig": true,
+          "pdata": 16,
+          "vmp_sec": {
+            "name": ".&I%",
+            "rva": "0x10000",
+            "raw_size": 2899968,
+            "entropy": 7.275
+          },
+          "blind_fns": {
+            "assemble": {
+              "rva": "0x1890",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1890 (entry=0x14008fc3e, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "vm_run": {
+              "rva": "0x1c10",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1c10 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2904576,
+          "ep": "0x2980",
+          "ep_same_as_orig": true,
+          "pdata": 16,
+          "vmp_sec": {
+            "name": ".rnd",
+            "rva": "0x10000",
+            "raw_size": 2890240,
+            "entropy": 7.278
+          },
+          "blind_fns": {
+            "assemble": {
+              "rva": "0x1890",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1890 (entry=0x1400b1907, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "vm_run": {
+              "rva": "0x1c10",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1c10 (entry=0x1400f4376, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "23-json",
+      "orig_size": 328704,
+      "orig_ep": "0xb750",
+      "orig_pdata": 652,
+      "selected_count": 10,
+      "pdb_matched": 8,
+      "matched_rvas": {
+        "json_parser::parse_value": "0x26c0",
+        "json_parser::parse_object": "0x2ae0",
+        "json_parser::parse_array": "0x2f10",
+        "json_parser::parse_string": "0x32e0",
+        "json_parser::parse_number": "0x38b0",
+        "json_parser::append_utf8": "0x3110",
+        "write_string": "0x12fc4",
+        "query": "0x13894"
+      },
+      "variants": {
+        "A": {
+          "size": 4188160,
+          "ep": "0xb750",
+          "ep_same_as_orig": true,
+          "pdata": 670,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x52000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "json_parser::parse_value": {
+              "rva": "0x26c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x26c0 (entry=0x1400f1bb7, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "json_parser::parse_object": {
+              "rva": "0x2ae0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2ae0 (entry=0x14007d7f7, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "json_parser::parse_array": {
+              "rva": "0x2f10",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2f10 (entry=0x14016af0f, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "json_parser::parse_string": {
+              "rva": "0x32e0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x32e0 (entry=0x14010433a, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "json_parser::parse_number": {
+              "rva": "0x38b0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x38b0 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "json_parser::append_utf8": {
+              "rva": "0x3110",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x3110 (entry=0x14030d1d9, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "write_string": {
+              "rva": "0x12fc4",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x12fc4 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "query": {
+              "rva": "0x13894",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x13894 (entry=0x0, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 4233216,
+          "ep": "0xb750",
+          "ep_same_as_orig": true,
+          "pdata": 670,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x52000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "json_parser::parse_value": {
+              "rva": "0x26c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x26c0 (entry=0x1402df4b0, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "json_parser::parse_object": {
+              "rva": "0x2ae0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2ae0 (entry=0x1403aec35, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 4260352,
+          "ep": "0xb750",
+          "ep_same_as_orig": true,
+          "pdata": 670,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x52000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {
+            "json_parser::parse_value": {
+              "rva": "0x26c0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x26c0 (entry=0x1400ee9d8, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "json_parser::parse_object": {
+              "rva": "0x2ae0",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x2ae0 (entry=0x1401da641, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "24-snake",
+      "orig_size": 14848,
+      "orig_ep": "0x2870",
+      "orig_pdata": 17,
+      "selected_count": 4,
+      "pdb_matched": 4,
+      "matched_rvas": {
+        "game_reset": "0x1000",
+        "game_step": "0x1170",
+        "reachable_cells": "0x1470",
+        "choose_direction": "0x1780"
+      },
+      "variants": {
+        "A": {
+          "size": 2825728,
+          "ep": "0x2870",
+          "ep_same_as_orig": true,
+          "pdata": 27,
+          "vmp_sec": {
+            "name": ".E@8",
+            "rva": "0x7000",
+            "raw_size": 2810880,
+            "entropy": 7.241
+          },
+          "blind_fns": {
+            "game_reset": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x140069436, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "game_step": {
+              "rva": "0x1170",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1170 (entry=0x140069436, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "reachable_cells": {
+              "rva": "0x1470",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1470 (entry=0x140001447, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "choose_direction": {
+              "rva": "0x1780",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1780 (entry=0x140069436, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "B": {
+          "size": 2862080,
+          "ep": "0x2870",
+          "ep_same_as_orig": true,
+          "pdata": 27,
+          "vmp_sec": {
+            "name": ".c9;",
+            "rva": "0x7000",
+            "raw_size": 2847232,
+            "entropy": 7.233
+          },
+          "blind_fns": {
+            "game_reset": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x14012ce51, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "game_step": {
+              "rva": "0x1170",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1170 (entry=0x140182cd5, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        },
+        "C": {
+          "size": 2864640,
+          "ep": "0x2870",
+          "ep_same_as_orig": true,
+          "pdata": 27,
+          "vmp_sec": {
+            "name": ".W7$",
+            "rva": "0x7000",
+            "raw_size": 2849792,
+            "entropy": 7.237
+          },
+          "blind_fns": {
+            "game_reset": {
+              "rva": "0x1000",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1000 (entry=0x1401b76c5, disp=0x0, htbl=0x0, vip=0x0)"
+            },
+            "game_step": {
+              "rva": "0x1170",
+              "discover": "FAIL",
+              "reason": "failed to auto-discover VM dispatcher from 0x1170 (entry=0x140015049, disp=0x0, htbl=0x0, vip=0x0)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "program": "25-http_client",
+      "orig_size": 43008,
+      "orig_ep": "0x8900",
+      "orig_pdata": 82,
+      "selected_count": 8,
+      "pdb_matched": 0,
+      "matched_rvas": {},
+      "variants": {
+        "A": {
+          "size": 3126272,
+          "ep": "0x8900",
+          "ep_same_as_orig": true,
+          "pdata": 108,
+          "vmp_sec": {
+            "name": ".bF%",
+            "rva": "0x52000",
+            "raw_size": 3083264,
+            "entropy": 7.374
+          },
+          "blind_fns": {}
+        },
+        "B": {
+          "size": 3131904,
+          "ep": "0x8900",
+          "ep_same_as_orig": true,
+          "pdata": 108,
+          "vmp_sec": {
+            "name": ".>%@",
+            "rva": "0x52000",
+            "raw_size": 3088896,
+            "entropy": 7.376
+          },
+          "blind_fns": {}
+        },
+        "C": {
+          "size": 3150848,
+          "ep": "0x8900",
+          "ep_same_as_orig": true,
+          "pdata": 108,
+          "vmp_sec": {
+            "name": ".=g*",
+            "rva": "0x52000",
+            "raw_size": 3107840,
+            "entropy": 7.379
+          },
+          "blind_fns": {}
+        }
+      }
+    },
+    {
+      "program": "26-sqlite3",
+      "orig_size": 2529792,
+      "orig_ep": "0x1bb340",
+      "orig_pdata": 7563,
+      "selected_count": 10,
+      "pdb_matched": 0,
+      "matched_rvas": {},
+      "variants": {
+        "A": {
+          "size": 6490112,
+          "ep": "0x1bb340",
+          "ep_same_as_orig": true,
+          "pdata": 7587,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x26c000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {}
+        },
+        "B": {
+          "size": 6476288,
+          "ep": "0x1bb340",
+          "ep_same_as_orig": true,
+          "pdata": 7587,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x26c000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {}
+        },
+        "C": {
+          "size": 6512128,
+          "ep": "0x1bb340",
+          "ep_same_as_orig": true,
+          "pdata": 7587,
+          "vmp_sec": {
+            "name": ".fptable",
+            "rva": "0x26c000",
+            "raw_size": 512,
+            "entropy": 0.0
+          },
+          "blind_fns": {}
+        }
+      }
+    }
+  ],
+  "glq_baseline": {
+    "01-arith_orig_entry": {
+      "rva": "0x13a0",
+      "decompile_rc": 0,
+      "decompile_status": "ok",
+      "decompile_ms": 5484.4,
+      "decompile_err": "{\"schema\":1,\"engine_version\":\"glq-analysis-20261215-v55\",\"artifact\":{\"function\":{\"entry_rva\":5024,\"ranges\":[[5024,5855]],\"name\":\"entry\",\"provenance\":\"pdata\"},\"read_footprint\":{\"schema_version\":5,\"closed\":true,\"digest\":[220,88,6,170,42,152,1",
+      "dispatch_rc": 0,
+      "dispatch_out": "{\"completeness\":\"complete_within_model\",\"content_digest\":\"26d6859221d891123e31b4512a0aaec1fcfaa5c40ee9cd4ea74bd5b9ed5963de\",\"epistemic\":{\"source\":\"driver_table\",\"tier\":\"declared\"},\"model_version\":1,\"payload\":{\"dispatch_rows\":[],\"fsms\":[],\"i"
+    },
+    "01-arith_orig_op_sub": {
+      "rva": "0x1010",
+      "decompile_rc": 0,
+      "decompile_status": "ok",
+      "decompile_ms": 281.7,
+      "decompile_err": "{\"schema\":1,\"engine_version\":\"glq-analysis-20261215-v55\",\"artifact\":{\"function\":{\"entry_rva\":4112,\"ranges\":[[4112,4117]],\"name\":\"op_sub\",\"provenance\":\"pdb-procedure\"},\"read_footprint\":{\"schema_version\":5,\"closed\":true,\"digest\":[225,243,240,",
+      "dispatch_rc": 0,
+      "dispatch_out": "{\"completeness\":\"complete_within_model\",\"content_digest\":\"7c4a5a9e55d9e568fb1a00ad1159fa2cd61ec099fc9e50de18e0ea3b6f0ccf48\",\"epistemic\":{\"source\":\"driver_table\",\"tier\":\"declared\"},\"model_version\":1,\"payload\":{\"dispatch_rows\":[],\"fsms\":[],\"i"
+    },
+    "01-arith_vmpA_op_sub": {
+      "rva": "0x1010",
+      "decompile_rc": 2,
+      "decompile_status": "error",
+      "decompile_ms": 157.3,
+      "decompile_err": "error: unsupported: rva 0x1010: unknown bounds (no pdata, strict PDB, Go PC table or verified leaf bounds)\n",
+      "dispatch_rc": 0,
+      "dispatch_out": "{\"completeness\":\"complete_within_model\",\"content_digest\":\"b9aac71f51af15e11a73b53c6427b195cb7cfad77bbf60d6fe5a778e1c6a0471\",\"epistemic\":{\"source\":\"driver_table\",\"tier\":\"declared\"},\"model_version\":1,\"payload\":{\"dispatch_rows\":[],\"fsms\":[],\"i"
+    },
+    "02-const_vmpA_scramble": {
+      "rva": "0x1090",
+      "decompile_rc": 2,
+      "decompile_status": "error",
+      "decompile_ms": 182.9,
+      "decompile_err": "error: unsupported: rva 0x1090: unknown bounds (no pdata, strict PDB, Go PC table or verified leaf bounds)\n",
+      "dispatch_rc": 0,
+      "dispatch_out": "{\"completeness\":\"complete_within_model\",\"content_digest\":\"4c24453e7d649744b1382985bb227bf8014518ad54d0dbba99d2ce9f5bc92176\",\"epistemic\":{\"source\":\"driver_table\",\"tier\":\"declared\"},\"model_version\":1,\"payload\":{\"dispatch_rows\":[],\"fsms\":[],\"i"
+    },
+    "05-loops_vmpA_collatz": {
+      "rva": "0x12e0",
+      "decompile_rc": 2,
+      "decompile_status": "error",
+      "decompile_ms": 165.8,
+      "decompile_err": "error: unsupported: rva 0x12e0: unknown bounds (no pdata, strict PDB, Go PC table or verified leaf bounds)\n",
+      "dispatch_rc": 0,
+      "dispatch_out": "{\"completeness\":\"complete_within_model\",\"content_digest\":\"7cb9564de5100c102b0a281ff7ca76b9d2c58dcc1f5e8dbda47600056cd37670\",\"epistemic\":{\"source\":\"driver_table\",\"tier\":\"declared\"},\"model_version\":1,\"payload\":{\"dispatch_rows\":[],\"fsms\":[],\"i"
+    },
+    "06-switch_vmpA_apply_op": {
+      "rva": "0x11b0",
+      "decompile_rc": 2,
+      "decompile_status": "error",
+      "decompile_ms": 141.4,
+      "decompile_err": "error: unsupported: rva 0x11b0: unknown bounds (no pdata, strict PDB, Go PC table or verified leaf bounds)\n",
+      "dispatch_rc": 0,
+      "dispatch_out": "{\"completeness\":\"complete_within_model\",\"content_digest\":\"170cbdbb065ae0bf528450ec339a803a99338e835598d701e2d97ee9da7c198d\",\"epistemic\":{\"source\":\"driver_table\",\"tier\":\"declared\"},\"model_version\":1,\"payload\":{\"dispatch_rows\":[],\"fsms\":[],\"i"
+    },
+    "08-crackme_vmpA_check_license": {
+      "rva": "0x1250",
+      "decompile_rc": 0,
+      "decompile_status": "ok",
+      "decompile_ms": 755.6,
+      "decompile_err": "{\"schema\":1,\"engine_version\":\"glq-analysis-20261215-v55\",\"artifact\":{\"function\":{\"entry_rva\":4688,\"ranges\":[[4688,4833]],\"name\":null,\"provenance\":\"pdata\"},\"read_footprint\":{\"schema_version\":5,\"closed\":true,\"digest\":[39,216,231,15,200,22,39,",
+      "dispatch_rc": 0,
+      "dispatch_out": "{\"completeness\":\"complete_within_model\",\"content_digest\":\"e07ab033b8853690f58dc880f40c5bb59c9a403f3c1ae6cf162cc0df54df9ce0\",\"epistemic\":{\"source\":\"driver_table\",\"tier\":\"declared\"},\"model_version\":1,\"payload\":{\"dispatch_rows\":[],\"fsms\":[],\"i"
+    }
+  }
+}

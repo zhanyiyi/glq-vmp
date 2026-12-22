@@ -1,0 +1,285 @@
+﻿=== case0_virt.exe (table=0x4bafc, disp=0x4cce7, total=256, classes=90) ===
+  1_PushImm              =   9  [vPushImm16_stk16:2, vPushImm32_stk32:2, vPushImm64_stk64:2, vPushImm8_stk16:3]
+  2_VReg_Ctx             =  51  [vPopVReg16:4, vPopVReg16_u16:6, vPopVReg32:5, vPopVReg32_u16:3, vPopVReg64:2, vPopVReg64_u16:6, vPopVReg8:2, vPopVReg8_u16:2, vPushVReg16:2, vPushVReg16_u16:1, vPushVReg32:3, vPushVReg32_u16:2, vPushVReg64:3, vPushVReg64_u16:3, vPushVReg8:4, vPushVReg8_u16:3]
+  3_VSP_Flags            =  23  [vPopFlags:2, vPopVSP16:3, vPopVSP32:4, vPopVSP64:2, vPushVSP16:5, vPushVSP32:4, vPushVSP64:3]
+  4_Memory_Seg           =  51  [vReadMem16:1, vReadMem32:1, vReadMem64:3, vReadMem8:1, vReadMem_ES_16:5, vReadMem_ES_8:3, vReadMem_GS_64:3, vReadMem_SS_16:4, vReadMem_SS_32:3, vReadMem_SS_64:4, vReadMem_SS_8:7, vWriteMem16:2, vWriteMem32:1, vWriteMem64:2, vWriteMem8:1, vWriteMem_ES_8:1, vWriteMem_SS_16:2, vWriteMem_SS_32:1, vWriteMem_SS_64:4, vWriteMem_SS_8:2]
+  5_ALU_AddSubNorNand    =  50  [vAdd16:3, vAdd32:4, vAdd64:2, vAdd8:4, vNand16:1, vNand32:5, vNand64:1, vNand8:6, vNor16:3, vNor32:4, vNor64:6, vNor8:5, vSub16:1, vSub32:2, vSub64:1, vSub8:2]
+  6_Shift_Rotate         =  32  [vShl16:1, vShl32:2, vShl64:4, vShl8:1, vShld16:3, vShld32:2, vShld64:3, vShr16:2, vShr32:3, vShr64:3, vShr8:3, vShrd16:2, vShrd32:2, vShrd64:1]
+  7_Mul_Div              =  21  [vDiv32:2, vDiv64:4, vImul16:4, vImul32:3, vImul64:2, vMul32:5, vMul64:1]
+  8_Control_Exit         =   4  [VM_EXIT:3, vJmp:1]
+  9_System_Special       =  15  [vBranch_jbe_op1B:3, vBranch_je_op0B:4, vCpuid:5, vRdtsc:3]
+  SUM CHECK = 256 (OK)
+=== case0_ultra.exe (table=0x4be40, disp=0x4b9a8, total=256, classes=90) ===
+  1_PushImm              =   8  [vPushImm16_stk16:1, vPushImm32_stk32:3, vPushImm64_stk64:3, vPushImm8_stk16:1]
+  2_VReg_Ctx             =  48  [vPopVReg16:4, vPopVReg16_u16:1, vPopVReg32:4, vPopVReg32_u16:3, vPopVReg64:3, vPopVReg64_u16:1, vPopVReg8:1, vPopVReg8_u16:1, vPushVReg16:2, vPushVReg16_u16:3, vPushVReg32:6, vPushVReg32_u16:5, vPushVReg64:4, vPushVReg64_u16:2, vPushVReg8:3, vPushVReg8_u16:5]
+  3_VSP_Flags            =  22  [vPopFlags:4, vPopVSP16:1, vPopVSP32:2, vPopVSP64:4, vPushVSP16:3, vPushVSP32:2, vPushVSP64:6]
+  4_Memory_Seg           =  54  [vReadMem16:3, vReadMem32:2, vReadMem64:2, vReadMem8:3, vReadMem_ES_16:4, vReadMem_ES_8:3, vReadMem_GS_64:1, vReadMem_SS_16:1, vReadMem_SS_32:2, vReadMem_SS_64:2, vReadMem_SS_8:3, vWriteMem16:4, vWriteMem32:3, vWriteMem64:2, vWriteMem8:1, vWriteMem_ES_8:5, vWriteMem_SS_16:3, vWriteMem_SS_32:3, vWriteMem_SS_64:3, vWriteMem_SS_8:4]
+  5_ALU_AddSubNorNand    =  42  [vAdd16:3, vAdd32:3, vAdd64:2, vAdd8:1, vNand16:4, vNand32:3, vNand64:4, vNand8:4, vNor16:1, vNor32:2, vNor64:3, vNor8:2, vSub16:3, vSub32:3, vSub64:2, vSub8:2]
+  6_Shift_Rotate         =  43  [vShl16:2, vShl32:4, vShl64:4, vShl8:2, vShld16:3, vShld32:4, vShld64:5, vShr16:2, vShr32:4, vShr64:1, vShr8:2, vShrd16:5, vShrd32:3, vShrd64:2]
+  7_Mul_Div              =  22  [vDiv32:6, vDiv64:2, vImul16:2, vImul32:5, vImul64:1, vMul32:2, vMul64:4]
+  8_Control_Exit         =   3  [VM_EXIT:2, vJmp:1]
+  9_System_Special       =  14  [vBranch_jbe_op1B:3, vBranch_je_op0B:4, vCpuid:4, vRdtsc:3]
+  SUM CHECK = 256 (OK)
+
+=== REPRESENTATIVE HANDLER DISASSEMBLIES (case0_virt.exe) ===
+
+--- op=0x18 vPopVReg64 @ 0x49c63 (17 raw / 16 dejunk) ---
+     0x49c63: 488b5c2500             mov      rbx, qword ptr [rbp + riz]
+     0x49c68: 480fbfc2               movsx    rax, dx
+     0x49c6c: 66ffc8                 dec      ax
+     0x49c6f: 4c0fa3d8               bt       rax, r11
+     0x49c73: 4881c508000000         add      rbp, 8
+     0x49c7a: 86c4                   xchg     ah, al
+     0x49c7c: 0fb606                 movzx    eax, byte ptr [rsi]
+     0x49c7f: 4881c601000000         add      rsi, 1
+     0x49c86: 48891c04               mov      qword ptr [rsp + rax], rbx
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+--- op=0x0b vPushImm64_stk64 @ 0x4c7b4 (11 raw / 7 dejunk) ---
+     0x4c7b4: 4c8b06                 mov      r8, qword ptr [rsi]
+     0x4c7b7: 4881c608000000         add      rsi, 8
+     0x4a68d: 4881ed08000000         sub      rbp, 8
+     0x4935a: 4c89442500             mov      qword ptr [rbp + riz], r8
+     0x4dd34: 488d842480010000       lea      rax, [rsp + 0x180]
+     0x4dd3c: 483be8                 cmp      rbp, rax
+     0x4dd3f: 0f87a2efffff           ja       0x14004cce7   ; <-- JCC(ja -> 0x4cce7 / ft 0x4dd45)
+
+--- op=0x51 vAdd64 @ 0x4e21d (22 raw / 19 dejunk) ---
+     0x4e21d: 4c8b4c2500             mov      r9, qword ptr [rbp + riz]
+     0x4e222: 49c1c23a               rol      r10, 0x3a
+     0x4e226: 41f7da                 neg      r10d
+     0x4e229: 6641c1eaa4             shr      r10w, 0xa4
+     0x4e22e: 4c8b5508               mov      r10, qword ptr [rbp + 8]
+     0x4e232: 4d03ca                 add      r9, r10
+     0x4e235: 9c                     pushfq   
+     0x4e236: 66410fca               bswap    r10w
+     0x4e23a: 66440fbed3             movsx    r10w, bl
+     0x4e23f: 415a                   pop      r10
+     0x4ad47: 4c894d08               mov      qword ptr [rbp + 8], r9
+     0x4ad4b: 4c89542500             mov      qword ptr [rbp + riz], r10
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+--- op=0x2c vNor64 @ 0x4c64a (28 raw / 22 dejunk) ---
+     0x4c64a: 488b4c2500             mov      rcx, qword ptr [rbp + riz]
+     0x4c64f: 664123d5               and      dx, r13w
+     0x4c653: 490fbfd4               movsx    rdx, r12w
+     0x4c657: 488b5508               mov      rdx, qword ptr [rbp + 8]
+     0x4c65b: 453afc                 cmp      r15b, r12b
+     0x4c65e: 48f7c295449450         test     rdx, 0x50944495
+     0x4b4ad: 48f7d1                 not      rcx
+     0x4dead: 48f7d2                 not      rdx
+     0x4deb0: 4823ca                 and      rcx, rdx
+     0x4deb3: 4899                   cqo      
+     0x4deb5: f6d2                   not      dl
+     0x4deb7: 9c                     pushfq   
+     0x4deb8: 5a                     pop      rdx
+     0x49b70: 48894d08               mov      qword ptr [rbp + 8], rcx
+     0x4b247: 4889542500             mov      qword ptr [rbp + riz], rdx
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+--- op=0x40 vNand64 @ 0x4d9f7 (26 raw / 20 dejunk) ---
+     0x4d9f7: 4c8b542500             mov      r10, qword ptr [rbp + riz]
+     0x4d9ff: 480fbaf13d             btr      rcx, 0x3d
+     0x4da04: 66d3e1                 shl      cx, cl
+     0x4da07: 488b4d08               mov      rcx, qword ptr [rbp + 8]
+     0x4da0b: 49f7d2                 not      r10
+     0x4da0e: 48f7d1                 not      rcx
+     0x4da11: 4c0bd1                 or       r10, rcx
+     0x4da14: 66410f48ca             cmovs    cx, r10w
+     0x4da19: 9c                     pushfq   
+     0x4da1a: 660fc9                 bswap    cx
+     0x4df31: 59                     pop      rcx
+     0x4c07a: 4c895508               mov      qword ptr [rbp + 8], r10
+     0x4c5f5: 48894c2500             mov      qword ptr [rbp + riz], rcx
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+--- op=0x16 vShld64 @ 0x49b88 (27 raw / 23 dejunk) ---
+     0x49b88: 488b542500             mov      rdx, qword ptr [rbp + riz]
+     0x49b8d: 410f91c2               setno    r10b
+     0x49b91: 4c8b5508               mov      r10, qword ptr [rbp + 8]
+     0x49b95: d2c1                   rol      cl, cl
+     0x49b97: c0e104                 shl      cl, 4
+     0x49b9a: d2f9                   sar      cl, cl
+     0x49b9c: 8a4d10                 mov      cl, byte ptr [rbp + 0x10]
+     0x49b9f: 4881c502000000         add      rbp, 2
+     0x49ba6: 81fa9a4a204a           cmp      edx, 0x4a204a9a
+     0x49bac: 443ae6                 cmp      r12b, sil
+     0x49baf: 4c0fa5d2               shld     rdx, r10, cl
+     0x49bb3: 9c                     pushfq   
+     0x49bb4: 66410fca               bswap    r10w
+     0x4cecf: 415a                   pop      r10
+     0x4ced1: 48895508               mov      qword ptr [rbp + 8], rdx
+     0x4ab61: 4c89542500             mov      qword ptr [rbp + riz], r10
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+--- op=0x57 vImul64 @ 0x4a6a7 (22 raw / 18 dejunk) ---
+     0x4a6a7: 4c8b442500             mov      r8, qword ptr [rbp + riz]
+     0x4a6ac: 66412bd3               sub      dx, r11w
+     0x4a6b0: fec2                   inc      dl
+     0x4a6b2: 488b4508               mov      rax, qword ptr [rbp + 8]
+     0x4a6b6: feca                   dec      dl
+     0x4a6b8: 4881ed08000000         sub      rbp, 8
+     0x4a6bf: 4132d4                 xor      dl, r12b
+     0x4a6c2: 49f7e8                 imul     r8
+     0x4a6c5: 4c63c5                 movsxd   r8, ebp
+     0x4a6c8: 41f6d0                 not      r8b
+     0x4a6cb: 9c                     pushfq   
+     0x4a6cc: 4158                   pop      r8
+     0x4e20f: 48895508               mov      qword ptr [rbp + 8], rdx
+     0x4df7c: 48894510               mov      qword ptr [rbp + 0x10], rax
+     0x4a711: 4c89442500             mov      qword ptr [rbp + riz], r8
+     0x4dd34: 488d842480010000       lea      rax, [rsp + 0x180]
+     0x4dd3c: 483be8                 cmp      rbp, rax
+     0x4dd3f: 0f87a2efffff           ja       0x14004cce7   ; <-- JCC(ja -> 0x4cce7 / ft 0x4dd45)
+
+--- op=0x38 vDiv64 @ 0x4a95a (25 raw / 18 dejunk) ---
+     0x4a95a: 488b542500             mov      rdx, qword ptr [rbp + riz]
+     0x4a95f: 4898                   cdqe     
+     0x4a961: 488b4508               mov      rax, qword ptr [rbp + 8]
+     0x4a965: 4080e73e               and      dil, 0x3e
+     0x4a969: 66d3e7                 shl      di, cl
+     0x4a96c: 488b7d10               mov      rdi, qword ptr [rbp + 0x10]
+     0x4a970: 413aca                 cmp      cl, r10b
+     0x49cde: 4881c508000000         add      rbp, 8
+     0x49ce8: 48f7f7                 div      rdi
+     0x4ae47: 4889542500             mov      qword ptr [rbp + riz], rdx
+     0x4ae4c: 48894508               mov      qword ptr [rbp + 8], rax
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+--- op=0x1d vJmp @ 0x4a939 (13 raw / 10 dejunk) ---
+     0x4a939: 488b742500             mov      rsi, qword ptr [rbp + riz]
+     0x4a93f: 4881c508000000         add      rbp, 8
+     0x4cce0: 4c8d1d15eeffff         lea      r11, [rip - 0x11eb]
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+--- op=0x47 VM_EXIT @ 0x4ae8d (41 raw / 39 dejunk) ---
+     0x4ae8d: 488be5                 mov      rsp, rbp
+     0x4ae90: 4102cb                 add      cl, r11b
+     0x4ae93: 5b                     pop      rbx
+     0x4ae94: 6699                   cwd      
+     0x4ae96: 415e                   pop      r14
+     0x4ae98: 99                     cdq      
+     0x4ae99: 450aec                 or       r13b, r12b
+     0x4ae9c: 4c0fbce1               bsf      r12, rcx
+     0x4aea0: 4158                   pop      r8
+     0x4aea2: 59                     pop      rcx
+     0x4aea3: 66410fbef5             movsx    si, r13b
+     0x4aea8: 5f                     pop      rdi
+     0x4aea9: 440ade                 or       r11b, sil
+     0x4aeac: 415d                   pop      r13
+     0x4aeae: 58                     pop      rax
+     0x4aeaf: 41c0dab0               rcr      r10b, 0xb0
+     0x4aeb4: 440ad2                 or       r10b, dl
+     0x4aeb7: 415c                   pop      r12
+     0x4aeb9: 4899                   cqo      
+     0x4aebb: 4d0fbfd8               movsx    r11, r8w
+     0x4aebf: 4d0fbbc3               btc      r11, r8
+     0x4aec3: 4159                   pop      r9
+     0x4aec5: 40fec5                 inc      bpl
+     0x4aec8: 490fabc2               bts      r10, rax
+     0x4aecc: 5d                     pop      rbp
+
+--- op=0x2f vReadMem_GS_64 @ 0x4b8d9 (13 raw / 10 dejunk) ---
+     0x4b8d9: 488b4c2500             mov      rcx, qword ptr [rbp + riz]
+     0x4b8de: 65488b19               mov      rbx, qword ptr gs:[rcx]
+     0x4945c: 48895c2500             mov      qword ptr [rbp + riz], rbx
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+--- op=0x3e vReadMem64 @ 0x4b7a6 (12 raw / 10 dejunk) ---
+     0x4b7a6: 4c8b542500             mov      r10, qword ptr [rbp + riz]
+     0x4b7ab: 498b02                 mov      rax, qword ptr [r10]
+     0x4b7ae: 4889442500             mov      qword ptr [rbp + riz], rax
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+--- op=0x19 vWriteMem_SS_64 @ 0x4a0ba (15 raw / 12 dejunk) ---
+     0x4a0ba: 488b5c2500             mov      rbx, qword ptr [rbp + riz]
+     0x4a0bf: 488b7d08               mov      rdi, qword ptr [rbp + 8]
+     0x4a0c3: 664185c2               test     r10w, ax
+     0x4a0c8: 4881c510000000         add      rbp, 0x10
+     0x4a0cf: 3648893b               mov      qword ptr ss:[rbx], rdi
+     0x4cce7: 440fb616               movzx    r10d, byte ptr [rsi]
+     0x4cceb: 4d0fc1c0               xadd     r8, r8
+     0x4ccef: 4881c601000000         add      rsi, 1
+     0x4ccf6: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0x4ccfa: 4d03c3                 add      r8, r11
+     0x4ccfd: 4150                   push     r8
+     0x4ccff: c3                     ret         ; <-- RET
+
+=== fn_arith_mba DECODED TRACE LANDMARKS (0xb65c7..0xb683a) ===
+Total decoded vOps: 307
+  [  0]  0xb65c7: 1808                 op=0x18 vPopVReg64           0x8
+  [ 17]  0xb65e9: 649014004001000000   op=0x64 vPushImm64_stk64     0x140001490
+  [ 19]  0xb65f4: 8a                   op=0x8a vAdd64               
+  [ 61]  0xb6640: 5c                   op=0x5c vShl64               
+  [ 63]  0xb6643: 51                   op=0x51 vAdd64               
+  [ 70]  0xb6653: 0b157c4a7fb979379e   op=0x0b vPushImm64_stk64     0x9e3779b97f4a7c15
+  [ 99]  0xb6693: 64b9e5e41c6d4758bf   op=0x64 vPushImm64_stk64     0xbf58476d1ce4e5b9
+  [103]  0xb66a5: c2                   op=0xc2 vAdd32               
+  [112]  0xb66b7: 16                   op=0x16 vShld64              
+  [121]  0xb66cb: 57                   op=0x57 vImul64              
+  [139]  0xb66f5: f4                   op=0xf4 vAdd32               
+  [146]  0xb6705: 06                   op=0x06 vShr64               
+  [151]  0xb670f: 7a                   op=0x7a vShl64               
+  [153]  0xb6712: 0b0000000000000000   op=0x0b vPushImm64_stk64     0x0
+  [154]  0xb671b: 8a                   op=0x8a vAdd64               
+  [186]  0xb6759: 64feffffffffffffff   op=0x64 vPushImm64_stk64     0xfffffffffffffffe
+  [196]  0xb6772: 51                   op=0x51 vAdd64               
+  [221]  0xb67a1: 85                   op=0x85 vDiv64               
+  [228]  0xb67ae: 81                   op=0x81 vShl64               
+  [282]  0xb680c: 50                   op=0x50 vSub64               
+  [287]  0xb6815: 8a                   op=0x8a vAdd64               
+  [306]  0xb683a: 47                   op=0x47 VM_EXIT              

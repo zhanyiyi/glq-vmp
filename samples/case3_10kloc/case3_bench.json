@@ -1,0 +1,122 @@
+{
+  "case3_orig.exe": {
+    "returncode": 0,
+    "stdout": "zlib_version = 1.4.0.1-motley\ncrc32        = 0xC44AAFE1\nadler32      = 0x8F6CF84D\ncomp_len     = 474\ndigest       = 0xC44AA13D4C4BF84D\nSTATUS       = PASS\n",
+    "stderr": "",
+    "bench_iters": 3,
+    "bench_samples_us": [
+      199.3,
+      298.1333,
+      197.3333
+    ],
+    "bench_median_us": 199.3,
+    "bench_mean_us": 231.5889,
+    "bench_raw": [
+      "BENCH iters=3 total_us=597.90 avg_us=199.3000 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=894.40 avg_us=298.1333 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=592.00 avg_us=197.3333 sink=81CFF56E2BDB58B7"
+    ],
+    "demo_dialogs_acked": 0,
+    "matches_orig": true
+  },
+  "case3_virt_1fn.exe": {
+    "returncode": 0,
+    "stdout": "zlib_version = 1.4.0.1-motley\ncrc32        = 0xC44AAFE1\nadler32      = 0x8F6CF84D\ncomp_len     = 474\ndigest       = 0xC44AA13D4C4BF84D\nSTATUS       = PASS\n",
+    "stderr": "",
+    "bench_iters": 3,
+    "bench_samples_us": [
+      800.4667,
+      848.9,
+      639.0333
+    ],
+    "bench_median_us": 800.4667,
+    "bench_mean_us": 762.8,
+    "bench_raw": [
+      "BENCH iters=3 total_us=2401.40 avg_us=800.4667 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=2546.70 avg_us=848.9000 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=1917.10 avg_us=639.0333 sink=81CFF56E2BDB58B7"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case3_mut.exe": {
+    "returncode": 0,
+    "stdout": "zlib_version = 1.4.0.1-motley\ncrc32        = 0xC44AAFE1\nadler32      = 0x8F6CF84D\ncomp_len     = 474\ndigest       = 0xC44AA13D4C4BF84D\nSTATUS       = PASS\n",
+    "stderr": "",
+    "bench_iters": 3,
+    "bench_samples_us": [
+      299.2,
+      281.9,
+      381.3333
+    ],
+    "bench_median_us": 299.2,
+    "bench_mean_us": 320.8111,
+    "bench_raw": [
+      "BENCH iters=3 total_us=897.60 avg_us=299.2000 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=845.70 avg_us=281.9000 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=1144.00 avg_us=381.3333 sink=81CFF56E2BDB58B7"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case3_virt.exe": {
+    "returncode": 0,
+    "stdout": "zlib_version = 1.4.0.1-motley\ncrc32        = 0xC44AAFE1\nadler32      = 0x8F6CF84D\ncomp_len     = 474\ndigest       = 0xC44AA13D4C4BF84D\nSTATUS       = PASS\n",
+    "stderr": "",
+    "bench_iters": 3,
+    "bench_samples_us": [
+      1205.1667,
+      1253.4333,
+      1302.3667
+    ],
+    "bench_median_us": 1253.4333,
+    "bench_mean_us": 1253.6556,
+    "bench_raw": [
+      "BENCH iters=3 total_us=3615.50 avg_us=1205.1667 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=3760.30 avg_us=1253.4333 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=3907.10 avg_us=1302.3667 sink=81CFF56E2BDB58B7"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case3_ultra.exe": {
+    "returncode": 0,
+    "stdout": "zlib_version = 1.4.0.1-motley\ncrc32        = 0xC44AAFE1\nadler32      = 0x8F6CF84D\ncomp_len     = 474\ndigest       = 0xC44AA13D4C4BF84D\nSTATUS       = PASS\n",
+    "stderr": "",
+    "bench_iters": 3,
+    "bench_samples_us": [
+      2421.4333,
+      2423.4333,
+      2517.7667
+    ],
+    "bench_median_us": 2423.4333,
+    "bench_mean_us": 2454.2111,
+    "bench_raw": [
+      "BENCH iters=3 total_us=7264.30 avg_us=2421.4333 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=7270.30 avg_us=2423.4333 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=7553.30 avg_us=2517.7667 sink=81CFF56E2BDB58B7"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case3_virt_core16.exe": {
+    "returncode": 0,
+    "stdout": "zlib_version = 1.4.0.1-motley\ncrc32        = 0xC44AAFE1\nadler32      = 0x8F6CF84D\ncomp_len     = 474\ndigest       = 0xC44AA13D4C4BF84D\nSTATUS       = PASS\n",
+    "stderr": "",
+    "bench_iters": 3,
+    "bench_samples_us": [
+      3801.8,
+      4004.6,
+      3755.0333
+    ],
+    "bench_median_us": 3801.8,
+    "bench_mean_us": 3853.8111,
+    "bench_raw": [
+      "BENCH iters=3 total_us=11405.40 avg_us=3801.8000 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=12013.80 avg_us=4004.6000 sink=81CFF56E2BDB58B7",
+      "BENCH iters=3 total_us=11265.10 avg_us=3755.0333 sink=81CFF56E2BDB58B7"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  }
+}

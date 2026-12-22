@@ -1,0 +1,41 @@
+{
+  "git_repos": {
+    "case1_100loc": {
+      "url": "https://github.com/B-Con/crypto-algorithms.git",
+      "sha": "cfbde48414baacf51fc7c74f275190881f037d32",
+      "commit_date": "2015-04-26 20:50:49 -0700"
+    },
+    "case2_1kloc": {
+      "url": "https://github.com/cesanta/mjson.git",
+      "sha": "696969cd0d35399cc66075f5ec7a96e23ba4a89b",
+      "commit_date": "2025-03-05 18:00:56 +0000"
+    },
+    "case3_10kloc": {
+      "url": "https://github.com/madler/zlib.git",
+      "sha": "3a4e51569cbdf19726935cd308e69d395d051935",
+      "commit_date": "2026-12-12 01:42:24 -0800"
+    }
+  },
+  "binaries": {
+    "vmp_con": {
+      "path": "F:\\0-\u5de5\u5177\u96c6\\vmp\u7814\u7a76\\samples\\vmp_demo\\extracted\\app\\VMProtect_Con.exe",
+      "size": 43924280,
+      "mtime": "2026-12-12 06:26:44"
+    },
+    "vmp_installer": {
+      "path": "F:\\0-\u5de5\u5177\u96c6\\vmp\u7814\u7a76\\samples\\vmp_demo\\VMProtectDemo.exe",
+      "size": 176085608,
+      "mtime": "2026-12-17 23:08:26"
+    },
+    "glq_release": {
+      "path": "F:\\0-\u5de5\u5177\u96c6\\ghidra-small\\GLQ\\target\\release\\glq.exe",
+      "size": 189111808,
+      "mtime": "2026-12-09 16:27:00"
+    },
+    "glq_debug": {
+      "path": "F:\\0-\u5de5\u5177\u96c6\\ghidra-small\\GLQ\\target\\debug\\glq.exe",
+      "size": 351212032,
+      "mtime": "2026-12-16 11:45:52"
+    }
+  }
+}

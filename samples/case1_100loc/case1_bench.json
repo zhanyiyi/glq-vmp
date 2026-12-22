@@ -1,0 +1,102 @@
+{
+  "case1_orig.exe": {
+    "returncode": 0,
+    "stdout": "sha256(\"abc\")   = ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\nsha256(nist448) = 248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1\nsha256(chained) = aff9fe693b686b6916e9921391ee21f0be5faf098adac18d0f2622c2eb43709e\ndigest          = 0xB228F03619E22714\nSTATUS          = PASS\n",
+    "stderr": "",
+    "bench_iters": 50,
+    "bench_samples_us": [
+      2.006,
+      1.874,
+      1.836
+    ],
+    "bench_median_us": 1.874,
+    "bench_mean_us": 1.9053,
+    "bench_raw": [
+      "BENCH iters=50 total_us=100.30 avg_us=2.0060 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=93.70 avg_us=1.8740 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=91.80 avg_us=1.8360 sink=A8456778A4C63D58"
+    ],
+    "demo_dialogs_acked": 0,
+    "matches_orig": true
+  },
+  "case1_virt_1fn.exe": {
+    "returncode": 0,
+    "stdout": "sha256(\"abc\")   = ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\nsha256(nist448) = 248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1\nsha256(chained) = aff9fe693b686b6916e9921391ee21f0be5faf098adac18d0f2622c2eb43709e\ndigest          = 0xB228F03619E22714\nSTATUS          = PASS\n",
+    "stderr": "",
+    "bench_iters": 50,
+    "bench_samples_us": [
+      5828.018,
+      5763.794,
+      5720.902
+    ],
+    "bench_median_us": 5763.794,
+    "bench_mean_us": 5770.9047,
+    "bench_raw": [
+      "BENCH iters=50 total_us=291400.90 avg_us=5828.0180 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=288189.70 avg_us=5763.7940 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=286045.10 avg_us=5720.9020 sink=A8456778A4C63D58"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case1_mut.exe": {
+    "returncode": 0,
+    "stdout": "sha256(\"abc\")   = ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\nsha256(nist448) = 248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1\nsha256(chained) = aff9fe693b686b6916e9921391ee21f0be5faf098adac18d0f2622c2eb43709e\ndigest          = 0xB228F03619E22714\nSTATUS          = PASS\n",
+    "stderr": "",
+    "bench_iters": 50,
+    "bench_samples_us": [
+      5.12,
+      5.126,
+      5.04
+    ],
+    "bench_median_us": 5.12,
+    "bench_mean_us": 5.0953,
+    "bench_raw": [
+      "BENCH iters=50 total_us=256.00 avg_us=5.1200 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=256.30 avg_us=5.1260 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=252.00 avg_us=5.0400 sink=A8456778A4C63D58"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case1_virt.exe": {
+    "returncode": 0,
+    "stdout": "sha256(\"abc\")   = ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\nsha256(nist448) = 248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1\nsha256(chained) = aff9fe693b686b6916e9921391ee21f0be5faf098adac18d0f2622c2eb43709e\ndigest          = 0xB228F03619E22714\nSTATUS          = PASS\n",
+    "stderr": "",
+    "bench_iters": 50,
+    "bench_samples_us": [
+      4427.84,
+      4104.872,
+      4101.078
+    ],
+    "bench_median_us": 4104.872,
+    "bench_mean_us": 4211.2633,
+    "bench_raw": [
+      "BENCH iters=50 total_us=221392.00 avg_us=4427.8400 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=205243.60 avg_us=4104.8720 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=205053.90 avg_us=4101.0780 sink=A8456778A4C63D58"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  },
+  "case1_ultra.exe": {
+    "returncode": 0,
+    "stdout": "sha256(\"abc\")   = ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\nsha256(nist448) = 248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1\nsha256(chained) = aff9fe693b686b6916e9921391ee21f0be5faf098adac18d0f2622c2eb43709e\ndigest          = 0xB228F03619E22714\nSTATUS          = PASS\n",
+    "stderr": "",
+    "bench_iters": 50,
+    "bench_samples_us": [
+      15555.606,
+      14645.022,
+      14225.392
+    ],
+    "bench_median_us": 14645.022,
+    "bench_mean_us": 14808.6733,
+    "bench_raw": [
+      "BENCH iters=50 total_us=777780.30 avg_us=15555.6060 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=732251.10 avg_us=14645.0220 sink=A8456778A4C63D58",
+      "BENCH iters=50 total_us=711269.60 avg_us=14225.3920 sink=A8456778A4C63D58"
+    ],
+    "demo_dialogs_acked": 4,
+    "matches_orig": true
+  }
+}

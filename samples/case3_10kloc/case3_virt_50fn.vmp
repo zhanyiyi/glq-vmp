@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document>
+    <Protection InputFileName="case3_orig.exe" Options="0" CheckKernelDebugger="false" CompressionMode="0" VMCodeSectionName=".vmp" VMExecutorCount="1" LicenseDataFileName="" OutputFileName="case3_virt_50fn.exe" WaterMarkName="" RunParameters="">
+        <Folders/>
+        <Procedures>
+            <Procedure MapAddress="adler32_z" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="adler32" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="adler32_combine" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="adler32_combine64" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="adler32_simd_built" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="compress2_z" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="compress2" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="compress_z" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="compress" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="compressBound_z" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="compressBound" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="get_crc_table" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="crc32_z" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="crc32" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="crc32_combine_gen64" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="crc32_combine_gen" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="crc32_combine_op" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="crc32_combine64" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="crc32_combine" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="crc32_hw_built" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateSetDictionary" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateGetDictionary" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateResetKeep" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateReset" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateSetHeader" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflatePending" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateUsed" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflatePrime" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateTune" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateBound_z" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateBound" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflate" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateParams" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateEnd" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateInit2_" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateInit_" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="deflateCopy" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzclose" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzopen" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzopen64" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzdopen" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzopen_w" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzbuffer" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzrewind" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzseek64" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzseek" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gztell64" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gztell" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzoffset64" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="gzoffset" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+        </Procedures>
+    </Protection>
+    <DLLBox/>
+    <Script IncludedInCompilation="false"></Script>
+</Document>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document>
+    <Protection InputFileName="case1_orig.exe" Options="0" CheckKernelDebugger="false" CompressionMode="0" VMCodeSectionName=".vmp" VMExecutorCount="1" LicenseDataFileName="" OutputFileName="case1_ultra.exe" WaterMarkName="" RunParameters="">
+        <Folders/>
+        <Procedures>
+            <Procedure MapAddress="sha256_transform" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="sha256_init" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="sha256_update" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="sha256_final" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+        </Procedures>
+    </Protection>
+    <DLLBox/>
+    <Script IncludedInCompilation="false"></Script>
+</Document>

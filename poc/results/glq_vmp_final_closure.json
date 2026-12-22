@@ -1,0 +1,2695 @@
+{
+  "repo": "https://github.com/SamuelTulach/obfuscator-samples",
+  "commit": "0fbbf3198af1d7dcef0c6270bf8b396477fff52b",
+  "pushan_commit": "78c58f0e11ed2b90c313b53d6d62708cdb06ec15",
+  "elapsed_total_s": 1104.7,
+  "summary_report05_35": {
+    "total": 35,
+    "proved": 31,
+    "conditional": 4,
+    "frontier": 0,
+    "z3_proved": 21,
+    "unicorn_100pct": 31
+  },
+  "summary_report07_47": {
+    "total": 47,
+    "proved": 43,
+    "conditional": 4,
+    "frontier": 0,
+    "z3_proved": 25,
+    "unicorn_100pct": 43
+  },
+  "summary_all_49": {
+    "total": 49,
+    "proved": 45,
+    "conditional": 4,
+    "frontier": 0,
+    "z3_proved": 25,
+    "unicorn_100pct": 45,
+    "total_vectors_passed": 2341,
+    "total_vectors": 2341,
+    "loops_recovered": 5,
+    "cache_hits_total": 11014,
+    "cache_insns_saved_total": 553115
+  },
+  "handler_cache_benchmarks": [
+    {
+      "label": "01-arith_selA_op_xorshift",
+      "cache_on_ms": 40315.1,
+      "cache_off_ms": 38412.4,
+      "speedup": 0.953,
+      "cache_hits": 385,
+      "insns_saved": 19470,
+      "total_insns": 212613,
+      "insns_saved_pct": 9.16,
+      "cert_digest_on": "22a02efec227e8c19871dbb9e06fe4f403b89239fb8a95c26d98d1d8c341c1b9",
+      "cert_digest_off": "22a02efec227e8c19871dbb9e06fe4f403b89239fb8a95c26d98d1d8c341c1b9",
+      "exact_cert_match": true
+    },
+    {
+      "label": "19-hash_selA_crc32",
+      "cache_on_ms": 60981.3,
+      "cache_off_ms": 61586.9,
+      "speedup": 1.01,
+      "cache_hits": 517,
+      "insns_saved": 26473,
+      "total_insns": 252188,
+      "insns_saved_pct": 10.5,
+      "cert_digest_on": "09397a9208a68be53c4d97292b0241690f70b493539d4bcdbfa7745c129837ae",
+      "cert_digest_off": "09397a9208a68be53c4d97292b0241690f70b493539d4bcdbfa7745c129837ae",
+      "exact_cert_match": true
+    }
+  ],
+  "targets": [
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "Conditional",
+      "prev_report_07_tier": "Conditional",
+      "tier": "T0_entry_iat",
+      "label": "00-hw_selA_entry",
+      "program": "00-hello_world",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\00-hello_world-A.exe",
+      "function": "entry",
+      "rva": "0x1000",
+      "ret_width": 64,
+      "verify_mode": "none",
+      "elapsed_ms": 4656.0,
+      "total_insns": 26252,
+      "total_dispatches": 482,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 17,
+      "handler_cache_insns_saved": 774,
+      "epistemic": {
+        "tier": "Conditional",
+        "detail": "exits via KERNEL32.dll!ExitProcess",
+        "premises": [
+          "terminating_api(KERNEL32.dll!ExitProcess)"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [
+        {
+          "target_va": "0x140001020",
+          "name": "print",
+          "args": {
+            "rcx": "rcx",
+            "rdx": "rdx",
+            "r8": "r8",
+            "r9": "r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002010",
+          "name": "KERNEL32.dll!ExitProcess",
+          "args": {
+            "rcx": "0",
+            "rdx": "clob_call1_print_rdx",
+            "r8": "clob_call1_print_r8",
+            "r9": "clob_call1_print_r9"
+          },
+          "resolved_strings": {},
+          "terminating": true,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        }
+      ],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [COND:exits via KERNEL32.dll!ExitProcess]\n// Entry RVA: 0x1000 | Native insns lifted: 26252 | Indirect dispatches: 482\nuint64_t entry(uint64_t rcx, uint64_t rdx, uint64_t r8, uint64_t r9) {\n    uint64_t call1_print = print();\n    KERNEL32.dll!ExitProcess(rcx=0);  // noreturn\n    /* process terminated */\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": null
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "Conditional",
+      "prev_report_07_tier": "Conditional",
+      "tier": "T0_entry_iat",
+      "label": "00-hw_selB_entry",
+      "program": "00-hello_world",
+      "scope": "selected",
+      "variant": "B",
+      "binary": "VMProtect\\3_12_0\\selected\\00-hello_world-B.exe",
+      "function": "entry",
+      "rva": "0x1000",
+      "ret_width": 64,
+      "verify_mode": "none",
+      "elapsed_ms": 5379.4,
+      "total_insns": 29261,
+      "total_dispatches": 544,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 19,
+      "handler_cache_insns_saved": 869,
+      "epistemic": {
+        "tier": "Conditional",
+        "detail": "exits via KERNEL32.dll!ExitProcess",
+        "premises": [
+          "terminating_api(KERNEL32.dll!ExitProcess)"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [
+        {
+          "target_va": "0x140001020",
+          "name": "print",
+          "args": {
+            "rcx": "rcx",
+            "rdx": "rdx",
+            "r8": "r8",
+            "r9": "r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002010",
+          "name": "KERNEL32.dll!ExitProcess",
+          "args": {
+            "rcx": "0",
+            "rdx": "clob_call1_print_rdx",
+            "r8": "clob_call1_print_r8",
+            "r9": "clob_call1_print_r9"
+          },
+          "resolved_strings": {},
+          "terminating": true,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        }
+      ],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [COND:exits via KERNEL32.dll!ExitProcess]\n// Entry RVA: 0x1000 | Native insns lifted: 29261 | Indirect dispatches: 544\nuint64_t entry(uint64_t rcx, uint64_t rdx, uint64_t r8, uint64_t r9) {\n    uint64_t call1_print = print();\n    KERNEL32.dll!ExitProcess(rcx=0);  // noreturn\n    /* process terminated */\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": null
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "OpenFrontier",
+      "prev_report_07_tier": "OpenFrontier",
+      "tier": "T0_entry_iat",
+      "label": "00-hw_fullA_entry",
+      "program": "00-hello_world",
+      "scope": "full",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\full\\00-hello_world-A.exe",
+      "function": "entry",
+      "rva": "0x1000",
+      "ret_width": 64,
+      "verify_mode": "none",
+      "elapsed_ms": 79942.0,
+      "total_insns": 443321,
+      "total_dispatches": 8068,
+      "total_paths": 3,
+      "loops_recovered": 0,
+      "handler_cache_hits": 1087,
+      "handler_cache_insns_saved": 53935,
+      "epistemic": {
+        "tier": "Conditional",
+        "detail": "exits via KERNEL32.dll!ExitProcess",
+        "premises": [
+          "terminating_api(KERNEL32.dll!ExitProcess)"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [
+        {
+          "target_va": "0x140002000",
+          "name": "KERNEL32.dll!GetStdHandle",
+          "args": {
+            "rcx": "0xfffffff5",
+            "rdx": "rdx",
+            "r8": "r8",
+            "r9": "r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call1_GetStdHandle",
+            "rdx": "0x140002020",
+            "r8": "0xd",
+            "r9": "0x7fffefffffd8"
+          },
+          "resolved_strings": {
+            "rdx": "Hello World!\n"
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002010",
+          "name": "KERNEL32.dll!ExitProcess",
+          "args": {
+            "rcx": "0",
+            "rdx": "clob_call2_WriteFile_rdx",
+            "r8": "clob_call2_WriteFile_r8",
+            "r9": "clob_call2_WriteFile_r9"
+          },
+          "resolved_strings": {},
+          "terminating": true,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call1_GetStdHandle",
+            "rdx": "0x140002020",
+            "r8": "0xd",
+            "r9": "0x7fffefffffd8"
+          },
+          "resolved_strings": {
+            "rdx": "Hello World!\n"
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002010",
+          "name": "KERNEL32.dll!ExitProcess",
+          "args": {
+            "rcx": "0",
+            "rdx": "clob_call4_WriteFile_rdx",
+            "r8": "clob_call4_WriteFile_r8",
+            "r9": "clob_call4_WriteFile_r9"
+          },
+          "resolved_strings": {},
+          "terminating": true,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        }
+      ],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [COND:exits via KERNEL32.dll!ExitProcess]\n// Entry RVA: 0x1000 | Native insns lifted: 443321 | Indirect dispatches: 8068\nuint64_t entry(uint64_t rdx, uint64_t r8, uint64_t r9) {\n    uint64_t call1_GetStdHandle = KERNEL32.dll!GetStdHandle(rcx=0xfffffff5);\n    if ((((concat(((uint32_t)((((~((((((((((uint64_t)clob_call1_GetStdHandle_cf) | 0x202) | (((uint64_t)clob_call1_GetStdHandle_pf) << 2)) | (((uint64_t)clob_call1_GetStdHandle_af) << 4)) | (((uint64_t)clob_call1_GetStdHandle_zf) << 6)) | (((uint64) {\n        uint64_t call2_WriteFile = KERNEL32.dll!WriteFile(rcx=call1_GetStdHandle, rdx='Hello World!\\n', r8=0xd, r9=0x7fffefffffd8);\n        KERNEL32.dll!ExitProcess(rcx=0);  // noreturn\n        /* process terminated */\n    } else {\n        uint64_t call4_WriteFile = KERNEL32.dll!WriteFile(rcx=call1_GetStdHandle, rdx='Hello World!\\n', r8=0xd, r9=0x7fffefffffd8);\n        KERNEL32.dll!ExitProcess(rcx=0);  // noreturn\n        /* process terminated */\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": null
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_sub",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_sub",
+      "rva": "0x1010",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 2832.8,
+      "total_insns": 16950,
+      "total_dispatches": 323,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 20,
+      "handler_cache_insns_saved": 1013,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_sub_p1 via syntactic-identity",
+        "cert_digest": "2b545ef49547ff50fe2356d8c375150e9cf2add176d3bd2626a8d0ca0bb8a91f"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:2b545ef49547]\n// Entry RVA: 0x1010 | Native insns lifted: 16950 | Indirect dispatches: 323\nuint64_t op_sub(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rcx) - ((uint32_t)rdx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_sub via syntactic-identity",
+          "cert_digest": "f8a22096677785e025542b48248568d681f38205ac16b1f67b2815d0656955e7"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selB_op_sub",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "B",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-B.exe",
+      "function": "op_sub",
+      "rva": "0x1010",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 2564.1,
+      "total_insns": 15246,
+      "total_dispatches": 295,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 28,
+      "handler_cache_insns_saved": 1469,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_sub_p1 via syntactic-identity",
+        "cert_digest": "2b545ef49547ff50fe2356d8c375150e9cf2add176d3bd2626a8d0ca0bb8a91f"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:2b545ef49547]\n// Entry RVA: 0x1010 | Native insns lifted: 15246 | Indirect dispatches: 295\nuint64_t op_sub(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rcx) - ((uint32_t)rdx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selB_op_sub via syntactic-identity",
+          "cert_digest": "3abb763f9fc1f237e2f47c2e954be649799094cd803270c67a9d28253963f72d"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selC_op_sub",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "C",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-C.exe",
+      "function": "op_sub",
+      "rva": "0x1010",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 3045.8,
+      "total_insns": 17791,
+      "total_dispatches": 337,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 14,
+      "handler_cache_insns_saved": 743,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_sub_p1 via syntactic-identity",
+        "cert_digest": "2b545ef49547ff50fe2356d8c375150e9cf2add176d3bd2626a8d0ca0bb8a91f"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:2b545ef49547]\n// Entry RVA: 0x1010 | Native insns lifted: 17791 | Indirect dispatches: 337\nuint64_t op_sub(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rcx) - ((uint32_t)rdx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selC_op_sub via syntactic-identity",
+          "cert_digest": "7ce638f01cfc33140063316a1844cf00b47471671d416b7bb7093b33b2eafaa2"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_fullA_op_sub",
+      "program": "01-arithmetic",
+      "scope": "full",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\full\\01-arithmetic-A.exe",
+      "function": "op_sub",
+      "rva": "0x1010",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 3385.0,
+      "total_insns": 19572,
+      "total_dispatches": 361,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 33,
+      "handler_cache_insns_saved": 1662,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_sub_p1 via syntactic-identity",
+        "cert_digest": "2b545ef49547ff50fe2356d8c375150e9cf2add176d3bd2626a8d0ca0bb8a91f"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:2b545ef49547]\n// Entry RVA: 0x1010 | Native insns lifted: 19572 | Indirect dispatches: 361\nuint64_t op_sub(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rcx) - ((uint32_t)rdx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_fullA_op_sub via syntactic-identity",
+          "cert_digest": "75529cbdbb7f0d6efcc7c3db80fe91af9f008d635c7c2a48e40f8c67bad3dd5f"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_mul",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_mul",
+      "rva": "0x1020",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 2086.1,
+      "total_insns": 12408,
+      "total_dispatches": 215,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 3,
+      "handler_cache_insns_saved": 150,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_mul_p1 via syntactic-identity",
+        "cert_digest": "11b6924f4c4211bfcbd84219fd22daaed9b85fa86e6ae98aa671cd206141d56d"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:11b6924f4c42]\n// Entry RVA: 0x1020 | Native insns lifted: 12408 | Indirect dispatches: 215\nuint64_t op_mul(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rdx) * ((uint32_t)rcx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_mul via z3-qfbv",
+          "cert_digest": "bb0078486054d6b724cc34b54ab83613a03b303426a865ded150365dac46e664",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_xor",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_xor",
+      "rva": "0x1030",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 2660.9,
+      "total_insns": 15472,
+      "total_dispatches": 248,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 6,
+      "handler_cache_insns_saved": 391,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_xor_p1 via z3-qfbv",
+        "cert_digest": "24de5ede73039457c6504801a469ba7adbad162a2d5a0b04eb20fa61d617684a",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:24de5ede7303]\n// Entry RVA: 0x1030 | Native insns lifted: 15472 | Indirect dispatches: 248\nuint64_t op_xor(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rcx) ^ ((uint32_t)rdx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_xor via syntactic-identity",
+          "cert_digest": "5443dfcfb066ec6e9b06ad9652febb61f7c6867dffad6ab8b8d99ae0eb7f710f"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_and",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_and",
+      "rva": "0x1040",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 1849.2,
+      "total_insns": 10815,
+      "total_dispatches": 199,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 6,
+      "handler_cache_insns_saved": 288,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_and_p1 via syntactic-identity",
+        "cert_digest": "66e488390e39f5d968a10f04eb7f23c28665d3dce3ecdaaeb4fb288819dc66a5"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:66e488390e39]\n// Entry RVA: 0x1040 | Native insns lifted: 10815 | Indirect dispatches: 199\nuint64_t op_and(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rcx) & ((uint32_t)rdx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_and via syntactic-identity",
+          "cert_digest": "6ba56b49da28b8a8e3a5c16caea16dc506522b02a7865723df41cb774e71b98d"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_or",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_or",
+      "rva": "0x1050",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 2394.3,
+      "total_insns": 12940,
+      "total_dispatches": 230,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 3,
+      "handler_cache_insns_saved": 144,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_or_p1 via syntactic-identity",
+        "cert_digest": "73797c196f1d2135fb282ccb57fe6d134b1d93170eaaf9f5bd029e2b4cd4b436"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:73797c196f1d]\n// Entry RVA: 0x1050 | Native insns lifted: 12940 | Indirect dispatches: 230\nuint64_t op_or(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rcx) | ((uint32_t)rdx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_or via syntactic-identity",
+          "cert_digest": "4bf0230351b1bbdc5bdd87bdd0ec4ffa13ba5e5c1a573103fce25dc8caf8da79"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_not",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_not",
+      "rva": "0x1060",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 1268.2,
+      "total_insns": 7385,
+      "total_dispatches": 118,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 5,
+      "handler_cache_insns_saved": 282,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_not_p1 via syntactic-identity",
+        "cert_digest": "aa3aa931343ef24aa03be89738bbd231c5dd6cb5b2d87ce37cfdc5d4da5f1689"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:aa3aa931343e]\n// Entry RVA: 0x1060 | Native insns lifted: 7385 | Indirect dispatches: 118\nuint64_t op_not(uint64_t rcx) {\n    return ((uint64_t)(~((uint32_t)rcx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_not via syntactic-identity",
+          "cert_digest": "e909bb88a2c19b9e1d35e4ea19b6a6b4dee8c2a18649890c019c86e95319a761"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_neg",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_neg",
+      "rva": "0x1070",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 2526.0,
+      "total_insns": 14689,
+      "total_dispatches": 254,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 7,
+      "handler_cache_insns_saved": 299,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_neg_p1 via z3-qfbv",
+        "cert_digest": "0bc52153f52a19d785af3a1b03f11ac0ff882b4d2969ea7ca2772eae15a181d8",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:0bc52153f52a]\n// Entry RVA: 0x1070 | Native insns lifted: 14689 | Indirect dispatches: 254\nuint64_t op_neg(uint64_t rcx) {\n    return ((uint64_t)(-((uint32_t)rcx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_neg via syntactic-identity",
+          "cert_digest": "a85aaf79e63ee32861fb461b209aecb73b7bf1203c4338183ebe3a2e8dd73ff8"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_shl",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_shl",
+      "rva": "0x1080",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 3769.9,
+      "total_insns": 21084,
+      "total_dispatches": 358,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 6,
+      "handler_cache_insns_saved": 340,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_shl_p1 via syntactic-identity",
+        "cert_digest": "e0fd9f06f436d4ebba9c8b5a75eb80daa4549822fd3c1c147f263f68f43b2dc2"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:e0fd9f06f436]\n// Entry RVA: 0x1080 | Native insns lifted: 21084 | Indirect dispatches: 358\nuint64_t op_shl(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rcx) << ((uint32_t)(((uint8_t)rdx) & 0x1f))));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_shl via syntactic-identity",
+          "cert_digest": "650d894a9bb765744f3fcee50bef9ed94328ccd89fb0c90f5d67dac0528025e0"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_shr",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_shr",
+      "rva": "0x1090",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 3618.7,
+      "total_insns": 19892,
+      "total_dispatches": 366,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 4,
+      "handler_cache_insns_saved": 226,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_shr_p1 via syntactic-identity",
+        "cert_digest": "28ef6daffd1f6908e1cac876ee72441d58210e04944a94f51fc1e20581648dfe"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:28ef6daffd1f]\n// Entry RVA: 0x1090 | Native insns lifted: 19892 | Indirect dispatches: 366\nuint64_t op_shr(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)rcx) >> ((uint32_t)(((uint8_t)rdx) & 0x1f))));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_shr via syntactic-identity",
+          "cert_digest": "5532c84a36e20369913e75b4501b66956988f350e2a83e728cbad6e50d302249"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T1_arith",
+      "label": "01-arith_selA_op_mixed",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_mixed",
+      "rva": "0x10a0",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 9281.7,
+      "total_insns": 53466,
+      "total_dispatches": 957,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 84,
+      "handler_cache_insns_saved": 4580,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_mixed_p1 via syntactic-identity",
+        "cert_digest": "1fbc20abd207e2cc16d7fc927dfd47f3f574088f28ed78179449fb6ce5ce1966"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:1fbc20abd207]\n// Entry RVA: 0x10a0 | Native insns lifted: 53466 | Indirect dispatches: 957\nuint64_t op_mixed(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)((((((uint32_t)rdx) + ((uint32_t)rcx)) ^ (((uint32_t)(rcx << 1)) + ((uint32_t)rcx))) + ((((uint32_t)rcx) >> 3) | (((uint32_t)rdx) << 5))) - (((uint32_t)rcx) & ((uint32_t)rdx))));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_01-arith_selA_op_mixed via z3-qfbv",
+          "cert_digest": "abcf007925c335f6020383d5368b9420c54b112abd48a5749d993a762da846e3",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T2_const",
+      "label": "02-const_selA_is_magic",
+      "program": "02-constants",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\02-constants-A.exe",
+      "function": "is_magic",
+      "rva": "0x1000",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 4229.5,
+      "total_insns": 22303,
+      "total_dispatches": 419,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 15,
+      "handler_cache_insns_saved": 712,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "cegis_circle_range_pred via z3-qfbv",
+        "cert_digest": "e277c80c8db5e0fb886ab130ac6195ff7d0666d5688c65d5c501c91e176791a7",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:e277c80c8db5]\n// Entry RVA: 0x1000 | Native insns lifted: 22303 | Indirect dispatches: 419\nuint64_t is_magic(uint64_t rcx) {\n    return ((uint64_t)(((uint32_t)rcx) == 0xdeadbeef));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_02-const_selA_is_magic via z3-qfbv",
+          "cert_digest": "7372adb45a356a0167fb3fd85cbb9a7b44e6124053251eea5e0aab2e09aa32b3",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T2_const",
+      "label": "02-const_selA_is_in_range",
+      "program": "02-constants",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\02-constants-A.exe",
+      "function": "is_in_range",
+      "rva": "0x1010",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 4201.7,
+      "total_insns": 22792,
+      "total_dispatches": 412,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 18,
+      "handler_cache_insns_saved": 910,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "cegis_circle_range_pred via z3-qfbv",
+        "cert_digest": "3f0f7c3fe401eae172bd38000e0bda299be952c13e4123e9be5c91fc1e12c9b1",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:3f0f7c3fe401]\n// Entry RVA: 0x1010 | Native insns lifted: 22792 | Indirect dispatches: 412\nuint64_t is_in_range(uint64_t rcx) {\n    return ((uint64_t)((((uint32_t)rcx) - 0x1000) <= 0x6fff));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_02-const_selA_is_in_range via z3-qfbv",
+          "cert_digest": "4dbb01903fe6e3617ca89767b7fa8caae0ca82a03028b0ea432e0ff1943d2f5c",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T2_const",
+      "label": "02-const_selA_check_key",
+      "program": "02-constants",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\02-constants-A.exe",
+      "function": "check_key",
+      "rva": "0x1030",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 4258.6,
+      "total_insns": 23877,
+      "total_dispatches": 433,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 15,
+      "handler_cache_insns_saved": 928,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "cegis_circle_range_pred via z3-qfbv",
+        "cert_digest": "a151d08a61227ae01059a48dcf6440faa5bd6c80358b14acfd2079501d22f42b",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:a151d08a6122]\n// Entry RVA: 0x1030 | Native insns lifted: 23877 | Indirect dispatches: 433\nuint64_t check_key(uint64_t rcx) {\n    return ((uint64_t)(((uint32_t)rcx) == 0x486ef197));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_02-const_selA_check_key via z3-qfbv",
+          "cert_digest": "fe889e3f4efdda3eece3fa8e5ff374fbf5dcbf97c6aaabae77226c611a959b75",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T2_const",
+      "label": "02-const_selA_scramble",
+      "program": "02-constants",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\02-constants-A.exe",
+      "function": "scramble",
+      "rva": "0x1090",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 3922.4,
+      "total_insns": 23589,
+      "total_dispatches": 423,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 3,
+      "handler_cache_insns_saved": 158,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "scramble_p1 via z3-qfbv",
+        "cert_digest": "6200ce5965a49b90338be25b03bcff2da0f82802b16697ead8d5e516c1536a67",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:6200ce5965a4]\n// Entry RVA: 0x1090 | Native insns lifted: 23589 | Indirect dispatches: 423\nuint64_t scramble(uint64_t rcx) {\n    return ((uint64_t)(ror32((~(((((uint32_t)rcx) ^ 0xa5a5a5a5) * 0x61c88647) + 0x80b583ea)), 0x13) ^ 0xc0ffee00));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_02-const_selA_scramble via z3-qfbv",
+          "cert_digest": "1bfe3aad0ed8077395ba2321064d6a92e8baf5e59f3a576c1eecc746c59233e2",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T2_const",
+      "label": "02-const_selA_mix64",
+      "program": "02-constants",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\02-constants-A.exe",
+      "function": "mix64",
+      "rva": "0x10b0",
+      "ret_width": 64,
+      "verify_mode": "int",
+      "elapsed_ms": 6052.6,
+      "total_insns": 34424,
+      "total_dispatches": 657,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 34,
+      "handler_cache_insns_saved": 1421,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "mix64_p1 via z3-qfbv",
+        "cert_digest": "5df44af97bc3546bf6dea7e90746d6a8d20714d02f362b6d24abacafb8a02556",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:5df44af97bc3]\n// Entry RVA: 0x10b0 | Native insns lifted: 34424 | Indirect dispatches: 657\nuint64_t mix64(uint64_t rcx) {\n    return ((((~((~((((((uint64_t)((uint32_t)rcx)) ^ 0x9e3779b93051c0c9) * 0xff51afd7ed558ccd) >> 0x21) | ((((uint64_t)((uint32_t)rcx)) ^ 0x9e3779b93051c0c9) * 0xff51afd7ed558ccd))) | ((((((uint64_t)((uint32_t)rcx)) ^ 0x9e3779b93051c0c9) * 0xff51afd7ed558ccd) >> 0x21) & ((((uint64_t)((uint32_t)rcx)) ^ 0x9e3779b93051c0c9) * 0xff51afd7ed558ccd)))) * 0xc4ceb9fe1a85ec53) >> 0x21) ^ ((~((~((((((uint64_t)((uint32_t)rcx)) ^ 0x9e3779b93051c0c9) * 0xff51afd7ed558ccd) >> 0x21) | ((((uint64_t)((uint32_t)rcx)) ^ 0x9e3779b93051c0c9) * 0xff51afd7ed558ccd))) | ((((((uint64_t)((uint32_t)rcx)) ^ 0x9e3779b93051c0c9) * 0xff51afd7ed558ccd) >> 0x21) & ((((uint64_t)((uint32_t)rcx)) ^ 0x9e3779b93051c0c9) * 0xff51afd7ed558ccd)))) * 0xc4ceb9fe1a85ec53));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_02-const_selA_mix64 via z3-qfbv-congruence(2heavy)",
+          "cert_digest": "3b8d0ed1f85fdf2b270f3d6581688eee602b144c47855cac2a07da736858e384",
+          "premises": [
+            "z3_qfbv_unsat",
+            "congruence_of_equality"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T2_const",
+      "label": "02-const_selA_table_lookup",
+      "program": "02-constants",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\02-constants-A.exe",
+      "function": "table_lookup",
+      "rva": "0x1330",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 2082.2,
+      "total_insns": 12859,
+      "total_dispatches": 232,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 2,
+      "handler_cache_insns_saved": 147,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "table_lookup_p1 via syntactic-identity",
+        "cert_digest": "88776f11e317d04a958fe08b1211161637bea5e8aeff17de018a4597b0eda6ba"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:88776f11e317]\n// Entry RVA: 0x1330 | Native insns lifted: 12859 | Indirect dispatches: 232\nuint64_t table_lookup(uint64_t rcx) {\n    return ((uint64_t)*(uint32_t *)(((((uint64_t)(((uint32_t)rcx) & 0xf)) << 2) + 0x140002140)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_02-const_selA_table_lookup via z3-qfbv",
+          "cert_digest": "61ab8f74dda3ffcf4f1ac80969b2ca70c3c2ecebdd5f73a43b98e9227bfd706e",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T2_const",
+      "label": "02-const_selA_classify",
+      "program": "02-constants",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\02-constants-A.exe",
+      "function": "classify",
+      "rva": "0x1050",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 23198.3,
+      "total_insns": 115285,
+      "total_dispatches": 2088,
+      "total_paths": 9,
+      "loops_recovered": 0,
+      "handler_cache_hits": 81,
+      "handler_cache_insns_saved": 4009,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "fac2c4816fcd1d5debd12e69a39c081dedae7d07dcff091666c457fa377c7c23",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:fac2c4816fcd]\n// Entry RVA: 0x1050 | Native insns lifted: 115285 | Indirect dispatches: 2088\nuint64_t classify(uint64_t rcx) {\n    if ((((uint32_t)rcx) != 0x2a)) {\n        if ((((uint32_t)rcx) != 0x1337)) {\n            if ((((uint32_t)rcx) != 0x8badf00d)) {\n                if ((((uint32_t)rcx) != 0xcafebabe)) {\n                    return 0;\n                } else {\n                    return 4;\n                }\n            } else {\n                return 3;\n            }\n        } else {\n            return 2;\n        }\n    } else {\n        return 1;\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "OpenFrontier",
+      "prev_report_07_tier": "OpenFrontier",
+      "tier": "T3_branch_switch",
+      "label": "04-ifelse_selA_print_sign",
+      "program": "04-if_else",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\04-if_else-A.exe",
+      "function": "print_sign",
+      "rva": "0x1140",
+      "ret_width": 32,
+      "verify_mode": "none",
+      "elapsed_ms": 289234.5,
+      "total_insns": 1643563,
+      "total_dispatches": 29737,
+      "total_paths": 11,
+      "loops_recovered": 0,
+      "handler_cache_hits": 4705,
+      "handler_cache_insns_saved": 225418,
+      "epistemic": {
+        "tier": "Conditional",
+        "detail": "path invokes 2 native/IAT/interproc call(s)",
+        "premises": [
+          "native_calls(2)"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [
+        {
+          "target_va": "0x140002000",
+          "name": "KERNEL32.dll!GetStdHandle",
+          "args": {
+            "rcx": "0xfffffff5",
+            "rdx": "rdx",
+            "r8": "r8",
+            "r9": "r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call1_GetStdHandle",
+            "rdx": "0x1400020a0",
+            "r8": "0xb",
+            "r9": "0x7ffff0000008"
+          },
+          "resolved_strings": {
+            "rdx": "sign:      "
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002000",
+          "name": "KERNEL32.dll!GetStdHandle",
+          "args": {
+            "rcx": "0xfffffff5",
+            "rdx": "clob_call2_WriteFile_rdx",
+            "r8": "clob_call2_WriteFile_r8",
+            "r9": "clob_call2_WriteFile_r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call3_GetStdHandle",
+            "rdx": "0x140002034",
+            "r8": "5",
+            "r9": "0x7ffff0000008"
+          },
+          "resolved_strings": {
+            "rdx": "zero\n"
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002000",
+          "name": "KERNEL32.dll!GetStdHandle",
+          "args": {
+            "rcx": "0xfffffff5",
+            "rdx": "clob_call2_WriteFile_rdx",
+            "r8": "clob_call2_WriteFile_r8",
+            "r9": "clob_call2_WriteFile_r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call5_GetStdHandle",
+            "rdx": "0x1400020c0",
+            "r8": "9",
+            "r9": "0x7ffff0000008"
+          },
+          "resolved_strings": {
+            "rdx": "positive\n"
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002000",
+          "name": "KERNEL32.dll!GetStdHandle",
+          "args": {
+            "rcx": "0xfffffff5",
+            "rdx": "clob_call2_WriteFile_rdx",
+            "r8": "clob_call2_WriteFile_r8",
+            "r9": "clob_call2_WriteFile_r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call7_GetStdHandle",
+            "rdx": "0x1400020b0",
+            "r8": "9",
+            "r9": "0x7ffff0000008"
+          },
+          "resolved_strings": {
+            "rdx": "negative\n"
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call1_GetStdHandle",
+            "rdx": "0x1400020a0",
+            "r8": "0xb",
+            "r9": "0x7ffff0000008"
+          },
+          "resolved_strings": {
+            "rdx": "sign:      "
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002000",
+          "name": "KERNEL32.dll!GetStdHandle",
+          "args": {
+            "rcx": "0xfffffff5",
+            "rdx": "clob_call9_WriteFile_rdx",
+            "r8": "clob_call9_WriteFile_r8",
+            "r9": "clob_call9_WriteFile_r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call10_GetStdHandle",
+            "rdx": "0x140002034",
+            "r8": "5",
+            "r9": "0x7ffff0000008"
+          },
+          "resolved_strings": {
+            "rdx": "zero\n"
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002000",
+          "name": "KERNEL32.dll!GetStdHandle",
+          "args": {
+            "rcx": "0xfffffff5",
+            "rdx": "clob_call9_WriteFile_rdx",
+            "r8": "clob_call9_WriteFile_r8",
+            "r9": "clob_call9_WriteFile_r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call12_GetStdHandle",
+            "rdx": "0x1400020c0",
+            "r8": "9",
+            "r9": "0x7ffff0000008"
+          },
+          "resolved_strings": {
+            "rdx": "positive\n"
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002000",
+          "name": "KERNEL32.dll!GetStdHandle",
+          "args": {
+            "rcx": "0xfffffff5",
+            "rdx": "clob_call9_WriteFile_rdx",
+            "r8": "clob_call9_WriteFile_r8",
+            "r9": "clob_call9_WriteFile_r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        },
+        {
+          "target_va": "0x140002008",
+          "name": "KERNEL32.dll!WriteFile",
+          "args": {
+            "rcx": "call14_GetStdHandle",
+            "rdx": "0x1400020b0",
+            "r8": "9",
+            "r9": "0x7ffff0000008"
+          },
+          "resolved_strings": {
+            "rdx": "negative\n"
+          },
+          "terminating": false,
+          "is_virtualized_callee": false,
+          "is_recursive": false
+        }
+      ],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [COND:path invokes 2 native/IAT/interproc call(s)]\n// Entry RVA: 0x1140 | Native insns lifted: 1643563 | Indirect dispatches: 29737\nuint64_t print_sign(uint64_t rcx, uint64_t rdx, uint64_t r8, uint64_t r9) {\n    uint64_t call1_GetStdHandle = KERNEL32.dll!GetStdHandle(rcx=0xfffffff5);\n    if ((((cat(ext32(((~(((((((((((uint64_t)clob_call1_GetStdHandle_cf) or 0x202) or (((uint64_t)clob_call1_GetStdHandle_pf) shl 2)) or (((uint64_t)clob_call1_GetStdHandle_af) shl 4)) or (((uint64_t)clob_call1_GetStdHandle_zf) shl 6)) or (((uint64_) {\n        uint64_t call2_WriteFile = KERNEL32.dll!WriteFile(rcx=call1_GetStdHandle, rdx='sign:      ', r8=0xb, r9=0x7ffff0000008);\n        if (((((uint32_t)rcx) & 0x80000000) == 0)) {\n            if ((((uint32_t)rcx) == 0)) {\n                uint64_t call3_GetStdHandle = KERNEL32.dll!GetStdHandle(rcx=0xfffffff5);\n                uint64_t call4_WriteFile = KERNEL32.dll!WriteFile(rcx=call3_GetStdHandle, rdx='zero\\n', r8=5, r9=0x7ffff0000008);\n                return call4_WriteFile;\n            } else {\n                uint64_t call5_GetStdHandle = KERNEL32.dll!GetStdHandle(rcx=0xfffffff5);\n                uint64_t call6_WriteFile = KERNEL32.dll!WriteFile(rcx=call5_GetStdHandle, rdx='positive\\n', r8=9, r9=0x7ffff0000008);\n                return call6_WriteFile;\n            }\n        } else {\n            uint64_t call7_GetStdHandle = KERNEL32.dll!GetStdHandle(rcx=0xfffffff5);\n            uint64_t call8_WriteFile = KERNEL32.dll!WriteFile(rcx=call7_GetStdHandle, rdx='negative\\n', r8=9, r9=0x7ffff0000008);\n            return call8_WriteFile;\n        }\n    } else {\n        uint64_t call9_WriteFile = KERNEL32.dll!WriteFile(rcx=call1_GetStdHandle, rdx='sign:      ', r8=0xb, r9=0x7ffff0000008);\n        if (((((uint32_t)rcx) & 0x80000000) == 0)) {\n            if ((((uint32_t)rcx) == 0)) {\n                uint64_t call10_GetStdHandle = KERNEL32.dll!GetStdHandle(rcx=0xfffffff5);\n                uint64_t call11_WriteFile = KERNEL32.dll!WriteFile(rcx=call10_GetStdHandle, rdx='zero\\n', r8=5, r9=0x7ffff0000008);\n                return call11_WriteFile;\n            } else {\n                uint64_t call12_GetStdHandle = KERNEL32.dll!GetStdHandle(rcx=0xfffffff5);\n                uint64_t call13_WriteFile = KERNEL32.dll!WriteFile(rcx=call12_GetStdHandle, rdx='positive\\n', r8=9, r9=0x7ffff0000008);\n                return call13_WriteFile;\n            }\n        } else {\n            uint64_t call14_GetStdHandle = KERNEL32.dll!GetStdHandle(rcx=0xfffffff5);\n            uint64_t call15_WriteFile = KERNEL32.dll!WriteFile(rcx=call14_GetStdHandle, rdx='negative\\n', r8=9, r9=0x7ffff0000008);\n            return call15_WriteFile;\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": null
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "OpenFrontier",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T3_branch_switch",
+      "label": "06-switch_selA_month_days",
+      "program": "06-switch",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\06-switch-A.exe",
+      "function": "month_days",
+      "rva": "0x1140",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 31257.6,
+      "total_insns": 177920,
+      "total_dispatches": 3279,
+      "total_paths": 15,
+      "loops_recovered": 0,
+      "handler_cache_hits": 331,
+      "handler_cache_insns_saved": 17669,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "e3686e2e1298e4e4ed3a65ff9f7a73c9cd424311b66e2a7bd39d63f3ef16c55a",
+        "premises": [
+          "z3_qfbv_unsat",
+          "pe_ro_table_axioms"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:e3686e2e1298]\n// Entry RVA: 0x1140 | Native insns lifted: 177920 | Indirect dispatches: 3279\nuint64_t month_days(uint64_t rcx, uint64_t rdx) {\n    if ((!((((uint32_t)rcx) - 1) <= 0xb))) {\n        return 0;\n    } else {\n        if ((((uint32_t)rcx) == 1)) {  // vIP 0x140207b86\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 2)) {  // vIP 0x14020376c\n            return ((uint64_t)(((uint32_t)(~((uint1_t)(((uint16_t)(((uint64_t)(((~((uint32_t)rdx)) & (~(((uint32_t)rdx) + 0x7fffffff))) & 0x80000000)) >> 25)) >> 6)))) + 0x1c));\n        }\n        else if ((((uint32_t)rcx) == 3)) {  // vIP 0x140203e0c\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 4)) {  // vIP 0x140209256\n            return 0x1e;\n        }\n        else if ((((uint32_t)rcx) == 5)) {  // vIP 0x1401fce06\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 6)) {  // vIP 0x1401f8b52\n            return 0x1e;\n        }\n        else if ((((uint32_t)rcx) == 7)) {  // vIP 0x14020256a\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 8)) {  // vIP 0x1402028b2\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 9)) {  // vIP 0x1402027df\n            return 0x1e;\n        }\n        else if ((((uint32_t)rcx) == 0xa)) {  // vIP 0x140203d39\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 0xb)) {  // vIP 0x1401f6a51\n            return 0x1e;\n        }\n        else if ((((uint32_t)rcx) == 0xc)) {  // vIP 0x1401f6b24\n            return 0x1f;\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T3_branch_switch",
+      "label": "08-crackme_selA_hex_digit",
+      "program": "08-crackme",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\08-crackme-A.exe",
+      "function": "hex_digit",
+      "rva": "0x1000",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 35380.9,
+      "total_insns": 188302,
+      "total_dispatches": 3366,
+      "total_paths": 11,
+      "loops_recovered": 0,
+      "handler_cache_hits": 346,
+      "handler_cache_insns_saved": 19283,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "4a8747ad284adff3a7dadeb4a48083dcb2c75502891a06d8d86b146981970723",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:4a8747ad284a]\n// Entry RVA: 0x1000 | Native insns lifted: 188302 | Indirect dispatches: 3366\nuint64_t hex_digit(uint64_t rcx) {\n    if ((!((((uint8_t)rcx) - 0x30) <= 0x4f))) {\n        return 0xffffffff;\n    } else {\n        if (((((uint8_t)rcx) - 0x30) <= 9)) {\n            return ((uint64_t)((((((uint32_t)((uint16_t)concat(0x80000000000000, ((uint8_t)rcx)))) >> 7) * 0xffffff00) + ((uint32_t)((uint16_t)concat(0x80000000000000, ((uint8_t)rcx))))) - 0x30));\n        } else {\n            if (((((uint8_t)rcx) - 0x3a) <= 6)) {\n                return 0xffffffff;\n            } else {\n                if (((((uint8_t)rcx) - 0x47) <= 0x38)) {\n                    if ((!((((uint8_t)rcx) - 0x61) <= 5))) {\n                        return 0xffffffff;\n                    } else {\n                        return ((uint64_t)((((((uint32_t)((uint8_t)rcx)) >> 7) * 0xffffff00) + ((uint32_t)((uint8_t)rcx))) - 0x57));\n                    }\n                } else {\n                    return ((uint64_t)((((((uint32_t)((uint16_t)concat(0x493600, ((uint8_t)rcx)))) >> 7) * 0xffffff00) + ((uint32_t)((uint16_t)concat(0x493600, ((uint8_t)rcx))))) - 0x37));\n                }\n            }\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 128,
+        "passed": 128,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "OpenFrontier",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T3_branch_switch",
+      "label": "08-crackme_selA_checksum",
+      "program": "08-crackme",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\08-crackme-A.exe",
+      "function": "checksum",
+      "rva": "0x1160",
+      "ret_width": 16,
+      "verify_mode": "int",
+      "elapsed_ms": 39697.4,
+      "total_insns": 200768,
+      "total_dispatches": 3564,
+      "total_paths": 9,
+      "loops_recovered": 0,
+      "handler_cache_hits": 338,
+      "handler_cache_insns_saved": 19095,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "b03921671fe5a716edb7a46b470d8d9c79494f45079f75cd88e152bcee32a584",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:b03921671fe5]\n// Entry RVA: 0x1160 | Native insns lifted: 200768 | Indirect dispatches: 3564\nuint64_t checksum(uint64_t rcx, uint64_t rdx, uint64_t r8, uint64_t r9) {\n    if ((((uint32_t)r9) == 0)) {\n        return concat(((uint48_t)((uint16_t)((((uint32_t)((uint16_t)rcx)) + ((uint32_t)rdx)) >> 16))), ((((uint16_t)rcx) + ((uint16_t)rdx)) + ((uint16_t)r8)));\n    } else {\n        if ((((uint32_t)r9) != 1)) {\n            if ((((uint32_t)r9) != 2)) {\n                if ((((uint32_t)r9) != 3)) {\n                    return 0;\n                } else {\n                    return ((uint64_t)((((uint16_t)rcx) | ((uint16_t)rdx)) - ((uint16_t)r8)));\n                }\n            } else {\n                return concat(((uint48_t)((uint16_t)((((uint32_t)((uint16_t)r8)) * 7) >> 16))), ((((uint16_t)r8) * 7) + ((((uint16_t)rcx) * 3) + (((uint16_t)rdx) * 5))));\n            }\n        } else {\n            return ((uint64_t)(((((uint16_t)rcx) ^ ((uint16_t)rdx)) | ((uint16_t)r8)) & ((~(((uint16_t)rcx) ^ ((uint16_t)rdx))) | (~((uint16_t)r8)))));\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T3_branch_switch",
+      "label": "09-fnptr_selA_op_rotate",
+      "program": "09-function_pointers",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\09-function_pointers-A.exe",
+      "function": "op_rotate",
+      "rva": "0x1000",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 2338.9,
+      "total_insns": 12809,
+      "total_dispatches": 216,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 2,
+      "handler_cache_insns_saved": 93,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_rotate_p1 via syntactic-identity",
+        "cert_digest": "24ded590e6c332f5369a540459f9f22c91a67216a85de96c1150b462fe0a3632"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:24ded590e6c3]\n// Entry RVA: 0x1000 | Native insns lifted: 12809 | Indirect dispatches: 216\nuint64_t op_rotate(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)rol32(((uint32_t)rcx), ((uint32_t)((uint8_t)rdx))));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_09-fnptr_selA_op_rotate via syntactic-identity",
+          "cert_digest": "6e1818575bc42345f525730cbb2087a287b37bc3397a1ff1dd0d70369d18be0d"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T3_branch_switch",
+      "label": "09-fnptr_selA_op_blend",
+      "program": "09-function_pointers",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\09-function_pointers-A.exe",
+      "function": "op_blend",
+      "rva": "0x1010",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 4325.4,
+      "total_insns": 20134,
+      "total_dispatches": 370,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 13,
+      "handler_cache_insns_saved": 730,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_blend_p1 via z3-qfbv",
+        "cert_digest": "ced87ee944695042c73f9d79064ed904bc1e15c476675a64b89f5af1530c0515",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:ced87ee94469]\n// Entry RVA: 0x1010 | Native insns lifted: 20134 | Indirect dispatches: 370\nuint64_t op_blend(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((uint32_t)(((uint16_t)rcx) ^ ((uint16_t)rdx))) ^ ((uint32_t)rcx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_09-fnptr_selA_op_blend via syntactic-identity",
+          "cert_digest": "99dac7b6935962fb42c248915edf4a8e73704858ca3cb2c34bd91222317893a4"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "ProvedWithinModel",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T3_branch_switch",
+      "label": "09-fnptr_selA_op_scale",
+      "program": "09-function_pointers",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\09-function_pointers-A.exe",
+      "function": "op_scale",
+      "rva": "0x1020",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 14086.4,
+      "total_insns": 39108,
+      "total_dispatches": 695,
+      "total_paths": 3,
+      "loops_recovered": 0,
+      "handler_cache_hits": 27,
+      "handler_cache_insns_saved": 1396,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "6ce62dd7b20fd4fd0857a9d26234ce7bb29ee9e0e0f78265d7bc93b872b232cf",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:6ce62dd7b20f]\n// Entry RVA: 0x1020 | Native insns lifted: 39108 | Indirect dispatches: 695\nuint64_t op_scale(uint64_t rcx, uint64_t rdx) {\n    if ((((concat(((uint32_t)(((((((((((uint64_t)((((uint32_t)rdx) - (((uint32_t)rcx) * 0x61c8864f)) & 0x80000000)) >> 0x18) + (((uint64_t)((((((uint32_t)rdx) - (((uint32_t)rcx) * 0x61c8864f)) ^ ((uint32_t)rdx)) & ((((uint32_t)rcx) * 0x61c8864f) ^ ) {\n        return ((uint64_t)(((uint32_t)rdx) - (((uint32_t)rcx) * 0x61c8864f)));\n    } else {\n        return ((uint64_t)(((uint32_t)rdx) - (((uint32_t)rcx) * 0x61c8864f)));\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "OpenFrontier",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T4_frontiers",
+      "label": "01-arith_selA_op_xorshift",
+      "program": "01-arithmetic",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\01-arithmetic-A.exe",
+      "function": "op_xorshift",
+      "rva": "0x10d0",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 40315.1,
+      "total_insns": 212613,
+      "total_dispatches": 3769,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 385,
+      "handler_cache_insns_saved": 19470,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_xorshift_p1 via syntactic-identity",
+        "cert_digest": "22a02efec227e8c19871dbb9e06fe4f403b89239fb8a95c26d98d1d8c341c1b9"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:22a02efec227]\n// Entry RVA: 0x10d0 | Native insns lifted: 212613 | Indirect dispatches: 3769\nuint64_t op_xorshift(uint64_t rcx, uint64_t rdx) {\n    uint32_t t1 = (((uint32_t)rcx) << 0xd);\n    uint32_t t2 = (((~t1) & (~((uint32_t)rcx))) | (t1 & ((uint32_t)rcx)));\n    uint32_t t3 = (~t2);\n    uint32_t t4 = (t3 >> 0x11);\n    uint32_t t5 = ((t3 | (~t4)) & (t2 | t4));\n    uint32_t t6 = (((~t5) << 5) ^ t5);\n    uint32_t t7 = (t6 - ((uint32_t)rdx));\n    uint32_t t8 = (~(((~t6) + ((uint32_t)rdx)) << 0xd));\n    uint32_t t9 = ((t7 & t8) | (~(t7 | t8)));\n    uint32_t t10 = (t9 ^ (~((~t9) >> 0x11)));\n    uint32_t t11 = (((t10 << 5) ^ t10) + ((uint32_t)rdx));\n    uint32_t t12 = (t11 << 0xd);\n    uint32_t t13 = ((~(t11 | t12)) | (t11 & t12));\n    uint32_t t14 = ((~t13) >> 0x11);\n    uint32_t t15 = ((t13 & t14) | (~(t13 | t14)));\n    uint32_t t16 = (t15 << 5);\n    uint32_t t17 = ((((~t16) & t15) | (t16 & (~t15))) + ((uint32_t)rdx));\n    uint32_t t18 = (t17 ^ (t17 << 0xd));\n    uint32_t t19 = (t18 ^ (~(t18 >> 0x11)));\n    uint32_t t20 = (~((~t19) << 5));\n    uint32_t t21 = ((t20 & t19) | (~(t20 | t19)));\n    uint32_t t22 = ((t21 - ((uint32_t)rdx)) ^ (((~t21) + ((uint32_t)rdx)) << 0xd));\n    uint32_t t23 = (~((~t22) >> 0x11));\n    uint32_t t24 = ((t22 & t23) | (~(t22 | t23)));\n    uint32_t t25 = (((~t24) << 5) ^ t24);\n    uint32_t t26 = (t25 - ((uint32_t)rdx));\n    uint32_t t27 = (((~t25) + ((uint32_t)rdx)) << 0xd);\n    uint32_t t28 = ((t26 & t27) | (~(t26 | t27)));\n    uint32_t t29 = (t28 >> 0x11);\n    uint32_t t30 = ((~(t28 | t29)) | (t28 & t29));\n    uint32_t t31 = (((~t30) << 5) ^ t30);\n    uint32_t t32 = (t31 - ((uint32_t)rdx));\n    uint32_t t33 = (((~t31) + ((uint32_t)rdx)) << 0xd);\n    uint32_t t34 = ((t32 & (~t33)) | ((~t32) & t33));\n    uint32_t t35 = (t34 ^ ((~t34) >> 0x11));\n    uint32_t t36 = (((~t35) << 5) ^ t35);\n    uint32_t t37 = ((~t36) + ((uint32_t)rdx));\n    uint32_t t38 = (t37 << 0xd);\n    uint32_t t39 = ((t37 | t38) & (~((~(t36 - ((uint32_t)rdx))) & t38)));\n    uint32_t t40 = (t39 ^ (t39 >> 0x11));\n    uint32_t t41 = (t40 << 5);\n    return ((uint64_t)((((~t41) & t40) | (t41 & (~t40))) + ((uint32_t)rdx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "OpenFrontier",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T4_frontiers",
+      "label": "05-loops_selA_popcount",
+      "program": "05-loops",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\05-loops-A.exe",
+      "function": "popcount",
+      "rva": "0x1350",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 22394.4,
+      "total_insns": 105925,
+      "total_dispatches": 1890,
+      "total_paths": 7,
+      "loops_recovered": 1,
+      "handler_cache_hits": 145,
+      "handler_cache_insns_saved": 7419,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "556487d4e6de46246e5cdc1b278d574d7d52db79468462b28cb1b4fd3703ee83",
+        "premises": [
+          "z3_qfbv_unsat",
+          "loop_header_fixed_point"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:556487d4e6de]\n// Entry RVA: 0x1350 | Native insns lifted: 105925 | Indirect dispatches: 1890\nuint64_t popcount(uint64_t rcx) {\n    if ((((uint32_t)rcx) == 0)) {\n        return 0;\n    } else {\n        if (((((uint32_t)rcx) & (((uint32_t)rcx) - 1)) != 0)) {\n            uint64_t phi_17 = ((uint64_t)(((uint32_t)rcx) & (((uint32_t)rcx) - 1)));\n            uint64_t phi_19 = 1;\n            while (1) {\n                if (((((uint32_t)phi_17) & (((uint32_t)phi_17) - 1)) == 0)) {\n                    return ((uint64_t)(((uint32_t)phi_19) + 1));\n                } else {\n                    uint64_t next_phi_17 = ((uint64_t)(((uint32_t)phi_17) & (((uint32_t)phi_17) - 1)));\n                    uint64_t next_phi_19 = ((uint64_t)(((uint32_t)phi_19) + 1));\n                    phi_17 = next_phi_17;\n                    phi_19 = next_phi_19;\n                    continue;\n                }\n            }\n        } else {\n            return 1;\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "OpenFrontier",
+      "prev_report_07_tier": "OpenFrontier",
+      "tier": "T4_frontiers",
+      "label": "07-recur_selA_factorial",
+      "program": "07-recursion",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\07-recursion-A.exe",
+      "function": "factorial",
+      "rva": "0x1000",
+      "ret_width": 32,
+      "verify_mode": "int_rec",
+      "elapsed_ms": 16951.0,
+      "total_insns": 98621,
+      "total_dispatches": 1914,
+      "total_paths": 4,
+      "loops_recovered": 0,
+      "handler_cache_hits": 152,
+      "handler_cache_insns_saved": 7225,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "ff978d15b1d2afd173233216d8cbcb8f262228c212338a356150c1f06d0dbeff",
+        "premises": [
+          "z3_qfbv_unsat",
+          "win64_abi_callee_saved",
+          "frame_shift_bijection"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [
+        {
+          "target_va": "0x140001000",
+          "name": "factorial",
+          "args": {
+            "rcx": "((uint64_t)(((uint32_t)rcx) - 1))",
+            "rdx": "rdx",
+            "r8": "r8",
+            "r9": "r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": true,
+          "is_recursive": true
+        }
+      ],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:ff978d15b1d2]\n// Entry RVA: 0x1000 | Native insns lifted: 98621 | Indirect dispatches: 1914\nuint64_t factorial(uint64_t rcx, uint64_t rdx, uint64_t r8, uint64_t r9) {\n    if ((((uint32_t)rcx) <= 1)) {\n        return 1;\n    } else {\n        uint64_t rec1_factorial = factorial(rcx=((uint64_t)(((uint32_t)rcx) - 1)));\n        return (((uint64_t)((uint32_t)rcx)) * rec1_factorial);\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "OpenFrontier",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T4_frontiers",
+      "label": "11-simd_selA_matmul_sse",
+      "program": "11-float_simd",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\11-float_simd-A.exe",
+      "function": "matmul_sse",
+      "rva": "0x1240",
+      "ret_width": 64,
+      "verify_mode": "matmul_buf",
+      "elapsed_ms": 40893.4,
+      "total_insns": 220987,
+      "total_dispatches": 3826,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 326,
+      "handler_cache_insns_saved": 18219,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "matmul_sse_p1 via syntactic-identity",
+        "cert_digest": "fdd165776566e83115a94a60a422b4310fd5db4b416d678befc89f20c52f6af6"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 8,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:fdd165776566]\n// Entry RVA: 0x1240 | Native insns lifted: 220987 | Indirect dispatches: 3826\nuint64_t matmul_sse(uint64_t rcx, uint64_t rdx, uint64_t r8) {\n    uint32_t st0_1 = *(uint32_t *)((rcx + 4));\n    uint32_t st0_2 = *(uint32_t *)((rcx + 8));\n    uint32_t st0_3 = *(uint32_t *)((rcx + 0xc));\n    *(uint128_t *)(r8) = concat(concat(concat(fadd32(fadd32(fadd32(fmul32(st0_1, *(uint32_t *)((rdx + 0x1c))), fmul32(*(uint32_t *)(rcx), *(uint32_t *)((rdx + 0xc)))), fmul32(st0_2, *(uint32_t *)((rdx + 0x2c)))), fmul32(st0_3, *(uint32_t *)((rdx + 0x3c)))), fadd32(fadd32(fadd32(fmul32(st0_1, *(uint32_t *)((rdx + 0x18))), fmul32(*(uint32_t *)(rcx), *(uint32_t *)((rdx + 8)))), fmul32(st0_2, *(uint32_t *)((rdx + 0x28)))), fmul32(st0_3, *(uint32_t *)((rdx + 0x38))))), fadd32(fadd32(fadd32(fmul32(st0_1, *(uint32_t *)((rdx + 0x14))), fmul32(*(uint32_t *)(rcx), *(uint32_t *)((rdx + 4)))), fmul32(st0_2, *(uint32_t *)((rdx + 0x24)))), fmul32(st0_3, *(uint32_t *)((rdx + 0x34))))), fadd32(fadd32(fadd32(fmul32(st0_1, *(uint32_t *)((rdx + 0x10))), fmul32(*(uint32_t *)(rcx), *(uint32_t *)(rdx))), fmul32(st0_2, *(uint32_t *)((rdx + 0x20)))), fmul32(st0_3, *(uint32_t *)((rdx + 0x30)))));\n    uint32_t st1_1 = *(uint32_t *)((rcx + 0x14));\n    uint32_t st1_2 = *(uint32_t *)((rcx + 0x10));\n    uint32_t st1_3 = *(uint32_t *)((rcx + 0x18));\n    uint32_t st1_4 = *(uint32_t *)((rcx + 0x1c));\n    *(uint128_t *)((r8 + 0x10)) = concat(concat(concat(fadd32(fadd32(fadd32(fmul32(st1_1, *(uint32_t *)((rdx + 0x1c))), fmul32(st1_2, *(uint32_t *)((rdx + 0xc)))), fmul32(st1_3, *(uint32_t *)((rdx + 0x2c)))), fmul32(st1_4, *(uint32_t *)((rdx + 0x3c)))), fadd32(fadd32(fadd32(fmul32(st1_1, *(uint32_t *)((rdx + 0x18))), fmul32(st1_2, *(uint32_t *)((rdx + 8)))), fmul32(st1_3, *(uint32_t *)((rdx + 0x28)))), fmul32(st1_4, *(uint32_t *)((rdx + 0x38))))), fadd32(fadd32(fadd32(fmul32(st1_1, *(uint32_t *)((rdx + 0x14))), fmul32(st1_2, *(uint32_t *)((rdx + 4)))), fmul32(st1_3, *(uint32_t *)((rdx + 0x24)))), fmul32(st1_4, *(uint32_t *)((rdx + 0x34))))), fadd32(fadd32(fadd32(fmul32(st1_1, *(uint32_t *)((rdx + 0x10))), fmul32(st1_2, *(uint32_t *)(rdx))), fmul32(st1_3, *(uint32_t *)((rdx + 0x20)))), fmul32(st1_4, *(uint32_t *)((rdx + 0x30)))));\n    *(uint64_t *)(0x8000ba17fdf8) = r15;\n    *(uint64_t *)(0x8000ba17fe20) = rsi;\n    uint32_t st4_1 = *(uint32_t *)((rcx + 0x24));\n    uint32_t st4_2 = *(uint32_t *)((rcx + 0x20));\n    uint32_t st4_3 = *(uint32_t *)((rcx + 0x28));\n    uint32_t st4_4 = *(uint32_t *)((rcx + 0x2c));\n    *(uint128_t *)((r8 + 0x20)) = concat(concat(concat(fadd32(fadd32(fadd32(fmul32(st4_1, *(uint32_t *)((rdx + 0x1c))), fmul32(st4_2, *(uint32_t *)((rdx + 0xc)))), fmul32(st4_3, *(uint32_t *)((rdx + 0x2c)))), fmul32(st4_4, *(uint32_t *)((rdx + 0x3c)))), fadd32(fadd32(fadd32(fmul32(st4_1, *(uint32_t *)((rdx + 0x18))), fmul32(st4_2, *(uint32_t *)((rdx + 8)))), fmul32(st4_3, *(uint32_t *)((rdx + 0x28)))), fmul32(st4_4, *(uint32_t *)((rdx + 0x38))))), fadd32(fadd32(fadd32(fmul32(st4_1, *(uint32_t *)((rdx + 0x14))), fmul32(st4_2, *(uint32_t *)((rdx + 4)))), fmul32(st4_3, *(uint32_t *)((rdx + 0x24)))), fmul32(st4_4, *(uint32_t *)((rdx + 0x34))))), fadd32(fadd32(fadd32(fmul32(st4_1, *(uint32_t *)((rdx + 0x10))), fmul32(st4_2, *(uint32_t *)(rdx))), fmul32(st4_3, *(uint32_t *)((rdx + 0x20)))), fmul32(st4_4, *(uint32_t *)((rdx + 0x30)))));\n    *(uint64_t *)(0x8000ba17fe10) = 0x7fffefffffd8;\n    *(uint64_t *)(0x8000ba17fe10) = 0x7fffefffffd8;\n    uint32_t st7_1 = *(uint32_t *)((rcx + 0x34));\n    uint32_t st7_2 = *(uint32_t *)((rcx + 0x30));\n    uint32_t st7_3 = *(uint32_t *)((rcx + 0x38));\n    uint32_t st7_4 = *(uint32_t *)((rcx + 0x3c));\n    *(uint128_t *)((r8 + 0x30)) = concat(concat(concat(fadd32(fadd32(fadd32(fmul32(st7_1, *(uint32_t *)((rdx + 0x1c))), fmul32(st7_2, *(uint32_t *)((rdx + 0xc)))), fmul32(st7_3, *(uint32_t *)((rdx + 0x2c)))), fmul32(st7_4, *(uint32_t *)((rdx + 0x3c)))), fadd32(fadd32(fadd32(fmul32(st7_1, *(uint32_t *)((rdx + 0x18))), fmul32(st7_2, *(uint32_t *)((rdx + 8)))), fmul32(st7_3, *(uint32_t *)((rdx + 0x28)))), fmul32(st7_4, *(uint32_t *)((rdx + 0x38))))), fadd32(fadd32(fadd32(fmul32(st7_1, *(uint32_t *)((rdx + 0x14))), fmul32(st7_2, *(uint32_t *)((rdx + 4)))), fmul32(st7_3, *(uint32_t *)((rdx + 0x24)))), fmul32(st7_4, *(uint32_t *)((rdx + 0x34))))), fadd32(fadd32(fadd32(fmul32(st7_1, *(uint32_t *)((rdx + 0x10))), fmul32(st7_2, *(uint32_t *)(rdx))), fmul32(st7_3, *(uint32_t *)((rdx + 0x20)))), fmul32(st7_4, *(uint32_t *)((rdx + 0x30)))));\n    return concat(concat(concat(fmul32(*(uint32_t *)((rcx + 0x3c)), *(uint32_t *)((rdx + 0x3c))), fmul32(*(uint32_t *)((rcx + 0x3c)), *(uint32_t *)((rdx + 0x38)))), fmul32(*(uint32_t *)((rcx + 0x3c)), *(uint32_t *)((rdx + 0x34)))), fmul32(*(uint32_t *)((rcx + 0x3c)), *(uint32_t *)((rdx + 0x30))));  // xmm0\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 10,
+        "passed": 10,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": true,
+      "in_report_07": true,
+      "prev_report_05_tier": "OpenFrontier",
+      "prev_report_07_tier": "OpenFrontier",
+      "tier": "T4_frontiers",
+      "label": "19-hash_selA_crc32",
+      "program": "19-hashes",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\19-hashes-A.exe",
+      "function": "crc32",
+      "rva": "0x1000",
+      "ret_width": 32,
+      "verify_mode": "crc32_buf",
+      "elapsed_ms": 60981.3,
+      "total_insns": 252188,
+      "total_dispatches": 4529,
+      "total_paths": 7,
+      "loops_recovered": 1,
+      "handler_cache_hits": 517,
+      "handler_cache_insns_saved": 26473,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "09397a9208a68be53c4d97292b0241690f70b493539d4bcdbfa7745c129837ae",
+        "premises": [
+          "z3_qfbv_unsat",
+          "loop_header_fixed_point"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:09397a9208a6]\n// Entry RVA: 0x1000 | Native insns lifted: 252188 | Indirect dispatches: 4529\nuint64_t crc32(uint64_t rcx, uint64_t rdx) {\n    if ((rdx == 0)) {\n        return 0;\n    } else {\n        if ((rdx != 1)) {\n            uint64_t phi_21 = 1;\n            uint64_t phi_23 = ((uint64_t)(*(uint32_t *)(((((uint64_t)((uint16_t)concat(0xa91400, (~*(uint8_t *)(rcx))))) << 2) + 0x1400031b0)) ^ 0xffffff));\n            while (1) {\n                if ((rdx <= (phi_21 + 1))) {\n                    return ((uint64_t)(~((((uint32_t)phi_23) >> 8) ^ *(uint32_t *)(((((uint64_t)((uint16_t)concat(0xa91400, (*(uint8_t *)((rcx + phi_21)) ^ ((uint8_t)phi_23))))) << 2) + 0x1400031b0)))));\n                } else {\n                    uint64_t next_phi_21 = (phi_21 + 1);\n                    uint64_t next_phi_23 = ((uint64_t)((((uint32_t)phi_23) >> 8) ^ *(uint32_t *)(((((uint64_t)((uint16_t)concat(0xa91400, (~(*(uint8_t *)((rcx + phi_21)) ^ (~((uint8_t)phi_23))))))) << 2) + 0x1400031b0))));\n                    phi_21 = next_phi_21;\n                    phi_23 = next_phi_23;\n                    continue;\n                }\n            }\n        } else {\n            return ((uint64_t)(*(uint32_t *)(((((uint64_t)((uint16_t)concat(0xa91400, (~*(uint8_t *)(rcx))))) << 2) + 0x1400031b0)) ^ 0xff000000));\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 40,
+        "passed": 40,
+        "failed": 0,
+        "check_123456789": "0xcbf43926",
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T5_expanded",
+      "label": "03-strings_selA_pick_color",
+      "program": "03-strings",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\03-strings-A.exe",
+      "function": "pick_color",
+      "rva": "0x1050",
+      "ret_width": 64,
+      "verify_mode": "int",
+      "elapsed_ms": 3081.5,
+      "total_insns": 17222,
+      "total_dispatches": 292,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 3,
+      "handler_cache_insns_saved": 212,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "pick_color_p1 via syntactic-identity",
+        "cert_digest": "9c0637ded0bcb66bcd57536113f9ac98e370637c37a13d42f1994fa0056873f5"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:9c0637ded0bc]\n// Entry RVA: 0x1050 | Native insns lifted: 17222 | Indirect dispatches: 292\nuint64_t pick_color(uint64_t rcx) {\n    return *(uint64_t *)(((((uint64_t)(((uint32_t)rcx) & 3)) << 3) + 0x140002308));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_03-strings_selA_pick_color via z3-qfbv",
+          "cert_digest": "31bea17ce050b8466a6fe51054a84ab7ce757861fb2e8ec443f1851666f8c190",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 16,
+        "passed": 16,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T5_expanded",
+      "label": "03-strings_selA_pick_planet",
+      "program": "03-strings",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\03-strings-A.exe",
+      "function": "pick_planet",
+      "rva": "0x1060",
+      "ret_width": 64,
+      "verify_mode": "int",
+      "elapsed_ms": 3941.7,
+      "total_insns": 22201,
+      "total_dispatches": 383,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 9,
+      "handler_cache_insns_saved": 582,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "pick_planet_p1 via syntactic-identity",
+        "cert_digest": "174cdc3d952650d390261d633692217daaa67d13877d383b8f23ca71ca9eb7b2"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:174cdc3d9526]\n// Entry RVA: 0x1060 | Native insns lifted: 22201 | Indirect dispatches: 383\nuint64_t pick_planet(uint64_t rcx) {\n    return *(uint64_t *)(((((uint64_t)(((uint32_t)rcx) & 3)) << 3) + 0x1400022e8));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_03-strings_selA_pick_planet via z3-qfbv",
+          "cert_digest": "45b9adc858892869c68d7691ba976d02583d54d70b512d58eb1a39da7a1b5fb6",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 16,
+        "passed": 16,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T5_expanded",
+      "label": "05-loops_selA_digit_sum",
+      "program": "05-loops",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\05-loops-A.exe",
+      "function": "digit_sum",
+      "rva": "0x1310",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 29212.9,
+      "total_insns": 103622,
+      "total_dispatches": 1861,
+      "total_paths": 5,
+      "loops_recovered": 1,
+      "handler_cache_hits": 196,
+      "handler_cache_insns_saved": 8965,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "ca7b571dc4b8585e432d7dcd7df0a4c42fadbe4bba34fd8029ba45a0fb2e9a15",
+        "premises": [
+          "z3_qfbv_unsat",
+          "loop_header_fixed_point"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:ca7b571dc4b8]\n// Entry RVA: 0x1310 | Native insns lifted: 103622 | Indirect dispatches: 1861\nuint64_t digit_sum(uint64_t rcx) {\n    if ((((uint32_t)rcx) <= 9)) {\n        return ((uint64_t)(((uint32_t)rcx) - ((((uint32_t)(((uint64_t)(mul_hi_u(((uint32_t)rcx), 0xcccccccd) >> 3)) << 2)) * 2) + ((mul_hi_u(((uint32_t)rcx), 0xcccccccd) >> 3) * 2))));\n    } else {\n        uint64_t phi_21 = ((uint64_t)(mul_hi_u(((uint32_t)rcx), 0xcccccccd) >> 3));\n        uint64_t phi_23 = ((uint64_t)(((uint32_t)rcx) - ((((uint32_t)(((uint64_t)(mul_hi_u(((uint32_t)rcx), 0xcccccccd) >> 3)) << 2)) + (mul_hi_u(((uint32_t)rcx), 0xcccccccd) >> 3)) + (((uint32_t)(((uint64_t)(mul_hi_u(((uint32_t)rcx), 0xcccccccd) >> 3)) << 2)) + (mu;\n        while (1) {\n            if ((((uint32_t)phi_21) <= 9)) {\n                return ((uint64_t)(((uint32_t)phi_23) + (((uint32_t)phi_21) - ((((uint32_t)(((uint64_t)(mul_hi_u(((uint32_t)phi_21), 0xcccccccd) >> 3)) << 2)) * 2) + ((mul_hi_u(((uint32_t)phi_21), 0xcccccccd) >> 3) * 2)))));\n            } else {\n                uint64_t next_phi_21 = ((uint64_t)(mul_hi_u(((uint32_t)phi_21), 0xcccccccd) >> 3));\n                uint64_t next_phi_23 = ((uint64_t)(((uint32_t)phi_23) + (((uint32_t)phi_21) - ((((uint32_t)(((uint64_t)(mul_hi_u(((uint32_t)phi_21), 0xcccccccd) >> 3)) << 2)) + (mul_hi_u(((uint32_t)phi_21), 0xcccccccd) >> 3)) + (((uint32_t)(((uint64_t)(mul_hi_u(((uint32_t)phi_21;\n                phi_21 = next_phi_21;\n                phi_23 = next_phi_23;\n                continue;\n            }\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T5_expanded",
+      "label": "06-switch_selA_op_name",
+      "program": "06-switch",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\06-switch-A.exe",
+      "function": "op_name",
+      "rva": "0x1280",
+      "ret_width": 64,
+      "verify_mode": "int",
+      "elapsed_ms": 21611.1,
+      "total_insns": 125108,
+      "total_dispatches": 2139,
+      "total_paths": 13,
+      "loops_recovered": 0,
+      "handler_cache_hits": 122,
+      "handler_cache_insns_saved": 7271,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "0558ae5accb5d5802c7cd4e52c0a461d5a578123fac7105f51b611e7bb7371ea",
+        "premises": [
+          "z3_qfbv_unsat",
+          "pe_ro_table_axioms"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:0558ae5accb5]\n// Entry RVA: 0x1280 | Native insns lifted: 125108 | Indirect dispatches: 2139\nuint64_t op_name(uint64_t rcx) {\n    if ((((uint32_t)rcx) <= 9)) {\n        if ((((uint32_t)rcx) == 0)) {  // vIP 0x1402021d0\n            return 0x140002080;\n        }\n        else if ((((uint32_t)rcx) == 1)) {  // vIP 0x1402002be\n            return 0x140002088;\n        }\n        else if ((((uint32_t)rcx) == 2)) {  // vIP 0x1402027db\n            return 0x140002090;\n        }\n        else if ((((uint32_t)rcx) == 3)) {  // vIP 0x1401fd167\n            return 0x140002098;\n        }\n        else if ((((uint32_t)rcx) == 4)) {  // vIP 0x1401fd96b\n            return 0x1400020a0;\n        }\n        else if ((((uint32_t)rcx) == 5)) {  // vIP 0x1402006c3\n            return 0x1400020a8;\n        }\n        else if ((((uint32_t)rcx) == 6)) {  // vIP 0x1402060d1\n            return 0x1400020b0;\n        }\n        else if ((((uint32_t)rcx) == 7)) {  // vIP 0x1401fd096\n            return 0x1400020b8;\n        }\n        else if ((((uint32_t)rcx) == 8)) {  // vIP 0x14020079a\n            return 0x1400020c0;\n        }\n        else if ((((uint32_t)rcx) == 9)) {  // vIP 0x1401f7957\n            return 0x1400020c8;\n        }\n    } else {\n        return 0x1400020d0;\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 15,
+        "passed": 15,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T5_expanded",
+      "label": "09-fnptr_selA_op_fold",
+      "program": "09-function_pointers",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\09-function_pointers-A.exe",
+      "function": "op_fold",
+      "rva": "0x1030",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 8826.6,
+      "total_insns": 49274,
+      "total_dispatches": 899,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 46,
+      "handler_cache_insns_saved": 2220,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "op_fold_p1 via syntactic-identity",
+        "cert_digest": "8885d6b5f6438f0bf360e605c77b992de1fcdb6a88104959f90f43dc6ea052fd"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:8885d6b5f643]\n// Entry RVA: 0x1030 | Native insns lifted: 49274 | Indirect dispatches: 899\nuint64_t op_fold(uint64_t rcx, uint64_t rdx) {\n    return ((uint64_t)(((((uint32_t)rcx) >> 0x10) ^ ((uint32_t)rcx)) + ((((uint32_t)rdx) << 0x10) ^ ((uint32_t)rdx))));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_09-fnptr_selA_op_fold via syntactic-identity",
+          "cert_digest": "87edf88ba800bb9ec812296133e14fe02cc7a676c41cc57c3464b8b010c6adea"
+        }
+      },
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T5_expanded",
+      "label": "09-fnptr_selA_select_op",
+      "program": "09-function_pointers",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\09-function_pointers-A.exe",
+      "function": "select_op",
+      "rva": "0x1050",
+      "ret_width": 64,
+      "verify_mode": "int",
+      "elapsed_ms": 4156.9,
+      "total_insns": 23588,
+      "total_dispatches": 416,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 9,
+      "handler_cache_insns_saved": 359,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "select_op_p1 via z3-qfbv",
+        "cert_digest": "9f80476ddb7a7d103e5fb1817246e0b34bbcdd4e37798a33d4f069ad938a073f",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:9f80476ddb7a]\n// Entry RVA: 0x1050 | Native insns lifted: 23588 | Indirect dispatches: 416\nuint64_t select_op(uint64_t rcx) {\n    return *(uint64_t *)(((((uint64_t)(((uint32_t)rcx) & 3)) * 0x10) + 0x140002188));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "z3_09-fnptr_selA_select_op via z3-qfbv",
+          "cert_digest": "6d183d91334738ce28806d9c5c53f2bbd5b71116e59ceb69b621ce399f069bf3",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 16,
+        "passed": 16,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T5_expanded",
+      "label": "11-simd_selA_hardware_sqrt",
+      "program": "11-float_simd",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\11-float_simd-A.exe",
+      "function": "hardware_sqrt",
+      "rva": "0x16a0",
+      "ret_width": 64,
+      "verify_mode": "xmm64",
+      "elapsed_ms": 1154.5,
+      "total_insns": 6686,
+      "total_dispatches": 117,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 2,
+      "handler_cache_insns_saved": 73,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "hardware_sqrt_p1 via syntactic-identity",
+        "cert_digest": "4225d2953b6932de1a24068f2ca96bc68df7000ac5766d522a531f2ae7588114"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:4225d2953b69]\n// Entry RVA: 0x16a0 | Native insns lifted: 6686 | Indirect dispatches: 117\nuint64_t hardware_sqrt() {\n    return concat(((uint64_t)(xmm0 >> 64)), fsqrt64(((uint64_t)xmm0)));  // xmm0\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 20,
+        "passed": 20,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T5_expanded",
+      "label": "11-simd_selA_sin_taylor",
+      "program": "11-float_simd",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\11-float_simd-A.exe",
+      "function": "sin_taylor",
+      "rva": "0x16b0",
+      "ret_width": 64,
+      "verify_mode": "xmm64",
+      "elapsed_ms": 8952.6,
+      "total_insns": 49532,
+      "total_dispatches": 844,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 36,
+      "handler_cache_insns_saved": 2142,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "sin_taylor_p1 via syntactic-identity",
+        "cert_digest": "cb6e35e5015ec0dccb370ed24f6af4f018aac8e1a709d1d637eca653c54e1ecb"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:cb6e35e5015e]\n// Entry RVA: 0x16b0 | Native insns lifted: 49532 | Indirect dispatches: 844\nuint64_t sin_taylor() {\n    return ((uint128_t)fmul64(fadd64(fmul64(fsub64(fmul64(fadd64(fmul64(fsub64(fmul64(fsub64(0x3ec71de3a556c734, fmul64(fmul64(((uint64_t)xmm0), ((uint64_t)xmm0)), 0x3e5ae64567f544e4)), fmul64(((uint64_t)xmm0), ((uint64_t)xmm0))), 0x3f2a01a01a01a01a), fmul64(((uint64_t)xmm0), ((uint64_t)xmm0))), 0x3f81111111111111), fmul64(((uint64_t)xmm0), ((uint64_t)xmm0))), 0x3fc5555555555555), fmul64(((uint64_t)xmm0), ((uint64_t)xmm0))), 0x3ff0000000000000), ((uint64_t)xmm0)));  // xmm0\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 20,
+        "passed": 20,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T5_expanded",
+      "label": "11-simd_selA_dot_sse",
+      "program": "11-float_simd",
+      "scope": "selected",
+      "variant": "A",
+      "binary": "VMProtect\\3_12_0\\selected\\11-float_simd-A.exe",
+      "function": "dot_sse",
+      "rva": "0x15c0",
+      "ret_width": 32,
+      "verify_mode": "xmm32_buf",
+      "elapsed_ms": 4123.3,
+      "total_insns": 23664,
+      "total_dispatches": 404,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 30,
+      "handler_cache_insns_saved": 1834,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "dot_sse_p1 via syntactic-identity",
+        "cert_digest": "b745d26220421ea2f74c81a13378b67b65ad960d2028c20997d9eb4c2fd4d242"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:b745d2622042]\n// Entry RVA: 0x15c0 | Native insns lifted: 23664 | Indirect dispatches: 404\nuint64_t dot_sse(uint64_t rcx, uint64_t rdx) {\n    return concat(concat(concat(fadd32(fmul32(*(uint32_t *)((rcx + 0xc)), *(uint32_t *)((rdx + 0xc))), fmul32(*(uint32_t *)((rcx + 0xc)), *(uint32_t *)((rdx + 0xc)))), fadd32(fmul32(*(uint32_t *)((rcx + 8)), *(uint32_t *)((rdx + 8))), fmul32(*(uint32_t *)((rcx + 8)), *(uint32_t *)((rdx + 8))))), fadd32(fmul32(*(uint32_t *)((rcx + 0xc)), *(uint32_t *)((rdx + 0xc))), fmul32(*(uint32_t *)((rcx + 4)), *(uint32_t *)((rdx + 4))))), fadd32(fadd32(fmul32(*(uint32_t *)((rcx + 8)), *(uint32_t *)((rdx + 8))), fmul32(*(uint32_t *)(rcx), *(uint32_t *)(rdx))), fadd32(fmul32(*(uint32_t *)((rcx + 0xc)), *(uint32_t *)((rdx + 0xc))), fmul32(*(uint32_t *)((rcx + 4)), *(uint32_t *)((rdx + 4))))));  // xmm0\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 20,
+        "passed": 20,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T6_blind_B",
+      "label": "05-loops_selB_popcount",
+      "program": "05-loops",
+      "scope": "selected",
+      "variant": "B",
+      "binary": "VMProtect\\3_12_0\\selected\\05-loops-B.exe",
+      "function": "popcount",
+      "rva": "0x1350",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 24023.2,
+      "total_insns": 90802,
+      "total_dispatches": 1615,
+      "total_paths": 7,
+      "loops_recovered": 1,
+      "handler_cache_hits": 153,
+      "handler_cache_insns_saved": 8332,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "916c728cc4cd8990ca2273e828dd31352e48c3fbbf5d3baf4406c17304883585",
+        "premises": [
+          "z3_qfbv_unsat",
+          "loop_header_fixed_point"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:916c728cc4cd]\n// Entry RVA: 0x1350 | Native insns lifted: 90802 | Indirect dispatches: 1615\nuint64_t popcount(uint64_t rcx) {\n    if ((((uint32_t)rcx) == 0)) {\n        return 0;\n    } else {\n        if (((((uint32_t)rcx) & (((uint32_t)rcx) - 1)) != 0)) {\n            uint64_t phi_20 = 1;\n            uint64_t phi_21 = ((uint64_t)(((uint32_t)rcx) & (((uint32_t)rcx) - 1)));\n            while (1) {\n                if (((((uint32_t)phi_21) & (((uint32_t)phi_21) - 1)) == 0)) {\n                    return ((uint64_t)(((uint32_t)phi_20) + 1));\n                } else {\n                    uint64_t next_phi_20 = ((uint64_t)(((uint32_t)phi_20) + 1));\n                    uint64_t next_phi_21 = ((uint64_t)(((uint32_t)phi_21) & (((uint32_t)phi_21) - 1)));\n                    phi_20 = next_phi_20;\n                    phi_21 = next_phi_21;\n                    continue;\n                }\n            }\n        } else {\n            return 1;\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T6_blind_B",
+      "label": "06-switch_selB_month_days",
+      "program": "06-switch",
+      "scope": "selected",
+      "variant": "B",
+      "binary": "VMProtect\\3_12_0\\selected\\06-switch-B.exe",
+      "function": "month_days",
+      "rva": "0x1140",
+      "ret_width": 32,
+      "verify_mode": "int",
+      "elapsed_ms": 24557.7,
+      "total_insns": 157158,
+      "total_dispatches": 2792,
+      "total_paths": 15,
+      "loops_recovered": 0,
+      "handler_cache_hits": 347,
+      "handler_cache_insns_saved": 20602,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "e3686e2e1298e4e4ed3a65ff9f7a73c9cd424311b66e2a7bd39d63f3ef16c55a",
+        "premises": [
+          "z3_qfbv_unsat",
+          "pe_ro_table_axioms"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:e3686e2e1298]\n// Entry RVA: 0x1140 | Native insns lifted: 157158 | Indirect dispatches: 2792\nuint64_t month_days(uint64_t rcx, uint64_t rdx) {\n    if ((!((((uint32_t)rcx) - 1) <= 0xb))) {\n        return 0;\n    } else {\n        if ((((uint32_t)rcx) == 1)) {  // vIP 0x14027803f\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 2)) {  // vIP 0x1402828bc\n            return ((uint64_t)(((uint32_t)(~((uint1_t)(((uint16_t)(((uint64_t)(((~((uint32_t)rdx)) & (~(((uint32_t)rdx) + 0x7fffffff))) & 0x80000000)) >> 25)) >> 6)))) + 0x1c));\n        }\n        else if ((((uint32_t)rcx) == 3)) {  // vIP 0x1402806e9\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 4)) {  // vIP 0x140277963\n            return 0x1e;\n        }\n        else if ((((uint32_t)rcx) == 5)) {  // vIP 0x1402796a1\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 6)) {  // vIP 0x1402842a7\n            return 0x1e;\n        }\n        else if ((((uint32_t)rcx) == 7)) {  // vIP 0x14027e9f6\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 8)) {  // vIP 0x14028329f\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 9)) {  // vIP 0x1401f76f5\n            return 0x1e;\n        }\n        else if ((((uint32_t)rcx) == 0xa)) {  // vIP 0x1401f7e88\n            return 0x1f;\n        }\n        else if ((((uint32_t)rcx) == 0xb)) {  // vIP 0x1401f6ec0\n            return 0x1e;\n        }\n        else if ((((uint32_t)rcx) == 0xc)) {  // vIP 0x140280228\n            return 0x1f;\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": true,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "ProvedWithinModel",
+      "tier": "T6_blind_B",
+      "label": "11-simd_selB_dot_sse",
+      "program": "11-float_simd",
+      "scope": "selected",
+      "variant": "B",
+      "binary": "VMProtect\\3_12_0\\selected\\11-float_simd-B.exe",
+      "function": "dot_sse",
+      "rva": "0x15c0",
+      "ret_width": 32,
+      "verify_mode": "xmm32_buf",
+      "elapsed_ms": 4076.1,
+      "total_insns": 23101,
+      "total_dispatches": 391,
+      "total_paths": 1,
+      "loops_recovered": 0,
+      "handler_cache_hits": 16,
+      "handler_cache_insns_saved": 998,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "dot_sse_p1 via syntactic-identity",
+        "cert_digest": "b745d26220421ea2f74c81a13378b67b65ad960d2028c20997d9eb4c2fd4d242"
+      },
+      "abi_preserved": true,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:b745d2622042]\n// Entry RVA: 0x15c0 | Native insns lifted: 23101 | Indirect dispatches: 391\nuint64_t dot_sse(uint64_t rcx, uint64_t rdx) {\n    return concat(concat(concat(fadd32(fmul32(*(uint32_t *)((rcx + 0xc)), *(uint32_t *)((rdx + 0xc))), fmul32(*(uint32_t *)((rcx + 0xc)), *(uint32_t *)((rdx + 0xc)))), fadd32(fmul32(*(uint32_t *)((rcx + 8)), *(uint32_t *)((rdx + 8))), fmul32(*(uint32_t *)((rcx + 8)), *(uint32_t *)((rdx + 8))))), fadd32(fmul32(*(uint32_t *)((rcx + 0xc)), *(uint32_t *)((rdx + 0xc))), fmul32(*(uint32_t *)((rcx + 4)), *(uint32_t *)((rdx + 4))))), fadd32(fadd32(fmul32(*(uint32_t *)((rcx + 8)), *(uint32_t *)((rdx + 8))), fmul32(*(uint32_t *)(rcx), *(uint32_t *)(rdx))), fadd32(fmul32(*(uint32_t *)((rcx + 0xc)), *(uint32_t *)((rdx + 0xc))), fmul32(*(uint32_t *)((rcx + 4)), *(uint32_t *)((rdx + 4))))));  // xmm0\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 20,
+        "passed": 20,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": false,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "NEW",
+      "tier": "T6_blind_B",
+      "label": "07-recur_selB_factorial",
+      "program": "07-recursion",
+      "scope": "selected",
+      "variant": "B",
+      "binary": "VMProtect\\3_12_0\\selected\\07-recursion-B.exe",
+      "function": "factorial",
+      "rva": "0x1000",
+      "ret_width": 32,
+      "verify_mode": "int_rec",
+      "elapsed_ms": 19544.6,
+      "total_insns": 109114,
+      "total_dispatches": 2050,
+      "total_paths": 4,
+      "loops_recovered": 0,
+      "handler_cache_hits": 161,
+      "handler_cache_insns_saved": 7954,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "dcf8cc9dac16189ff0f07d9efde0d1feb76b2294c3dcff1fd1d53b75f016015b",
+        "premises": [
+          "z3_qfbv_unsat",
+          "win64_abi_callee_saved",
+          "frame_shift_bijection"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [
+        {
+          "target_va": "0x140001000",
+          "name": "factorial",
+          "args": {
+            "rcx": "((uint64_t)(((uint32_t)rcx) - 1))",
+            "rdx": "rdx",
+            "r8": "r8",
+            "r9": "r9"
+          },
+          "resolved_strings": {},
+          "terminating": false,
+          "is_virtualized_callee": true,
+          "is_recursive": true
+        }
+      ],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:dcf8cc9dac16]\n// Entry RVA: 0x1000 | Native insns lifted: 109114 | Indirect dispatches: 2050\nuint64_t factorial(uint64_t rcx, uint64_t rdx, uint64_t r8, uint64_t r9) {\n    if ((((uint32_t)rcx) <= 1)) {\n        return 1;\n    } else {\n        uint64_t rec1_factorial = factorial(rcx=((uint64_t)(((uint32_t)rcx) - 1)));\n        return (((uint64_t)((uint32_t)rcx)) * rec1_factorial);\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 60,
+        "passed": 60,
+        "failed": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "in_report_05": false,
+      "in_report_07": false,
+      "prev_report_05_tier": "NEW",
+      "prev_report_07_tier": "NEW",
+      "tier": "T6_blind_B",
+      "label": "19-hash_selB_crc32",
+      "program": "19-hashes",
+      "scope": "selected",
+      "variant": "B",
+      "binary": "VMProtect\\3_12_0\\selected\\19-hashes-B.exe",
+      "function": "crc32",
+      "rva": "0x1000",
+      "ret_width": 32,
+      "verify_mode": "crc32_buf",
+      "elapsed_ms": 60836.5,
+      "total_insns": 341883,
+      "total_dispatches": 6453,
+      "total_paths": 11,
+      "loops_recovered": 1,
+      "handler_cache_hits": 1087,
+      "handler_cache_insns_saved": 53631,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "2ad645885c759653e8504a9be80a9cd34794001fa682624bba98b5b8bda184d0",
+        "premises": [
+          "z3_qfbv_unsat",
+          "loop_header_fixed_point"
+        ]
+      },
+      "abi_preserved": null,
+      "global_stores_count": 0,
+      "native_calls": [],
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled Direct-Threaded VMP Engine | Epistemic: [PROVED:2ad645885c75]\n// Entry RVA: 0x1000 | Native insns lifted: 341883 | Indirect dispatches: 6453\nuint64_t crc32(uint64_t rcx, uint64_t rdx) {\n    if ((rdx == 0)) {\n        return 0;\n    } else {\n        if ((rdx != 1)) {\n            uint64_t phi_16 = ((uint64_t)(*(uint32_t *)(((((uint64_t)((uint16_t)concat(0xb84000, (~*(uint8_t *)(rcx))))) << 2) + 0x1400031b0)) ^ 0xffffff));\n            uint64_t phi_22 = 1;\n            while (1) {\n                if ((!((((uint32_t)phi_16) - 0x100) <= 0x7ffffeff))) {\n                    if ((rdx <= (phi_22 + 1))) {\n                        return ((uint64_t)(~((((uint32_t)phi_16) >> 8) ^ *(uint32_t *)(((((uint64_t)((uint16_t)concat(0xb84000, (*(uint8_t *)((rcx + phi_22)) ^ ((uint8_t)phi_16))))) << 2) + 0x1400031b0)))));\n                    } else {\n                        uint64_t next_phi_16 = ((uint64_t)((~((((uint32_t)phi_16) >> 8) | (~*(uint32_t *)(((((uint64_t)((uint16_t)concat(0xb84000, (~((~(*(uint8_t *)((rcx + phi_22)) | ((uint8_t)phi_16))) | (*(uint8_t *)((rcx + phi_22)) & ((uint8_t)phi_16))))))) << 2) + 0x1400031b0))))) ;\n                        uint64_t next_phi_22 = (phi_22 + 1);\n                        phi_16 = next_phi_16;\n                        phi_22 = next_phi_22;\n                        continue;\n                    }\n                } else {\n                    if ((rdx <= (phi_22 + 1))) {\n                        return ((uint64_t)(~((((uint32_t)phi_16) >> 8) ^ *(uint32_t *)(((((uint64_t)((uint16_t)concat(0xb84000, (*(uint8_t *)((rcx + phi_22)) ^ ((uint8_t)phi_16))))) << 2) + 0x1400031b0)))));\n                    } else {\n                        uint64_t next_phi_16 = ((uint64_t)((~((((uint32_t)phi_16) >> 8) | (~*(uint32_t *)(((((uint64_t)((uint16_t)concat(0xb84000, (~((~(*(uint8_t *)((rcx + phi_22)) | ((uint8_t)phi_16))) | (*(uint8_t *)((rcx + phi_22)) & ((uint8_t)phi_16))))))) << 2) + 0x1400031b0))))) ;\n                        uint64_t next_phi_22 = (phi_22 + 1);\n                        phi_16 = next_phi_16;\n                        phi_22 = next_phi_22;\n                        continue;\n                    }\n                }\n            }\n        } else {\n            return ((uint64_t)(*(uint32_t *)(((((uint64_t)((uint16_t)concat(0xb84000, (~*(uint8_t *)(rcx))))) << 2) + 0x1400031b0)) ^ 0xff000000));\n        }\n    }\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": null,
+      "differential": {
+        "vectors": 40,
+        "passed": 40,
+        "failed": 0,
+        "check_123456789": "0xcbf43926",
+        "first_mismatch": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,758 @@
+﻿========================================================================================
+1. VIRTUAL CFG SUMMARY FOR ALL 5 FUNCTIONS IN case0_virt.exe
+
+--- fn_arith_mba (entry VIP=0xe3301): 6 reachable vBlocks ---
+  vBB  0xe3301.. 0xe35a1 (291 vOps,  672B) term=vJmp    tgts=['0x7326e', '0xb12c7'] ['GUARD_CPUID']
+  vBB  0x7326e.. 0x73302 ( 70 vOps,  148B) term=vJmp    tgts=['0xb65c7'] []
+  vBB  0xb12c7.. 0xb13c5 (109 vOps,  254B) term=vJmp    tgts=['0xe34b5', '0x13925'] []
+  vBB  0xb65c7.. 0xb683b (307 vOps,  628B) term=VM_EXIT tgts=[] ['vDiv', "ORIG_VA=['0x140001490']"]
+  vBB  0xe34b5.. 0xe35a1 (106 vOps,  236B) term=vJmp    tgts=['0x7326e', '0xb12c7'] []
+  vBB  0x13925.. 0x139a0 ( 54 vOps,  123B) term=VM_EXIT tgts=[] []
+
+--- fn_branch_loop (entry VIP=0x6d67a): 14 reachable vBlocks ---
+  vBB  0x6d67a.. 0x6d91a (290 vOps,  672B) term=vJmp    tgts=['0xc6103', '0x53707'] ['GUARD_CPUID']
+  vBB  0xc6103.. 0xc6197 ( 69 vOps,  148B) term=vJmp    tgts=['0x5cc3f'] []
+  vBB  0x53707.. 0x5380f (116 vOps,  264B) term=vJmp    tgts=['0x6d82e', '0xb19c1'] []
+  vBB  0x5cc3f.. 0x5cd0a ( 95 vOps,  203B) term=vJmp    tgts=['0x8de75'] ["ORIG_VA=['0x140001520']"]
+  vBB  0x6d82e.. 0x6d91a (106 vOps,  236B) term=vJmp    tgts=['0xc6103', '0x53707'] []
+  vBB  0xb19c1.. 0xb1a3c ( 54 vOps,  123B) term=VM_EXIT tgts=[] []
+  vBB  0x8de75.. 0x8df76 (111 vOps,  257B) term=vJmp    tgts=['0x1d323'] ["ORIG_VA=['0x140001520']"]
+  vBB  0x1d323.. 0x1d413 (110 vOps,  240B) term=vJmp    tgts=['0x26840', '0x8e59a'] ["ORIG_VA=['0x140001520']"]
+  vBB  0x26840.. 0x26a1e (218 vOps,  478B) term=vJmp    tgts=['0x26a1e', '0x78565'] ["ORIG_VA=['0x140001520', '0x140001520']"]
+  vBB  0x8e59a.. 0x8e666 ( 97 vOps,  204B) term=vJmp    tgts=['0x268f8'] ["ORIG_VA=['0x140001520']"]
+  vBB  0x26a1e.. 0x26a80 ( 45 vOps,   98B) term=vJmp    tgts=['0x78565'] []
+  vBB  0x78565.. 0x7864c (103 vOps,  231B) term=vJmp    tgts=['0xcd50', '0x1d323'] ["ORIG_VA=['0x140001520']"]
+  vBB  0x268f8.. 0x26a1e (133 vOps,  294B) term=vJmp    tgts=['0x26a1e', '0x78565'] ["ORIG_VA=['0x140001520']"]
+  vBB   0xcd50..  0xcde2 ( 69 vOps,  146B) term=VM_EXIT tgts=[] ["ORIG_VA=['0x140001520']"]
+
+--- fn_switch (entry VIP=0x602f3): 8 reachable vBlocks ---
+  vBB  0x602f3.. 0x60593 (292 vOps,  672B) term=vJmp    tgts=['0xd48b4', '0x6b897'] ['GUARD_CPUID']
+  vBB  0xd48b4.. 0xd4948 ( 70 vOps,  148B) term=vJmp    tgts=['0xce492'] []
+  vBB  0x6b897.. 0x6b99f (116 vOps,  264B) term=vJmp    tgts=['0x604a7', '0xc730a'] []
+  vBB  0xce492.. 0xce583 (107 vOps,  241B) term=vJmp    tgts=['0xc640', '0xc21a2'] ["ORIG_VA=['0x1400015c0']"]
+  vBB  0x604a7.. 0x60593 (106 vOps,  236B) term=vJmp    tgts=['0xd48b4', '0x6b897'] []
+  vBB  0xc730a.. 0xc7385 ( 54 vOps,  123B) term=VM_EXIT tgts=[] []
+  vBB   0xc640..  0xc701 ( 89 vOps,  193B) term=VM_EXIT tgts=[] ["ORIG_VA=['0x1400015c0']"]
+  vBB  0xc21a2.. 0xc2270 ( 90 vOps,  206B) term=vJmp    tgts=[] ["ORIG_VA=['0x1400015c0']"]
+
+--- fn_mem_struct (entry VIP=0x6be3e): 13 reachable vBlocks ---
+  vBB  0x6be3e.. 0x6c0de (291 vOps,  672B) term=vJmp    tgts=['0xd84c1', '0xb522a'] ['GUARD_CPUID']
+  vBB  0xd84c1.. 0xd8555 ( 70 vOps,  148B) term=vJmp    tgts=['0xe2d57'] []
+  vBB  0xb522a.. 0xb5328 (108 vOps,  254B) term=vJmp    tgts=['0x6bff2', '0xef8df'] []
+  vBB  0xe2d57.. 0xe2ea8 (147 vOps,  337B) term=vJmp    tgts=['0x11365'] ["ORIG_VA=['0x140001700', '0x140001702', '0x140001704', '0x140001705', '0x140001706', '0x140001707', '0x140001708', '0x140001705']"]
+  vBB  0x6bff2.. 0x6c0de (106 vOps,  236B) term=vJmp    tgts=['0xd84c1', '0xb522a'] []
+  vBB  0xef8df.. 0xef95a ( 54 vOps,  123B) term=VM_EXIT tgts=[] []
+  vBB  0x11365.. 0x11430 ( 95 vOps,  203B) term=vJmp    tgts=['0xd9214'] ["ORIG_VA=['0x140001708', '0x140001705']"]
+  vBB  0xd9214.. 0xd9334 (131 vOps,  288B) term=vJmp    tgts=['0x84471', '0xb792b'] ["ORIG_VA=['0x140001708']"]
+  vBB  0x84471.. 0x845be (163 vOps,  333B) term=VM_EXIT tgts=[] ["ORIG_VA=['0x140001708']"]
+  vBB  0xb792b.. 0xb7b3d (245 vOps,  530B) term=vJmp    tgts=['0x65bcf', '0x65b0e'] ["ORIG_VA=['0x140001708']"]
+  vBB  0x65bcf.. 0x65ca5 ( 98 vOps,  214B) term=vJmp    tgts=['0xb792b', '0x8440d'] ["ORIG_VA=['0x140001708']"]
+  vBB  0x65b0e.. 0x65ca5 (182 vOps,  407B) term=vJmp    tgts=['0xb792b', '0x8440d'] ["ORIG_VA=['0x140001708', '0x140001708']"]
+  vBB  0x8440d.. 0x845be (209 vOps,  433B) term=VM_EXIT tgts=[] ["ORIG_VA=['0x140001708', '0x140001708']"]
+
+--- fn_call_chain (entry VIP=0xa1414): 6 reachable vBlocks ---
+  vBB  0xa1414.. 0xa16b4 (292 vOps,  672B) term=vJmp    tgts=['0xb2b8e', '0xaee1d'] ['GUARD_CPUID']
+  vBB  0xb2b8e.. 0xb2c22 ( 69 vOps,  148B) term=vJmp    tgts=['0xc94e1'] []
+  vBB  0xaee1d.. 0xaef25 (116 vOps,  264B) term=vJmp    tgts=['0xa15c8', '0x92945'] []
+  vBB  0xc94e1.. 0xc95a9 ( 83 vOps,  200B) term=VM_EXIT tgts=['0x5260d'] ['REF_fn_helper', "ORIG_VA=['0x140001800', '0x140001804', '0x1400017c0']"]
+  vBB  0xa15c8.. 0xa16b4 (106 vOps,  236B) term=vJmp    tgts=['0xb2b8e', '0xaee1d'] []
+  vBB  0x92945.. 0x929c0 ( 54 vOps,  123B) term=VM_EXIT tgts=[] []
+
+=== DETAILED fn_call_chain CORE BLOCKS ===
+
+--- fn_call_chain vBB 0xc94e1 (83 vOps, term=VM_EXIT) ---
+  [  0]  0xc94e1: vPopVReg64           0x30
+  [  1]  0xc94e3: vPopVReg64           0xb8
+  [  2]  0xc94e5: vPopVReg64           0x8
+  [  3]  0xc94e7: vPopVReg64           0x40
+  [  4]  0xc94e9: vPopVReg64           0x88
+  [  5]  0xc94eb: vPopVReg64           0xa8
+  [  6]  0xc94ed: vPopVReg64           0x70
+  [  7]  0xc94ef: vPopVReg64           0x48
+  [  8]  0xc94f1: vPopVReg64           0x58
+  [  9]  0xc94f3: vPopVReg64           0xb0
+  [ 10]  0xc94f5: vPopVReg64           0x80
+  [ 11]  0xc94f7: vPopVReg64           0x28
+  [ 12]  0xc94f9: vPopVReg64           0x60
+  [ 13]  0xc94fb: vPopVReg64           0x18
+  [ 14]  0xc94fd: vPopVReg64           0x38
+  [ 15]  0xc94ff: vPopVReg64           0x90
+  [ 16]  0xc9501: vPopVReg64           0x68
+  [ 17]  0xc9503: vPushImm64_stk64     0x140001800
+  [ 18]  0xc950c: vPushVReg64          0xa8
+  [ 19]  0xc950e: vAdd64               
+  [ 20]  0xc950f: vPopVReg64           0x78
+  [ 21]  0xc9511: vPopVReg64           0xc0
+  [ 22]  0xc9513: vPushImm64_stk64     0x28
+  [ 23]  0xc951c: vPushVSP64           
+  [ 24]  0xc951d: vPushImm64_stk64     0x8
+  [ 25]  0xc9526: vAdd64               
+  [ 26]  0xc9527: vPopVReg64           0x50
+  [ 27]  0xc9529: vSub64               
+  [ 28]  0xc952a: vPopVReg64           0x78
+  [ 29]  0xc952c: vPopVSP64            
+  [ 30]  0xc952d: vPushVSP64           
+  [ 31]  0xc952e: vPopVReg64           0xc8
+  [ 32]  0xc9530: vPushImm64_stk64     0x140001804
+  [ 33]  0xc9539: vPushVReg64          0xa8
+  [ 34]  0xc953b: vAdd64               
+  [ 35]  0xc953c: vPopVReg64           0x98
+  [ 36]  0xc953e: vPopVReg64           0xc0
+  [ 37]  0xc9540: vPushVReg64          0x90
+  [ 38]  0xc9542: vPopVReg64           0x0
+  [ 39]  0xc9544: vPushImm64_stk64     0x123456789abcdef0
+  [ 40]  0xc954d: vPopVReg64           0x20
+  [ 41]  0xc954f: vPushVReg64          0x0
+  [ 42]  0xc9551: vPushVReg64          0x0
+  [ 43]  0xc9553: vNand64              
+  [ 44]  0xc9554: vPopVReg64           0xa0
+  [ 45]  0xc9556: vPushVReg64          0x20
+  [ 46]  0xc9558: vPushVReg64          0x20
+  [ 47]  0xc955a: vNand64              
+  [ 48]  0xc955b: vPopVReg64           0x90
+  [ 49]  0xc955d: vNor64               
+  [ 50]  0xc955e: vPopVReg64           0x78
+  [ 51]  0xc9560: vPushVReg64          0x0
+  [ 52]  0xc9562: vPushVReg64          0x20
+  [ 53]  0xc9564: vNor64               
+  [ 54]  0xc9565: vPopVReg64           0x90
+  [ 55]  0xc9567: vNor64               
+  [ 56]  0xc9568: vPopVReg64           0xb8
+  [ 57]  0xc956a: vPopVReg64           0x98
+  [ 58]  0xc956c: vPushImm64_stk64     0x14005260d
+  [ 59]  0xc9575: vPushVReg64          0xa8
+  [ 60]  0xc9577: vAdd64               
+  [ 61]  0xc9578: vPopVReg64           0xa0
+  [ 62]  0xc957a: vPushImm64_stk64     0x1400017c0
+  [ 63]  0xc9583: vPushVReg64          0xa8
+  [ 64]  0xc9585: vAdd64               
+  [ 65]  0xc9586: vPopVReg64           0x78
+  [ 66]  0xc9588: vPushVReg64          0x0
+  [ 67]  0xc958a: vPushVReg64          0x98
+  [ 68]  0xc958c: vPushVReg64          0xb8
+  [ 69]  0xc958e: vPushVReg64          0x80
+  [ 70]  0xc9590: vPushVReg64          0x70
+  [ 71]  0xc9592: vPushVReg64          0x30
+  [ 72]  0xc9594: vPushVReg64          0x68
+  [ 73]  0xc9596: vPushVReg64          0x28
+  [ 74]  0xc9598: vPushVReg64          0x60
+  [ 75]  0xc959a: vPushVReg64          0x18
+  [ 76]  0xc959c: vPushVReg64          0x48
+  [ 77]  0xc959e: vPushVReg64          0x38
+  [ 78]  0xc95a0: vPushVReg64          0x88
+  [ 79]  0xc95a2: vPushVReg64          0xb0
+  [ 80]  0xc95a4: vPushVReg64          0x40
+  [ 81]  0xc95a6: vPushVReg64          0x58
+  [ 82]  0xc95a8: VM_EXIT              
+
+=== DETAILED fn_branch_loop CORE vBBs (branch synthesis) ===
+--- fn_branch_loop entry core vBB 0x5cc3f (95 vOps, tgts=['0x8de75']) ---
+  [ 50]  0x5ccb6: vAdd64               
+  [ 51]  0x5ccb7: vPopVReg64           0x68
+  [ 52]  0x5ccb9: vPushVReg64          0xa0
+  [ 53]  0x5ccbb: vPushVReg64          0xa0
+  [ 54]  0x5ccbd: vNor64               
+  [ 55]  0x5ccbe: vPopVReg64           0xa8
+  [ 56]  0x5ccc0: vNand64              
+  [ 57]  0x5ccc1: vPopVReg64           0x0
+  [ 58]  0x5ccc3: vPushVSP64           
+  [ 59]  0x5ccc4: vReadMem_SS_64       
+  [ 60]  0x5ccc5: vNand64              
+  [ 61]  0x5ccc6: vPopVReg64           0x58
+  [ 62]  0x5ccc8: vPushImm64_stk64     0x14008de75
+  [ 63]  0x5ccd1: vPushVReg64          0x88
+  [ 64]  0x5ccd3: vAdd64               
+  [ 65]  0x5ccd4: vPopVReg64           0x58
+  [ 66]  0x5ccd6: vPushVReg64          0xa0
+  [ 67]  0x5ccd8: vNand64              
+  [ 68]  0x5ccd9: vPopVReg64           0x58
+  [ 69]  0x5ccdb: vPushVSP64           
+  [ 70]  0x5ccdc: vReadMem_SS_64       
+  [ 71]  0x5ccdd: vNor64               
+  [ 72]  0x5ccde: vPopVReg64           0xa8
+  [ 73]  0x5cce0: vAdd64               
+  [ 74]  0x5cce1: vPopVReg64           0x68
+  [ 75]  0x5cce3: vPopVReg64           0xa0
+  [ 76]  0x5cce5: vPushVReg64          0x98
+  [ 77]  0x5cce7: vPushVReg64          0x30
+  [ 78]  0x5cce9: vPushVReg64          0x70
+  [ 79]  0x5cceb: vPushVReg64          0x88
+  [ 80]  0x5cced: vPushVReg64          0x40
+  [ 81]  0x5ccef: vPushVReg64          0xb8
+  [ 82]  0x5ccf1: vPushVReg64          0x38
+  [ 83]  0x5ccf3: vPushVReg64          0x80
+  [ 84]  0x5ccf5: vPushVReg64          0x28
+  [ 85]  0x5ccf7: vPushVReg64          0x90
+  [ 86]  0x5ccf9: vPushVReg64          0x18
+  [ 87]  0x5ccfb: vPushVReg64          0x48
+  [ 88]  0x5ccfd: vPushVReg64          0xb0
+  [ 89]  0x5ccff: vPushVReg64          0x8
+  [ 90]  0x5cd01: vPushVReg64          0x20
+  [ 91]  0x5cd03: vPushVReg64          0x50
+  [ 92]  0x5cd05: vPushVReg64          0x78
+  [ 93]  0x5cd07: vPushVReg64          0xa0
+  [ 94]  0x5cd09: vJmp                 
+--- fn_branch_loop entry core vBB 0x8de75 (111 vOps, tgts=['0x1d323']) ---
+  [ 66]  0x8df08: vPopVReg64           0x30
+  [ 67]  0x8df0a: vPushImm32_stk32     0xa5a55a5a
+  [ 68]  0x8df0f: vPushVReg32          0x60
+  [ 69]  0x8df11: vNor32               
+  [ 70]  0x8df12: vPopVReg64           0x0
+  [ 71]  0x8df14: vNor32               
+  [ 72]  0x8df15: vPopVReg64           0x58
+  [ 73]  0x8df17: vPopVReg32           0x60
+  [ 74]  0x8df19: vPushImm32_stk32     0x0
+  [ 75]  0x8df1e: vPopVReg32           0x64
+  [ 76]  0x8df20: vPushImm32_stk32     0x30004b9
+  [ 77]  0x8df25: vPopVReg32           0xa0
+  [ 78]  0x8df27: vPushImm32_stk32     0x0
+  [ 79]  0x8df2c: vPopVReg32           0xa4
+  [ 80]  0x8df2e: vPushImm32_stk32     0x30004b9
+  [ 81]  0x8df33: vPushVReg32          0x20
+  [ 82]  0x8df35: vAdd32               
+  [ 83]  0x8df36: vPopVReg64           0xb8
+  [ 84]  0x8df38: vPopVReg32           0x20
+  [ 85]  0x8df3a: vPushImm32_stk32     0x0
+  [ 86]  0x8df3f: vPopVReg32           0x24
+  [ 87]  0x8df41: vPushImm64_stk64     0x14001d323
+  [ 88]  0x8df4a: vPushVReg64          0xa8
+  [ 89]  0x8df4c: vAdd64               
+  [ 90]  0x8df4d: vPopVReg64           0x0
+  [ 91]  0x8df4f: vPopVReg64           0x0
+  [ 92]  0x8df51: vPushVReg64          0x10
+  [ 93]  0x8df53: vPushVReg64          0x98
+  [ 94]  0x8df55: vPushVReg64          0x18
+  [ 95]  0x8df57: vPushVReg64          0x68
+  [ 96]  0x8df59: vPushVReg64          0xb8
+  [ 97]  0x8df5b: vPushVReg64          0x38
+  [ 98]  0x8df5d: vPushVReg64          0x28
+  [ 99]  0x8df5f: vPushVReg64          0xb0
+  [100]  0x8df61: vPushVReg64          0x88
+  [101]  0x8df63: vPushVReg64          0x48
+  [102]  0x8df65: vPushVReg64          0x70
+  [103]  0x8df67: vPushVReg64          0x50
+  [104]  0x8df69: vPushVReg64          0xa0
+  [105]  0x8df6b: vPushVReg64          0x90
+  [106]  0x8df6d: vPushVReg64          0xa8
+  [107]  0x8df6f: vPushVReg64          0x60
+  [108]  0x8df71: vPushVReg64          0x20
+  [109]  0x8df73: vPushVReg64          0x0
+  [110]  0x8df75: vJmp                 
+--- fn_branch_loop entry core vBB 0x1d323 (110 vOps, tgts=['0x26840', '0x8e59a']) ---
+  [ 65]  0x1d3bf: vAdd64               
+  [ 66]  0x1d3c0: vPopVReg64           0x38
+  [ 67]  0x1d3c2: vPushVReg64          0x60
+  [ 68]  0x1d3c4: vPushVReg64          0x60
+  [ 69]  0x1d3c6: vNand64              
+  [ 70]  0x1d3c7: vPopVReg64           0x30
+  [ 71]  0x1d3c9: vNand64              
+  [ 72]  0x1d3ca: vPopVReg64           0x80
+  [ 73]  0x1d3cc: vPushVSP64           
+  [ 74]  0x1d3cd: vReadMem_SS_64       
+  [ 75]  0x1d3ce: vNand64              
+  [ 76]  0x1d3cf: vPopVReg64           0x18
+  [ 77]  0x1d3d1: vPushImm64_stk64     0x14008e59a
+  [ 78]  0x1d3da: vPushVReg64          0x28
+  [ 79]  0x1d3dc: vAdd64               
+  [ 80]  0x1d3dd: vPopVReg64           0xa8
+  [ 81]  0x1d3df: vPushVReg64          0x60
+  [ 82]  0x1d3e1: vNand64              
+  [ 83]  0x1d3e2: vPopVReg64           0x38
+  [ 84]  0x1d3e4: vPushVSP64           
+  [ 85]  0x1d3e5: vReadMem_SS_64       
+  [ 86]  0x1d3e6: vNor64               
+  [ 87]  0x1d3e7: vPopVReg64           0x18
+  [ 88]  0x1d3e9: vAdd64               
+  [ 89]  0x1d3ea: vPopVReg64           0x78
+  [ 90]  0x1d3ec: vPopVReg64           0x18
+  [ 91]  0x1d3ee: vPushVReg64          0xb0
+  [ 92]  0x1d3f0: vPushVReg64          0x48
+  [ 93]  0x1d3f2: vPushVReg64          0x40
+  [ 94]  0x1d3f4: vPushVReg64          0xb8
+  [ 95]  0x1d3f6: vPushVReg64          0x10
+  [ 96]  0x1d3f8: vPushVReg64          0x88
+  [ 97]  0x1d3fa: vPushVReg64          0xa0
+  [ 98]  0x1d3fc: vPushVReg64          0x58
+  [ 99]  0x1d3fe: vPushVReg64          0x20
+  [100]  0x1d400: vPushVReg64          0x28
+  [101]  0x1d402: vPushVReg64          0x50
+  [102]  0x1d404: vPushVReg64          0x8
+  [103]  0x1d406: vPushVReg64          0x98
+  [104]  0x1d408: vPushVReg64          0x68
+  [105]  0x1d40a: vPushVReg64          0x90
+  [106]  0x1d40c: vPushVReg64          0x0
+  [107]  0x1d40e: vPushVReg64          0x70
+  [108]  0x1d410: vPushVReg64          0x18
+  [109]  0x1d412: vJmp                 
+--- fn_branch_loop entry core vBB 0x26840 (218 vOps, tgts=['0x26a1e', '0x78565']) ---
+  [173]  0x269ca: vAdd64               
+  [174]  0x269cb: vPopVReg64           0x50
+  [175]  0x269cd: vPushVReg64          0xa8
+  [176]  0x269cf: vPushVReg64          0xa8
+  [177]  0x269d1: vNand64              
+  [178]  0x269d2: vPopVReg64           0x70
+  [179]  0x269d4: vNand64              
+  [180]  0x269d5: vPopVReg64           0xa0
+  [181]  0x269d7: vPushVSP64           
+  [182]  0x269d8: vReadMem_SS_64       
+  [183]  0x269d9: vNor64               
+  [184]  0x269da: vPopVReg64           0x70
+  [185]  0x269dc: vPushImm64_stk64     0x140078565
+  [186]  0x269e5: vPushVReg64          0x30
+  [187]  0x269e7: vAdd64               
+  [188]  0x269e8: vPopVReg64           0x80
+  [189]  0x269ea: vPushVReg64          0xa8
+  [190]  0x269ec: vNand64              
+  [191]  0x269ed: vPopVReg64           0x80
+  [192]  0x269ef: vPushVSP64           
+  [193]  0x269f0: vReadMem_SS_64       
+  [194]  0x269f1: vNor64               
+  [195]  0x269f2: vPopVReg64           0x48
+  [196]  0x269f4: vAdd64               
+  [197]  0x269f5: vPopVReg64           0x70
+  [198]  0x269f7: vPopVReg64           0xa0
+  [199]  0x269f9: vPushVReg64          0x8
+  [200]  0x269fb: vPushVReg64          0x78
+  [201]  0x269fd: vPushVReg64          0xb8
+  [202]  0x269ff: vPushVReg64          0x38
+  [203]  0x26a01: vPushVReg64          0x68
+  [204]  0x26a03: vPushVReg64          0x40
+  [205]  0x26a05: vPushVReg64          0x58
+  [206]  0x26a07: vPushVReg64          0xb0
+  [207]  0x26a09: vPushVReg64          0x0
+  [208]  0x26a0b: vPushVReg64          0x60
+  [209]  0x26a0d: vPushVReg64          0x18
+  [210]  0x26a0f: vPushVReg64          0x90
+  [211]  0x26a11: vPushVReg64          0x88
+  [212]  0x26a13: vPushVReg64          0x30
+  [213]  0x26a15: vPushVReg64          0x98
+  [214]  0x26a17: vPushVReg64          0x28
+  [215]  0x26a19: vPushVReg64          0x20
+  [216]  0x26a1b: vPushVReg64          0xa0
+  [217]  0x26a1d: vJmp                 
+--- fn_branch_loop entry core vBB 0x8e59a (97 vOps, tgts=['0x268f8']) ---
+  [ 52]  0x8e606: vPushImm32_stk32     0x0
+  [ 53]  0x8e60b: vPopVReg32           0x44
+  [ 54]  0x8e60d: vPushVReg32          0x40
+  [ 55]  0x8e60f: vPushVReg32          0x40
+  [ 56]  0x8e611: vNand32              
+  [ 57]  0x8e612: vPopVReg64           0xb0
+  [ 58]  0x8e614: vPushVReg32          0x98
+  [ 59]  0x8e616: vPushVReg32          0x98
+  [ 60]  0x8e618: vNor32               
+  [ 61]  0x8e619: vPopVReg64           0x68
+  [ 62]  0x8e61b: vNor32               
+  [ 63]  0x8e61c: vPopVReg64           0x60
+  [ 64]  0x8e61e: vPushVReg32          0x40
+  [ 65]  0x8e620: vPushVReg32          0x98
+  [ 66]  0x8e622: vNor32               
+  [ 67]  0x8e623: vPopVReg64           0x80
+  [ 68]  0x8e625: vNor32               
+  [ 69]  0x8e626: vPopVReg64           0x60
+  [ 70]  0x8e628: vPopVReg32           0x98
+  [ 71]  0x8e62a: vPushImm32_stk32     0x0
+  [ 72]  0x8e62f: vPopVReg32           0x9c
+  [ 73]  0x8e631: vPushImm64_stk64     0x1400268f8
+  [ 74]  0x8e63a: vPushVReg64          0x30
+  [ 75]  0x8e63c: vAdd64               
+  [ 76]  0x8e63d: vPopVReg64           0x90
+  [ 77]  0x8e63f: vPopVReg64           0x80
+  [ 78]  0x8e641: vPushVReg64          0x20
+  [ 79]  0x8e643: vPushVReg64          0x98
+  [ 80]  0x8e645: vPushVReg64          0x8
+  [ 81]  0x8e647: vPushVReg64          0xa0
+  [ 82]  0x8e649: vPushVReg64          0x40
+  [ 83]  0x8e64b: vPushVReg64          0x28
+  [ 84]  0x8e64d: vPushVReg64          0x50
+  [ 85]  0x8e64f: vPushVReg64          0x78
+  [ 86]  0x8e651: vPushVReg64          0x70
+  [ 87]  0x8e653: vPushVReg64          0x0
+  [ 88]  0x8e655: vPushVReg64          0x30
+  [ 89]  0x8e657: vPushVReg64          0x60
+  [ 90]  0x8e659: vPushVReg64          0x10
+  [ 91]  0x8e65b: vPushVReg64          0x38
+  [ 92]  0x8e65d: vPushVReg64          0xb8
+  [ 93]  0x8e65f: vPushVReg64          0x48
+  [ 94]  0x8e661: vPushVReg64          0xa8
+  [ 95]  0x8e663: vPushVReg64          0x80
+  [ 96]  0x8e665: vJmp                 
+--- fn_branch_loop entry core vBB 0x78565 (103 vOps, tgts=['0xcd50', '0x1d323']) ---
+  [ 58]  0x785f8: vAdd64               
+  [ 59]  0x785f9: vPopVReg64           0x0
+  [ 60]  0x785fb: vPushVReg64          0x8
+  [ 61]  0x785fd: vPushVReg64          0x8
+  [ 62]  0x785ff: vNor64               
+  [ 63]  0x78600: vPopVReg64           0x58
+  [ 64]  0x78602: vNand64              
+  [ 65]  0x78603: vPopVReg64           0x0
+  [ 66]  0x78605: vPushVSP64           
+  [ 67]  0x78606: vReadMem_SS_64       
+  [ 68]  0x78607: vNor64               
+  [ 69]  0x78608: vPopVReg64           0x40
+  [ 70]  0x7860a: vPushImm64_stk64     0x14001d323
+  [ 71]  0x78613: vPushVReg64          0x48
+  [ 72]  0x78615: vAdd64               
+  [ 73]  0x78616: vPopVReg64           0x90
+  [ 74]  0x78618: vPushVReg64          0x8
+  [ 75]  0x7861a: vNand64              
+  [ 76]  0x7861b: vPopVReg64           0xa8
+  [ 77]  0x7861d: vPushVSP64           
+  [ 78]  0x7861e: vReadMem_SS_64       
+  [ 79]  0x7861f: vNand64              
+  [ 80]  0x78620: vPopVReg64           0x80
+  [ 81]  0x78622: vAdd64               
+  [ 82]  0x78623: vPopVReg64           0x40
+  [ 83]  0x78625: vPopVReg64           0x0
+  [ 84]  0x78627: vPushVReg64          0x78
+  [ 85]  0x78629: vPushVReg64          0x30
+  [ 86]  0x7862b: vPushVReg64          0xb8
+  [ 87]  0x7862d: vPushVReg64          0x10
+  [ 88]  0x7862f: vPushVReg64          0x38
+  [ 89]  0x78631: vPushVReg64          0x70
+  [ 90]  0x78633: vPushVReg64          0xa0
+  [ 91]  0x78635: vPushVReg64          0x18
+  [ 92]  0x78637: vPushVReg64          0x50
+  [ 93]  0x78639: vPushVReg64          0x28
+  [ 94]  0x7863b: vPushVReg64          0x68
+  [ 95]  0x7863d: vPushVReg64          0x60
+  [ 96]  0x7863f: vPushVReg64          0x88
+  [ 97]  0x78641: vPushVReg64          0xb0
+  [ 98]  0x78643: vPushVReg64          0x48
+  [ 99]  0x78645: vPushVReg64          0x20
+  [100]  0x78647: vPushVReg64          0x98
+  [101]  0x78649: vPushVReg64          0x0
+  [102]  0x7864b: vJmp                 
+--- fn_branch_loop entry core vBB 0x268f8 (133 vOps, tgts=['0x26a1e', '0x78565']) ---
+  [ 88]  0x269ca: vAdd64               
+  [ 89]  0x269cb: vPopVReg64           0x50
+  [ 90]  0x269cd: vPushVReg64          0xa8
+  [ 91]  0x269cf: vPushVReg64          0xa8
+  [ 92]  0x269d1: vNand64              
+  [ 93]  0x269d2: vPopVReg64           0x70
+  [ 94]  0x269d4: vNand64              
+  [ 95]  0x269d5: vPopVReg64           0xa0
+  [ 96]  0x269d7: vPushVSP64           
+  [ 97]  0x269d8: vReadMem_SS_64       
+  [ 98]  0x269d9: vNor64               
+  [ 99]  0x269da: vPopVReg64           0x70
+  [100]  0x269dc: vPushImm64_stk64     0x140078565
+  [101]  0x269e5: vPushVReg64          0x30
+  [102]  0x269e7: vAdd64               
+  [103]  0x269e8: vPopVReg64           0x80
+  [104]  0x269ea: vPushVReg64          0xa8
+  [105]  0x269ec: vNand64              
+  [106]  0x269ed: vPopVReg64           0x80
+  [107]  0x269ef: vPushVSP64           
+  [108]  0x269f0: vReadMem_SS_64       
+  [109]  0x269f1: vNor64               
+  [110]  0x269f2: vPopVReg64           0x48
+  [111]  0x269f4: vAdd64               
+  [112]  0x269f5: vPopVReg64           0x70
+  [113]  0x269f7: vPopVReg64           0xa0
+  [114]  0x269f9: vPushVReg64          0x8
+  [115]  0x269fb: vPushVReg64          0x78
+  [116]  0x269fd: vPushVReg64          0xb8
+  [117]  0x269ff: vPushVReg64          0x38
+  [118]  0x26a01: vPushVReg64          0x68
+  [119]  0x26a03: vPushVReg64          0x40
+  [120]  0x26a05: vPushVReg64          0x58
+  [121]  0x26a07: vPushVReg64          0xb0
+  [122]  0x26a09: vPushVReg64          0x0
+  [123]  0x26a0b: vPushVReg64          0x60
+  [124]  0x26a0d: vPushVReg64          0x18
+  [125]  0x26a0f: vPushVReg64          0x90
+  [126]  0x26a11: vPushVReg64          0x88
+  [127]  0x26a13: vPushVReg64          0x30
+  [128]  0x26a15: vPushVReg64          0x98
+  [129]  0x26a17: vPushVReg64          0x28
+  [130]  0x26a19: vPushVReg64          0x20
+  [131]  0x26a1b: vPushVReg64          0xa0
+  [132]  0x26a1d: vJmp                 
+--- fn_branch_loop entry core vBB 0xcd50 (69 vOps, tgts=[]) ---
+  [ 24]   0xcd86: vPushImm32_stk32     0x0
+  [ 25]   0xcd8b: vPopVReg32           0x14
+  [ 26]   0xcd8d: vPushVReg32          0x0
+  [ 27]   0xcd8f: vPushVReg32          0x0
+  [ 28]   0xcd91: vNor32               
+  [ 29]   0xcd92: vPopVReg64           0x8
+  [ 30]   0xcd94: vPushVReg32          0x10
+  [ 31]   0xcd96: vPushVReg32          0x10
+  [ 32]   0xcd98: vNor32               
+  [ 33]   0xcd99: vPopVReg64           0xa0
+  [ 34]   0xcd9b: vNor32               
+  [ 35]   0xcd9c: vPopVReg64           0xa0
+  [ 36]   0xcd9e: vPushVReg32          0x0
+  [ 37]   0xcda0: vPushVReg32          0x10
+  [ 38]   0xcda2: vNor32               
+  [ 39]   0xcda3: vPopVReg64           0x38
+  [ 40]   0xcda5: vNor32               
+  [ 41]   0xcda6: vPopVReg64           0x58
+  [ 42]   0xcda8: vPopVReg32           0x10
+  [ 43]   0xcdaa: vPushImm32_stk32     0x0
+  [ 44]   0xcdaf: vPopVReg32           0x14
+  [ 45]   0xcdb1: vPushVReg32          0x10
+  [ 46]   0xcdb3: vPushVReg32          0x10
+  [ 47]   0xcdb5: vNor32               
+  [ 48]   0xcdb6: vPopVReg64           0x18
+  [ 49]   0xcdb8: vPopVReg32           0x10
+  [ 50]   0xcdba: vPushImm32_stk32     0x0
+  [ 51]   0xcdbf: vPopVReg32           0x14
+  [ 52]   0xcdc1: vPushVReg64          0x28
+  [ 53]   0xcdc3: vPushVReg64          0x78
+  [ 54]   0xcdc5: vPushVReg64          0x58
+  [ 55]   0xcdc7: vPushVReg64          0xb8
+  [ 56]   0xcdc9: vPushVReg64          0x40
+  [ 57]   0xcdcb: vPushVReg64          0x80
+  [ 58]   0xcdcd: vPushVReg64          0x90
+  [ 59]   0xcdcf: vPushVReg64          0x88
+  [ 60]   0xcdd1: vPushVReg64          0x20
+  [ 61]   0xcdd3: vPushVReg64          0x10
+  [ 62]   0xcdd5: vPushVReg64          0x98
+  [ 63]   0xcdd7: vPushVReg64          0xb0
+  [ 64]   0xcdd9: vPushVReg64          0x50
+  [ 65]   0xcddb: vPushVReg64          0x0
+  [ 66]   0xcddd: vPushVReg64          0x30
+  [ 67]   0xcddf: vPushVReg64          0x70
+  [ 68]   0xcde1: VM_EXIT              
+
+========================================================================================
+2. case0_ultra.exe VM_ENTRY (0x4ac72) & fn_arith_mba CORE COMPARISON
+--- case0_ultra.exe VM_ENTRY (0x4ac72) de-junked ---
+     0x4ac72: 4150                   push     r8
+     0x4ac74: 450fb7c5               movzx    r8d, r13w
+     0x4ac78: 440fbfc1               movsx    r8d, cx
+     0x4ac7c: 56                     push     rsi
+     0x4ac7d: 660fbef0               movsx    si, al
+     0x4ac81: 418af0                 mov      sil, r8b
+     0x4ac84: 4153                   push     r11
+     0x4ac86: 448bda                 mov      r11d, edx
+     0x4ac89: 4d0fbfc1               movsx    r8, r9w
+     0x4ac8d: 66410fb6f0             movzx    si, r8b
+     0x4ac92: 51                     push     rcx
+     0x4ac93: 4c0fb7df               movzx    r11, di
+     0x4b8a5: 55                     push     rbp
+     0x4b8a6: 660fb6f1               movzx    si, cl
+     0x4b8aa: 6641bb292d             mov      r11w, 0x2d29
+     0x4b8af: 4155                   push     r13
+     0x4b8b1: 4186f3                 xchg     r11b, sil
+     0x4b8b4: 41f6d3                 not      r11b
+     0x4b8b7: 0fb7f1                 movzx    esi, cx
+     0x4b8ba: 52                     push     rdx
+     0x4b8bb: 480fb7ec               movzx    rbp, sp
+     0x4b8bf: 418af3                 mov      sil, r11b
+     0x4b8c2: 660f49f4               cmovns   si, sp
+     0x4b8c6: 4155                   push     r13
+     0x4b8c8: 4151                   push     r9
+     0x4b8ca: 66450fb6dd             movzx    r11w, r13b
+     0x4b8cf: 480fce                 bswap    rsi
+     0x4b8d2: 57                     push     rdi
+     0x4b8d3: 4d63d9                 movsxd   r11, r9d
+     0x4b8d6: 41b393                 mov      r11b, 0x93
+     0x4b8d9: 66450fb6cc             movzx    r9w, r12b
+     0x4b8de: 50                     push     rax
+     0x4b8df: 66400fb6ec             movzx    bp, spl
+     0x4b8e4: 400f95c6               setne    sil
+     0x4b8e8: 53                     push     rbx
+     0x4b8e9: 664487de               xchg     si, r11w
+     0x4b8ed: 66b82873               mov      ax, 0x7328
+     0x4b8f1: 660fc8                 bswap    ax
+     0x4b8f4: 4156                   push     r14
+     0x4b8f6: 440fbfdc               movsx    r11d, sp
+     0x4b8fa: 4157                   push     r15
+     0x4b8fc: 9c                     pushfq   
+     0x4b8fd: 9f                     lahf     
+     0x4b900: 41b0af                 mov      r8b, 0xaf
+     0x4b903: 48bb0000000000000000   movabs   rbx, 0
+     0x4b90d: 66410fb6c1             movzx    ax, r9b
+     0x4b912: 48895c2438             mov      qword ptr [rsp + 0x38], rbx
+     0x4b917: 41f6d1                 not      r9b
+     0x4b91a: 6698                   cbw      
+     0x4b91c: 8bb42480000000         mov      esi, dword ptr [rsp + 0x80]
+     0x4b927: 41fec3                 inc      r11b
+     0x4b92a: 6698                   cbw      
+     0x4b92c: f7d6                   not      esi
+     0x4b92e: ffce                   dec      esi
+     0x4b930: 440fabdd               bts      ebp, r11d
+     0x4b934: 663519df               xor      ax, 0xdf19
+     0x4b938: 0fce                   bswap    esi
+     0x4b93a: 450fc0c1               xadd     r9b, r8b
+     0x4b93e: f7d6                   not      esi
+     0x4b940: 6641c1eb89             shr      r11w, 0x89
+     0x4b945: 488d341e               lea      rsi, [rsi + rbx]
+     0x4b949: 4180f183               xor      r9b, 0x83
+     0x4b94d: 450fc0cb               xadd     r11b, r9b
+     0x4b951: 49b80000000001000000   movabs   r8, 0x100000000
+     0x4b95b: 4a8d3406               lea      rsi, [rsi + r8]
+     0x4b95f: 4c89642478             mov      qword ptr [rsp + 0x78], r12
+     0x4b964: 48d3f8                 sar      rax, cl
+     0x4b967: d2cc                   ror      ah, cl
+     0x4b969: 4c89942480000000       mov      qword ptr [rsp + 0x80], r10
+     0x4b971: 41fec9                 dec      r9b
+Ultra fn_arith_mba VM_ENTRY actual initial VIP (from Unicorn): 0x1400bc34c RVA = 0xbc34c
+--- case0_ultra.exe fn_arith_mba (entry VIP=0xbc34b): 15 reachable vBlocks ---
+  vBB  0xbc34b.. 0xbc44d (115 vOps,  258B) term=vJmp    tgts=['0xbc44d', '0x63820'] cpuid=False orig=[] k1=False
+  vBB  0xbc44d.. 0xbc4af ( 45 vOps,   98B) term=vJmp    tgts=['0x63820'] cpuid=False orig=[] k1=False
+  vBB  0x63820.. 0x63de9 (687 vOps, 1481B) term=vJmp    tgts=['0xca30'] cpuid=True orig=[] k1=False
+  vBB   0xca30..  0xcae8 ( 84 vOps,  184B) term=vJmp    tgts=['0xa475e', '0xceb77'] cpuid=False orig=[] k1=False
+  vBB  0xa475e.. 0xa48e4 (194 vOps,  390B) term=vJmp    tgts=['0x764b0'] cpuid=False orig=[] k1=False
+  vBB  0xceb77.. 0xcebee ( 51 vOps,  119B) term=vJmp    tgts=['0xa09ff'] cpuid=False orig=[] k1=False
+  vBB  0x764b0.. 0x76517 ( 46 vOps,  103B) term=vJmp    tgts=['0xa7a2d'] cpuid=False orig=[] k1=False
+  vBB  0xa09ff.. 0xa0aa1 ( 69 vOps,  162B) term=vJmp    tgts=['0x588ad'] cpuid=False orig=[] k1=False
+  vBB  0xa7a2d.. 0xa7dec (484 vOps,  959B) term=vJmp    tgts=['0xe2785'] cpuid=False orig=['0x140001490'] k1=True
+  vBB  0x588ad.. 0x58960 ( 80 vOps,  179B) term=vJmp    tgts=['0x63cf2', '0x5c153'] cpuid=False orig=[] k1=False
+  vBB  0xe2785.. 0xe27f7 ( 52 vOps,  114B) term=vJmp    tgts=['0x6f316'] cpuid=False orig=['0x140001490'] k1=False
+  vBB  0x63cf2.. 0x63de9 (111 vOps,  247B) term=vJmp    tgts=['0xca30'] cpuid=False orig=[] k1=False
+  vBB  0x5c153.. 0x5c1e3 ( 62 vOps,  144B) term=VM_EXIT tgts=[] cpuid=False orig=[] k1=False
+  vBB  0x6f316.. 0x6f6b1 (461 vOps,  923B) term=vJmp    tgts=['0xac141'] cpuid=False orig=['0x140001490'] k1=False
+  vBB  0xac141.. 0xac194 ( 39 vOps,   83B) term=VM_EXIT tgts=[] cpuid=False orig=['0x140001490'] k1=False
+
+========================================================================================
+3. case0_virt.exe .vmp2 VM_ENTRY (0xf6846) TAIL / DISPATCHER
+     0xf5a82: 48b80000000001000000   movabs   rax, 0x100000000
+     0xf5a8c: 4156                   push     r14
+     0xf5a8e: 6641c1d882             rcr      r8w, 0x82
+     0xf5a93: 53                     push     rbx
+     0xf5a94: 488d3406               lea      rsi, [rsi + rax]
+     0xf5a98: 440fbfde               movsx    r11d, si
+     0xf5a9c: 66450fbbcb             btc      r11w, r9w
+     0xf5aa1: 4889542478             mov      qword ptr [rsp + 0x78], rdx
+     0xf5aa6: 403ae2                 cmp      spl, dl
+     0xf5aa9: 4180c02b               add      r8b, 0x2b
+     0xf5aad: 4c89942480000000       mov      qword ptr [rsp + 0x80], r10
+     0xf5ab5: 488be7                 mov      rsp, rdi
+     0xf5aba: 4c8d1dabe3ffff         lea      r11, [rip - 0x1c55]
+     0xf5ac1: 440fb616               movzx    r10d, byte ptr [rsi]
+     0xf5ac5: 4d0fc1c0               xadd     r8, r8
+     0xf5ac9: 4881c601000000         add      rsi, 1
+     0xf5ad0: 4f630493               movsxd   r8, dword ptr [r11 + r10*4]
+     0xf5ad4: 4d03c3                 add      r8, r11
+     0xf5ad7: 4150                   push     r8
+     0xf5ad9: c3                     ret         ; <-- RET
+
+========================================================================================
+4. SIDE-BY-SIDE DISASM: fn_arith_mba case0_orig.exe (0x1490) vs case0_mut.exe (0x4e63a)
+--- ORIG fn_arith_mba (38 insns) ---
+      0x1490: 4989d1                 mov      r9, rdx
+      0x1493: 4889c8                 mov      rax, rcx
+      0x1496: 4889ca                 mov      rdx, rcx
+      0x1499: 4989ca                 mov      r10, rcx
+      0x149c: 4c21ca                 and      rdx, r9
+      0x149f: 4c31c8                 xor      rax, r9
+      0x14a2: 488d0450               lea      rax, [rax + rdx*2]
+      0x14a6: 4489c1                 mov      ecx, r8d
+      0x14a9: 48ba157c4a7fb979379e   movabs   rdx, 0x9e3779b97f4a7c15
+      0x14b3: 83e11f                 and      ecx, 0x1f
+      0x14b6: 4831d0                 xor      rax, rdx
+      0x14b9: 48bab9e5e41c6d4758bf   movabs   rdx, 0xbf58476d1ce4e5b9
+      0x14c3: 83c107                 add      ecx, 7
+      0x14c6: 48d3c0                 rol      rax, cl
+      0x14c9: 4489c1                 mov      ecx, r8d
+      0x14cc: 480fafc2               imul     rax, rdx
+      0x14d0: 83e107                 and      ecx, 7
+      0x14d3: 4c89ca                 mov      rdx, r9
+      0x14d6: 83c101                 add      ecx, 1
+      0x14d9: 48d3ea                 shr      rdx, cl
+      0x14dc: 4a8d0cc500000000       lea      rcx, [r8*8]
+      0x14e4: 83e178                 and      ecx, 0x78
+      0x14e7: 4831d0                 xor      rax, rdx
+      0x14ea: 4c89ca                 mov      rdx, r9
+      0x14ed: 4883ca01               or       rdx, 1
+      0x14f1: 4801d1                 add      rcx, rdx
+      0x14f4: 31d2                   xor      edx, edx
+      0x14f6: 48f7f1                 div      rcx
+      0x14f9: 4c89d1                 mov      rcx, r10
+      0x14fc: 48c1e20d               shl      rdx, 0xd
+      0x1500: 48f7d1                 not      rcx
+      0x1503: 4831c2                 xor      rdx, rax
+      0x1506: 4c21c9                 and      rcx, r9
+      0x1509: 49f7d1                 not      r9
+      0x150c: 4d09d1                 or       r9, r10
+      0x150f: 4c29c9                 sub      rcx, r9
+      0x1512: 488d0411               lea      rax, [rcx + rdx]
+      0x1516: c3                     ret         ; <-- RET
+
+--- MUT fn_arith_mba (84 raw insns) ---
+     0x4e63a: 4989d1                 mov      r9, rdx
+     0x4e63d: 410fbfc4               movsx    eax, r12w
+     0x4e641: 4889c8                 mov      rax, rcx
+     0x4e644: 410fabf2               bts      r10d, esi
+     0x4e648: 660fa4daa4             shld     dx, bx, 0xa4
+     0x4e64d: 41c0d296               rcl      r10b, 0x96
+     0x4e651: 4889ca                 mov      rdx, rcx
+     0x4e654: 6641ba9438             mov      r10w, 0x3894
+     0x4e659: 84cc                   test     ah, cl
+     0x4e65b: f8                     clc      
+     0x4e65c: 4989ca                 mov      r10, rcx
+     0x4e65f: 66411bcc               sbb      cx, r12w
+     0x4e663: 4102cd                 add      cl, r13b
+     0x4e666: 4c21ca                 and      rdx, r9
+     0x4e669: 4c31c8                 xor      rax, r9
+     0x4e66c: f7d1                   not      ecx
+     0x4e66e: 66411bc9               sbb      cx, r9w
+     0x4e672: 488d0450               lea      rax, [rax + rdx*2]
+     0x4e676: d3e1                   shl      ecx, cl
+     0x4e678: f6d9                   neg      cl
+     0x4e67a: 4489c1                 mov      ecx, r8d
+     0x4e67d: d2e6                   shl      dh, cl
+     0x4e67f: 660facda39             shrd     dx, bx, 0x39
+     0x4e684: 48ba157c4a7fb979379e   movabs   rdx, 0x9e3779b97f4a7c15
+     0x4e68e: 66453bf8               cmp      r15w, r8w
+     0x4e692: 83e11f                 and      ecx, 0x1f
+     0x4e695: 66413be7               cmp      sp, r15w
+     0x4e699: 4831d0                 xor      rax, rdx
+     0x4e69c: 48bab9e5e41c6d4758bf   movabs   rdx, 0xbf58476d1ce4e5b9
+     0x4e6a6: 83c107                 add      ecx, 7
+     0x4e6a9: 48d3c0                 rol      rax, cl
+     0x4e6ac: 4489c1                 mov      ecx, r8d
+     0x4e6af: 480fafc2               imul     rax, rdx
+     0x4e6b3: 80c297                 add      dl, 0x97
+     0x4e6b6: 83e107                 and      ecx, 7
+     0x4e6b9: 4c89ca                 mov      rdx, r9
+     0x4e6bc: f5                     cmc      
+     0x4e6bd: e900000000             jmp      0x14004e6c2
+     0x4e6c2: 83c101                 add      ecx, 1
+     0x4e6c5: 443bf0                 cmp      r14d, eax
+     0x4e6c8: f8                     clc      
+     0x4e6c9: 48d3ea                 shr      rdx, cl
+     0x4e6cc: c0f186                 sal      cl, 0x86
+     0x4e6cf: f9                     stc      
+     0x4e6d0: 4a8d0cc500000000       lea      rcx, [r8*8]
+     0x4e6d8: e900000000             jmp      0x14004e6dd
+     0x4e6dd: 83e178                 and      ecx, 0x78
+     0x4e6e0: 4831d0                 xor      rax, rdx
+     0x4e6e3: 490fbfd5               movsx    rdx, r13w
+     0x4e6e7: 66400fbed4             movsx    dx, spl
+     0x4e6ec: 66410fbdd1             bsr      dx, r9w
+     0x4e6f1: 4c89ca                 mov      rdx, r9
+     0x4e6f4: e902000000             jmp      0x14004e6fb
+     0x4e6fb: 4883ca01               or       rdx, 1
+     0x4e6ff: f5                     cmc      
+     0x4e700: 49f7c0ad03b090         test     r8, -0x6f4ffc53
+     0x4e707: 488d0c11               lea      rcx, [rcx + rdx]
+     0x4e70b: 31d2                   xor      edx, edx
+     0x4e70d: 48f7f1                 div      rcx
+     0x4e710: 4c89d1                 mov      rcx, r10
+     0x4e713: f5                     cmc      
+     0x4e714: 66f7c1b9e8             test     cx, 0xe8b9
+     0x4e719: 403af9                 cmp      dil, cl
+     0x4e71c: 48c1e20d               shl      rdx, 0xd
+     0x4e720: 66f7c2926f             test     dx, 0x6f92
+     0x4e725: f5                     cmc      
+     0x4e726: 48f7d1                 not      rcx
+     0x4e729: f5                     cmc      
+     0x4e72a: 4831c2                 xor      rdx, rax
+     0x4e72d: 32c4                   xor      al, ah
+     0x4e72f: 0fb7c3                 movzx    eax, bx
+     0x4e732: 408ac7                 mov      al, dil
+     0x4e735: 4c21c9                 and      rcx, r9
+     0x4e738: 49f7d1                 not      r9
+     0x4e73b: 4d09d1                 or       r9, r10
+     0x4e73e: f7c69462b306           test     esi, 0x6b36294
+     0x4e744: 4184f2                 test     r10b, sil
+     0x4e747: 4c29c9                 sub      rcx, r9
+     0x4e74a: 0f99c0                 setns    al
+     0x4e74d: 66400fbec5             movsx    ax, bpl
+     0x4e752: 480fbfc3               movsx    rax, bx
+     0x4e756: 488d0411               lea      rax, [rcx + rdx]
+     0x4e75a: e900000000             jmp      0x14004e75f
+     0x4e75f: c3                     ret         ; <-- RET

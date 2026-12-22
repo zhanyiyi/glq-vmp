@@ -1,0 +1,99 @@
+[
+  {
+    "label": "case0_orig_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case0_micro\\case0_orig.exe",
+    "glq": "debug",
+    "invcc": true,
+    "targets": [
+      {"name": "fn_arith_mba", "target": "fn_arith_mba"},
+      {"name": "fn_branch_loop", "target": "fn_branch_loop"},
+      {"name": "fn_switch", "target": "fn_switch"},
+      {"name": "fn_mem_struct", "target": "fn_mem_struct"},
+      {"name": "fn_call_chain", "target": "fn_call_chain"},
+      {"name": "fn_helper", "target": "fn_helper"}
+    ]
+  },
+  {
+    "label": "case0_mut_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case0_micro\\case0_mut.exe",
+    "glq": "debug",
+    "invcc": true,
+    "targets": [
+      {"name": "fn_arith_mba_stub", "target": "fn_arith_mba"},
+      {"name": "fn_arith_mba_vmp0", "target": "0x4e63a"},
+      {"name": "fn_branch_loop_vmp0", "target": "0x4e161"},
+      {"name": "fn_switch_vmp0", "target": "0x521da"},
+      {"name": "fn_mem_struct_vmp0", "target": "0x523fb"},
+      {"name": "fn_call_chain_vmp0", "target": "0x51243"},
+      {"name": "fn_helper_native", "target": "fn_helper"}
+    ]
+  },
+  {
+    "label": "case0_virt_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case0_micro\\case0_virt.exe",
+    "glq": "debug",
+    "invcc": true,
+    "targets": [
+      {"name": "fn_arith_mba_stub", "target": "fn_arith_mba"},
+      {"name": "fn_arith_mba_vmp0", "target": "0x16183"},
+      {"name": "fn_branch_loop_vmp0", "target": "0x11608"},
+      {"name": "fn_switch_vmp0", "target": "0x1fac8"},
+      {"name": "fn_mem_struct_vmp0", "target": "0x11325"},
+      {"name": "fn_call_chain_vmp0", "target": "0x12444"}
+    ]
+  },
+  {
+    "label": "case0_ultra_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case0_micro\\case0_ultra.exe",
+    "glq": "debug",
+    "invcc": true,
+    "targets": [
+      {"name": "fn_arith_mba_stub", "target": "fn_arith_mba"},
+      {"name": "fn_arith_mba_vmp0", "target": "0x2072c"},
+      {"name": "fn_branch_loop_vmp0", "target": "0x19030"},
+      {"name": "fn_switch_vmp0", "target": "0x1f050"},
+      {"name": "fn_mem_struct_vmp0", "target": "0x2259d"},
+      {"name": "fn_call_chain_vmp0", "target": "0x164b8"}
+    ]
+  },
+  {
+    "label": "case0_virt_packed_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case0_micro\\case0_virt_packed.exe",
+    "glq": "debug",
+    "invcc": false,
+    "targets": [
+      {"name": "fn_arith_mba_packed", "target": "fn_arith_mba"},
+      {"name": "entry_point_vmp2", "target": "0x12bf79"}
+    ]
+  },
+  {
+    "label": "case0_orig_rel_v54",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case0_micro\\case0_orig.exe",
+    "glq": "release",
+    "invcc": true,
+    "targets": [
+      {"name": "fn_arith_mba", "target": "fn_arith_mba"},
+      {"name": "fn_switch", "target": "fn_switch"}
+    ]
+  },
+  {
+    "label": "case0_mut_rel_v54",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case0_micro\\case0_mut.exe",
+    "glq": "release",
+    "invcc": true,
+    "targets": [
+      {"name": "fn_arith_mba_vmp0", "target": "0x4e63a"},
+      {"name": "fn_switch_vmp0", "target": "0x521da"}
+    ]
+  },
+  {
+    "label": "case0_virt_rel_v54",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case0_micro\\case0_virt.exe",
+    "glq": "release",
+    "invcc": false,
+    "targets": [
+      {"name": "fn_arith_mba_vmp0", "target": "0x16183"},
+      {"name": "fn_switch_vmp0", "target": "0x1fac8"}
+    ]
+  }
+]

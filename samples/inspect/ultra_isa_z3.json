@@ -1,0 +1,2147 @@
+{
+  "pe": "F:\\0-\u5de5\u5177\u96c6\\vmp\u7814\u7a76\\samples\\case0_micro\\case0_ultra.exe",
+  "table_rva": "0x4be40",
+  "disp_rva": "0x4b9a8",
+  "counts": {
+    "vReadMem32": 2,
+    "vPushVReg8_u16": 5,
+    "vPopVReg8_u16": 1,
+    "vWriteMem16": 4,
+    "vPopVReg16_u16": 1,
+    "vPushVReg16": 2,
+    "vReadMem16": 3,
+    "vNand8": 4,
+    "vPushVReg32": 6,
+    "vPushImm8_stk16": 1,
+    "vReadMem_ES_16": 4,
+    "vMul32": 2,
+    "vPopVSP16": 1,
+    "vPushImm64_stk64": 3,
+    "vPopVSP32": 2,
+    "vImul16": 2,
+    "vReadMem64": 2,
+    "vReadMem_SS_8": 3,
+    "vWriteMem_SS_8": 4,
+    "vNor16": 1,
+    "vShld16": 3,
+    "vReadMem_SS_16": 1,
+    "vShld64": 5,
+    "vPushVReg32_u16": 5,
+    "vPushVSP32": 2,
+    "vNor8": 2,
+    "vPushVReg8": 3,
+    "vImul32": 5,
+    "vAdd64": 2,
+    "vWriteMem_SS_32": 3,
+    "vPopFlags": 4,
+    "vMul64": 4,
+    "vAdd32": 3,
+    "vPopVReg32_u16": 3,
+    "vPushVReg64_u16": 2,
+    "vAdd8": 1,
+    "vShr8": 2,
+    "vShl16": 2,
+    "vReadMem_GS_64": 1,
+    "vPopVReg64_u16": 1,
+    "VM_EXIT": 2,
+    "vShl32": 4,
+    "vBranch_jbe_op1B": 3,
+    "vShr64": 1,
+    "vPushVReg16_u16": 3,
+    "vWriteMem8": 1,
+    "vShld32": 4,
+    "vSub32": 3,
+    "vCpuid": 4,
+    "vWriteMem_SS_16": 3,
+    "vWriteMem64": 2,
+    "vShrd32": 3,
+    "vWriteMem32": 3,
+    "vSub64": 2,
+    "vReadMem8": 3,
+    "vNand16": 4,
+    "vPopVReg64": 3,
+    "vRdtsc": 3,
+    "vJmp": 1,
+    "vDiv32": 6,
+    "vPopVReg8": 1,
+    "vPopVReg32": 4,
+    "vSub16": 3,
+    "vNor64": 3,
+    "vDiv64": 2,
+    "vPushVReg64": 4,
+    "vNand64": 4,
+    "vReadMem_ES_8": 3,
+    "vShl64": 4,
+    "vImul64": 1,
+    "vPushVSP64": 6,
+    "vShr16": 2,
+    "vShrd64": 2,
+    "vShl8": 2,
+    "vPopVReg16": 4,
+    "vReadMem_SS_32": 2,
+    "vShr32": 4,
+    "vBranch_je_op0B": 4,
+    "vWriteMem_SS_64": 3,
+    "vNand32": 3,
+    "vSub8": 2,
+    "vPushImm32_stk32": 3,
+    "vShrd16": 5,
+    "vNor32": 2,
+    "vPushImm16_stk16": 1,
+    "vPushVSP16": 3,
+    "vReadMem_SS_64": 2,
+    "vWriteMem_ES_8": 5,
+    "vAdd16": 3,
+    "vPopVSP64": 4
+  },
+  "isa": {
+    "0": {
+      "opcode": "0x0",
+      "rva": "0x4acea",
+      "cat": "vReadMem32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "push32 *[M8_0]"
+    },
+    "1": {
+      "opcode": "0x1",
+      "rva": "0x49526",
+      "cat": "vPushVReg8_u16",
+      "op_bytes": 2,
+      "rbp_delta": -2,
+      "desc": "push8 vCtx[imm16]"
+    },
+    "2": {
+      "opcode": "0x2",
+      "rva": "0x499ac",
+      "cat": "vPopVReg8_u16",
+      "op_bytes": 2,
+      "rbp_delta": 2,
+      "desc": "vCtx[imm16] = pop8"
+    },
+    "3": {
+      "opcode": "0x3",
+      "rva": "0x496e0",
+      "cat": "vWriteMem16",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "*[M8_0](2B) = M2_1"
+    },
+    "4": {
+      "opcode": "0x4",
+      "rva": "0x4c26f",
+      "cat": "vPopVReg16_u16",
+      "op_bytes": 2,
+      "rbp_delta": 2,
+      "desc": "vCtx[imm16] = pop16"
+    },
+    "5": {
+      "opcode": "0x5",
+      "rva": "0x49060",
+      "cat": "vPushVReg16",
+      "op_bytes": 1,
+      "rbp_delta": -2,
+      "desc": "push16 vCtx[imm8]"
+    },
+    "6": {
+      "opcode": "0x6",
+      "rva": "0x49a03",
+      "cat": "vReadMem16",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push16 *[M8_0]"
+    },
+    "7": {
+      "opcode": "0x7",
+      "rva": "0x4d1a3",
+      "cat": "vNand8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNand8 -> vStk[+2]"
+    },
+    "8": {
+      "opcode": "0x8",
+      "rva": "0x4d7ed",
+      "cat": "vPushVReg32",
+      "op_bytes": 1,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm8]"
+    },
+    "9": {
+      "opcode": "0x9",
+      "rva": "0x496c3",
+      "cat": "vPushImm8_stk16",
+      "op_bytes": 1,
+      "rbp_delta": -2,
+      "desc": "push16 imm8"
+    },
+    "10": {
+      "opcode": "0xa",
+      "rva": "0x494c3",
+      "cat": "vReadMem_ES_16",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push es:[M8_0]"
+    },
+    "11": {
+      "opcode": "0xb",
+      "rva": "0x4ac36",
+      "cat": "vMul32",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['mul32']"
+    },
+    "12": {
+      "opcode": "0xc",
+      "rva": "0x4a0d6",
+      "cat": "vPopVSP16",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vSP = pop16"
+    },
+    "13": {
+      "opcode": "0xd",
+      "rva": "0x4a1e5",
+      "cat": "vPushImm64_stk64",
+      "op_bytes": 8,
+      "rbp_delta": -8,
+      "desc": "push64 imm64"
+    },
+    "14": {
+      "opcode": "0xe",
+      "rva": "0x4a258",
+      "cat": "vPopVSP32",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vSP = pop32"
+    },
+    "15": {
+      "opcode": "0xf",
+      "rva": "0x4cc62",
+      "cat": "vImul16",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['imul16']"
+    },
+    "16": {
+      "opcode": "0x10",
+      "rva": "0x4ba0f",
+      "cat": "vReadMem64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "push64 *[M8_0]"
+    },
+    "17": {
+      "opcode": "0x11",
+      "rva": "0x4baa3",
+      "cat": "vReadMem_SS_8",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push ss:[M8_0]"
+    },
+    "18": {
+      "opcode": "0x12",
+      "rva": "0x4d45c",
+      "cat": "vWriteMem_SS_8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "ss:[M8_0] = M1_1"
+    },
+    "19": {
+      "opcode": "0x13",
+      "rva": "0x4baba",
+      "cat": "vNor16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNor16 -> vStk[+2]"
+    },
+    "20": {
+      "opcode": "0x14",
+      "rva": "0x4c4ee",
+      "cat": "vShld16",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "shld16"
+    },
+    "21": {
+      "opcode": "0x15",
+      "rva": "0x49c0d",
+      "cat": "vReadMem_SS_16",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push ss:[M8_0]"
+    },
+    "22": {
+      "opcode": "0x16",
+      "rva": "0x4a15e",
+      "cat": "vShld64",
+      "op_bytes": 0,
+      "rbp_delta": 2,
+      "desc": "shld64"
+    },
+    "23": {
+      "opcode": "0x17",
+      "rva": "0x4915c",
+      "cat": "vPushVReg32_u16",
+      "op_bytes": 2,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm16]"
+    },
+    "24": {
+      "opcode": "0x18",
+      "rva": "0x4cb80",
+      "cat": "vPushVSP32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "push32 vSP"
+    },
+    "25": {
+      "opcode": "0x19",
+      "rva": "0x4ad28",
+      "cat": "vNor8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNor8 -> vStk[+2]"
+    },
+    "26": {
+      "opcode": "0x1a",
+      "rva": "0x4d704",
+      "cat": "vPushVReg8",
+      "op_bytes": 1,
+      "rbp_delta": -2,
+      "desc": "push8 vCtx[imm8]"
+    },
+    "27": {
+      "opcode": "0x1b",
+      "rva": "0x4a278",
+      "cat": "vImul32",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['imul32']"
+    },
+    "28": {
+      "opcode": "0x1c",
+      "rva": "0x4b5b4",
+      "cat": "vAdd64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vAdd64 -> vStk[+8]"
+    },
+    "29": {
+      "opcode": "0x1d",
+      "rva": "0x4b465",
+      "cat": "vWriteMem_SS_32",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "ss:[M8_0] = M4_2"
+    },
+    "30": {
+      "opcode": "0x1e",
+      "rva": "0x4d4ce",
+      "cat": "vPopFlags",
+      "op_bytes": 0,
+      "rbp_delta": 8,
+      "desc": "RFLAGS = pop64"
+    },
+    "31": {
+      "opcode": "0x1f",
+      "rva": "0x4c469",
+      "cat": "vMul64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['mul64']"
+    },
+    "32": {
+      "opcode": "0x20",
+      "rva": "0x49ae1",
+      "cat": "vAdd32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vAdd32 -> vStk[+4]"
+    },
+    "33": {
+      "opcode": "0x21",
+      "rva": "0x4c844",
+      "cat": "vPopVReg32_u16",
+      "op_bytes": 2,
+      "rbp_delta": 4,
+      "desc": "vCtx[imm16] = pop32"
+    },
+    "34": {
+      "opcode": "0x22",
+      "rva": "0x4c4c6",
+      "cat": "vPushVReg64_u16",
+      "op_bytes": 2,
+      "rbp_delta": -8,
+      "desc": "push64 vCtx[imm16]"
+    },
+    "35": {
+      "opcode": "0x23",
+      "rva": "0x4bbb6",
+      "cat": "vAdd8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vAdd8 -> vStk[+2]"
+    },
+    "36": {
+      "opcode": "0x24",
+      "rva": "0x4b5ee",
+      "cat": "vShr8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shr8"
+    },
+    "37": {
+      "opcode": "0x25",
+      "rva": "0x4d0b5",
+      "cat": "vShl16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl16"
+    },
+    "38": {
+      "opcode": "0x26",
+      "rva": "0x490fc",
+      "cat": "vReadMem_GS_64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "push gs:[M8_0]"
+    },
+    "39": {
+      "opcode": "0x27",
+      "rva": "0x49ac1",
+      "cat": "vPopVReg64_u16",
+      "op_bytes": 2,
+      "rbp_delta": 8,
+      "desc": "vCtx[imm16] = pop64"
+    },
+    "40": {
+      "opcode": "0x28",
+      "rva": "0x4ae3b",
+      "cat": "VM_EXIT",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "restore GPRs+RFLAGS & ret"
+    },
+    "41": {
+      "opcode": "0x29",
+      "rva": "0x4dcc0",
+      "cat": "vShl32",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl32"
+    },
+    "42": {
+      "opcode": "0x2a",
+      "rva": "0x4d4aa",
+      "cat": "vBranch_jbe_op1B",
+      "op_bytes": 1,
+      "rbp_delta": 0,
+      "desc": "br=('jbe', '0x4bddb', '0x4bdcc')"
+    },
+    "43": {
+      "opcode": "0x2b",
+      "rva": "0x4dfd1",
+      "cat": "vShr64",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shr64"
+    },
+    "44": {
+      "opcode": "0x2c",
+      "rva": "0x4a3fb",
+      "cat": "vPushVReg16_u16",
+      "op_bytes": 2,
+      "rbp_delta": -2,
+      "desc": "push16 vCtx[imm16]"
+    },
+    "45": {
+      "opcode": "0x2d",
+      "rva": "0x4dca3",
+      "cat": "vWriteMem8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "*[M8_0](1B) = M1_2"
+    },
+    "46": {
+      "opcode": "0x2e",
+      "rva": "0x4ddce",
+      "cat": "vShld32",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "shld32"
+    },
+    "47": {
+      "opcode": "0x2f",
+      "rva": "0x4c6ae",
+      "cat": "vSub32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vSub32 -> vStk[+4]"
+    },
+    "48": {
+      "opcode": "0x30",
+      "rva": "0x4d559",
+      "cat": "vCpuid",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['cpuid']"
+    },
+    "49": {
+      "opcode": "0x31",
+      "rva": "0x4bc75",
+      "cat": "vWriteMem_SS_16",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "ss:[M8_0] = M2_1"
+    },
+    "50": {
+      "opcode": "0x32",
+      "rva": "0x4c946",
+      "cat": "vWriteMem64",
+      "op_bytes": 0,
+      "rbp_delta": 16,
+      "desc": "*[M8_0](8B) = M8_2"
+    },
+    "51": {
+      "opcode": "0x33",
+      "rva": "0x4bb0a",
+      "cat": "vShrd32",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "shrd32"
+    },
+    "52": {
+      "opcode": "0x34",
+      "rva": "0x4a44a",
+      "cat": "vWriteMem32",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "*[M8_0](4B) = M4_1"
+    },
+    "53": {
+      "opcode": "0x35",
+      "rva": "0x4a989",
+      "cat": "vSub64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vSub64 -> vStk[+8]"
+    },
+    "54": {
+      "opcode": "0x36",
+      "rva": "0x4ca62",
+      "cat": "vReadMem8",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push8 *[M8_0]"
+    },
+    "55": {
+      "opcode": "0x37",
+      "rva": "0x4b682",
+      "cat": "vNand16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNand16 -> vStk[+2]"
+    },
+    "56": {
+      "opcode": "0x38",
+      "rva": "0x4ddf3",
+      "cat": "vPopVReg64",
+      "op_bytes": 1,
+      "rbp_delta": 8,
+      "desc": "vCtx[imm8] = pop64"
+    },
+    "57": {
+      "opcode": "0x39",
+      "rva": "0x4c295",
+      "cat": "vRdtsc",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['rdtsc']"
+    },
+    "58": {
+      "opcode": "0x3a",
+      "rva": "0x4d544",
+      "cat": "vJmp",
+      "op_bytes": 0,
+      "rbp_delta": 8,
+      "desc": "vIP = M8_0"
+    },
+    "59": {
+      "opcode": "0x3b",
+      "rva": "0x4cba4",
+      "cat": "vDiv32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "special=['div32']"
+    },
+    "60": {
+      "opcode": "0x3c",
+      "rva": "0x4af5b",
+      "cat": "vPopVReg8",
+      "op_bytes": 1,
+      "rbp_delta": 2,
+      "desc": "vCtx[imm8] = pop8"
+    },
+    "61": {
+      "opcode": "0x3d",
+      "rva": "0x4af94",
+      "cat": "vPopVReg32",
+      "op_bytes": 1,
+      "rbp_delta": 4,
+      "desc": "vCtx[imm8] = pop32"
+    },
+    "62": {
+      "opcode": "0x3e",
+      "rva": "0x4c30b",
+      "cat": "vSub16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vSub16 -> vStk[+2]"
+    },
+    "63": {
+      "opcode": "0x3f",
+      "rva": "0x4c62a",
+      "cat": "vNor64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vNor64 -> vStk[+8]"
+    },
+    "64": {
+      "opcode": "0x40",
+      "rva": "0x495e7",
+      "cat": "vDiv64",
+      "op_bytes": 0,
+      "rbp_delta": 8,
+      "desc": "special=['div64']"
+    },
+    "65": {
+      "opcode": "0x41",
+      "rva": "0x491b6",
+      "cat": "vPushVReg64",
+      "op_bytes": 1,
+      "rbp_delta": -8,
+      "desc": "push64 vCtx[imm8]"
+    },
+    "66": {
+      "opcode": "0x42",
+      "rva": "0x4a49d",
+      "cat": "vNand64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vNand64 -> vStk[+8]"
+    },
+    "67": {
+      "opcode": "0x43",
+      "rva": "0x4b9c9",
+      "cat": "vReadMem_ES_8",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push es:[M8_0]"
+    },
+    "68": {
+      "opcode": "0x44",
+      "rva": "0x4c407",
+      "cat": "vShl64",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl64"
+    },
+    "69": {
+      "opcode": "0x45",
+      "rva": "0x4abd4",
+      "cat": "vImul64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['imul64']"
+    },
+    "70": {
+      "opcode": "0x46",
+      "rva": "0x4d378",
+      "cat": "vPushVSP64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "push64 vSP"
+    },
+    "71": {
+      "opcode": "0x47",
+      "rva": "0x495aa",
+      "cat": "vShr16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shr16"
+    },
+    "72": {
+      "opcode": "0x48",
+      "rva": "0x49bbd",
+      "cat": "vShrd64",
+      "op_bytes": 0,
+      "rbp_delta": 2,
+      "desc": "shrd64"
+    },
+    "73": {
+      "opcode": "0x49",
+      "rva": "0x4b4ff",
+      "cat": "vShl8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl8"
+    },
+    "74": {
+      "opcode": "0x4a",
+      "rva": "0x4d1eb",
+      "cat": "vPopVReg16",
+      "op_bytes": 1,
+      "rbp_delta": 2,
+      "desc": "vCtx[imm8] = pop16"
+    },
+    "75": {
+      "opcode": "0x4b",
+      "rva": "0x4ad01",
+      "cat": "vReadMem_SS_32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "push ss:[M8_0]"
+    },
+    "76": {
+      "opcode": "0x4c",
+      "rva": "0x4ab72",
+      "cat": "vShr32",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shr32"
+    },
+    "77": {
+      "opcode": "0x4d",
+      "rva": "0x4b813",
+      "cat": "vBranch_je_op0B",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "br=('je', '0x4e0fc', '0x4b83d')"
+    },
+    "78": {
+      "opcode": "0x4e",
+      "rva": "0x4b62e",
+      "cat": "vWriteMem_SS_64",
+      "op_bytes": 0,
+      "rbp_delta": 16,
+      "desc": "ss:[M8_0] = M8_1"
+    },
+    "79": {
+      "opcode": "0x4f",
+      "rva": "0x4b4d4",
+      "cat": "vNand32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vNand32 -> vStk[+4]"
+    },
+    "80": {
+      "opcode": "0x50",
+      "rva": "0x4e233",
+      "cat": "vSub8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vSub8 -> vStk[+2]"
+    },
+    "81": {
+      "opcode": "0x51",
+      "rva": "0x4e217",
+      "cat": "vPushImm32_stk32",
+      "op_bytes": 4,
+      "rbp_delta": -4,
+      "desc": "push32 imm32"
+    },
+    "82": {
+      "opcode": "0x52",
+      "rva": "0x493fe",
+      "cat": "vShrd16",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "shrd16"
+    },
+    "83": {
+      "opcode": "0x53",
+      "rva": "0x4baec",
+      "cat": "vNor32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vNor32 -> vStk[+4]"
+    },
+    "84": {
+      "opcode": "0x54",
+      "rva": "0x4da07",
+      "cat": "vPushImm16_stk16",
+      "op_bytes": 2,
+      "rbp_delta": -2,
+      "desc": "push16 imm16"
+    },
+    "85": {
+      "opcode": "0x55",
+      "rva": "0x4999d",
+      "cat": "vPushVSP16",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "push16 vSP"
+    },
+    "86": {
+      "opcode": "0x56",
+      "rva": "0x4995a",
+      "cat": "vReadMem_SS_64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "push ss:[M8_0]"
+    },
+    "87": {
+      "opcode": "0x57",
+      "rva": "0x4dbe9",
+      "cat": "vWriteMem_ES_8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "es:[M8_0] = M1_2"
+    },
+    "88": {
+      "opcode": "0x58",
+      "rva": "0x4d2b5",
+      "cat": "vAdd16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vAdd16 -> vStk[+2]"
+    },
+    "89": {
+      "opcode": "0x59",
+      "rva": "0x4e1c5",
+      "cat": "vPopVSP64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vSP = pop64"
+    },
+    "90": {
+      "opcode": "0x5a",
+      "rva": "0x4aded",
+      "cat": "vWriteMem16",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "*[M8_0](2B) = M2_1"
+    },
+    "91": {
+      "opcode": "0x5b",
+      "rva": "0x4d9dd",
+      "cat": "vReadMem_SS_32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "push ss:[M8_0]"
+    },
+    "92": {
+      "opcode": "0x5c",
+      "rva": "0x4ba72",
+      "cat": "vPushVReg64",
+      "op_bytes": 1,
+      "rbp_delta": -8,
+      "desc": "push64 vCtx[imm8]"
+    },
+    "93": {
+      "opcode": "0x5d",
+      "rva": "0x4c3c4",
+      "cat": "vNand64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vNand64 -> vStk[+8]"
+    },
+    "94": {
+      "opcode": "0x5e",
+      "rva": "0x49221",
+      "cat": "vPushVReg32",
+      "op_bytes": 1,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm8]"
+    },
+    "95": {
+      "opcode": "0x5f",
+      "rva": "0x4bd61",
+      "cat": "vShrd32",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "shrd32"
+    },
+    "96": {
+      "opcode": "0x60",
+      "rva": "0x4a218",
+      "cat": "vAdd16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vAdd16 -> vStk[+2]"
+    },
+    "97": {
+      "opcode": "0x61",
+      "rva": "0x4b6b8",
+      "cat": "vBranch_jbe_op1B",
+      "op_bytes": 1,
+      "rbp_delta": 0,
+      "desc": "br=('jbe', '0x4c5d9', '0x4c5cb')"
+    },
+    "98": {
+      "opcode": "0x62",
+      "rva": "0x4d22b",
+      "cat": "vWriteMem_ES_8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "es:[M8_0] = M1_1"
+    },
+    "99": {
+      "opcode": "0x63",
+      "rva": "0x4e289",
+      "cat": "vReadMem_ES_8",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push es:[M8_0]"
+    },
+    "100": {
+      "opcode": "0x64",
+      "rva": "0x4da30",
+      "cat": "vNand8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNand8 -> vStk[+2]"
+    },
+    "101": {
+      "opcode": "0x65",
+      "rva": "0x4b766",
+      "cat": "vPushVReg32",
+      "op_bytes": 1,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm8]"
+    },
+    "102": {
+      "opcode": "0x66",
+      "rva": "0x4bb3c",
+      "cat": "vPopFlags",
+      "op_bytes": 0,
+      "rbp_delta": 8,
+      "desc": "RFLAGS = pop64"
+    },
+    "103": {
+      "opcode": "0x67",
+      "rva": "0x49075",
+      "cat": "vShr8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shr8"
+    },
+    "104": {
+      "opcode": "0x68",
+      "rva": "0x4c38c",
+      "cat": "vPopVReg32_u16",
+      "op_bytes": 2,
+      "rbp_delta": 4,
+      "desc": "vCtx[imm16] = pop32"
+    },
+    "105": {
+      "opcode": "0x69",
+      "rva": "0x4c2f6",
+      "cat": "vPushVSP64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "push64 vSP"
+    },
+    "106": {
+      "opcode": "0x6a",
+      "rva": "0x4e301",
+      "cat": "vPushVReg64",
+      "op_bytes": 1,
+      "rbp_delta": -8,
+      "desc": "push64 vCtx[imm8]"
+    },
+    "107": {
+      "opcode": "0x6b",
+      "rva": "0x493e0",
+      "cat": "vReadMem_ES_8",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push es:[M8_0]"
+    },
+    "108": {
+      "opcode": "0x6c",
+      "rva": "0x4d4ff",
+      "cat": "vMul64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['mul64']"
+    },
+    "109": {
+      "opcode": "0x6d",
+      "rva": "0x4979d",
+      "cat": "vReadMem8",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push8 *[M8_0]"
+    },
+    "110": {
+      "opcode": "0x6e",
+      "rva": "0x4d30a",
+      "cat": "vPushVReg8_u16",
+      "op_bytes": 2,
+      "rbp_delta": -2,
+      "desc": "push8 vCtx[imm16]"
+    },
+    "111": {
+      "opcode": "0x6f",
+      "rva": "0x4b6fd",
+      "cat": "vWriteMem_ES_8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "es:[M8_0] = M1_2"
+    },
+    "112": {
+      "opcode": "0x70",
+      "rva": "0x4920b",
+      "cat": "vPopVSP64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vSP = pop64"
+    },
+    "113": {
+      "opcode": "0x71",
+      "rva": "0x4d7d3",
+      "cat": "vWriteMem32",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "*[M8_0](4B) = M4_2"
+    },
+    "114": {
+      "opcode": "0x72",
+      "rva": "0x49bd3",
+      "cat": "vNor64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vNor64 -> vStk[+8]"
+    },
+    "115": {
+      "opcode": "0x73",
+      "rva": "0x4b6e2",
+      "cat": "vPushImm32_stk32",
+      "op_bytes": 4,
+      "rbp_delta": -4,
+      "desc": "push32 imm32"
+    },
+    "116": {
+      "opcode": "0x74",
+      "rva": "0x4c560",
+      "cat": "vShl32",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl32"
+    },
+    "117": {
+      "opcode": "0x75",
+      "rva": "0x4d8e8",
+      "cat": "vShrd16",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "shrd16"
+    },
+    "118": {
+      "opcode": "0x76",
+      "rva": "0x494e6",
+      "cat": "vShr16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shr16"
+    },
+    "119": {
+      "opcode": "0x77",
+      "rva": "0x49a26",
+      "cat": "vSub32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vSub32 -> vStk[+4]"
+    },
+    "120": {
+      "opcode": "0x78",
+      "rva": "0x49b30",
+      "cat": "vPushVSP64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "push64 vSP"
+    },
+    "121": {
+      "opcode": "0x79",
+      "rva": "0x4b58a",
+      "cat": "vShr32",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shr32"
+    },
+    "122": {
+      "opcode": "0x7a",
+      "rva": "0x4c900",
+      "cat": "vShl16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl16"
+    },
+    "123": {
+      "opcode": "0x7b",
+      "rva": "0x4b042",
+      "cat": "vPushImm64_stk64",
+      "op_bytes": 8,
+      "rbp_delta": -8,
+      "desc": "push64 imm64"
+    },
+    "124": {
+      "opcode": "0x7c",
+      "rva": "0x4a311",
+      "cat": "vReadMem_ES_16",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push es:[M8_0]"
+    },
+    "125": {
+      "opcode": "0x7d",
+      "rva": "0x49652",
+      "cat": "vShl64",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl64"
+    },
+    "126": {
+      "opcode": "0x7e",
+      "rva": "0x4a943",
+      "cat": "vNor64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vNor64 -> vStk[+8]"
+    },
+    "127": {
+      "opcode": "0x7f",
+      "rva": "0x4b71b",
+      "cat": "vPushVSP32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "push32 vSP"
+    },
+    "128": {
+      "opcode": "0x80",
+      "rva": "0x4d2e2",
+      "cat": "vPopVReg64",
+      "op_bytes": 1,
+      "rbp_delta": 8,
+      "desc": "vCtx[imm8] = pop64"
+    },
+    "129": {
+      "opcode": "0x81",
+      "rva": "0x4adb4",
+      "cat": "vReadMem16",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push16 *[M8_0]"
+    },
+    "130": {
+      "opcode": "0x82",
+      "rva": "0x4d3c0",
+      "cat": "vShrd16",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "shrd16"
+    },
+    "131": {
+      "opcode": "0x83",
+      "rva": "0x49a8b",
+      "cat": "vWriteMem_SS_8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "ss:[M8_0] = M1_1"
+    },
+    "132": {
+      "opcode": "0x84",
+      "rva": "0x4dba9",
+      "cat": "vNand8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNand8 -> vStk[+2]"
+    },
+    "133": {
+      "opcode": "0x85",
+      "rva": "0x4c9a9",
+      "cat": "vShrd16",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "shrd16"
+    },
+    "134": {
+      "opcode": "0x86",
+      "rva": "0x4a0ef",
+      "cat": "vPushVReg16",
+      "op_bytes": 1,
+      "rbp_delta": -2,
+      "desc": "push16 vCtx[imm8]"
+    },
+    "135": {
+      "opcode": "0x87",
+      "rva": "0x4cadb",
+      "cat": "vShld16",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "shld16"
+    },
+    "136": {
+      "opcode": "0x88",
+      "rva": "0x4df45",
+      "cat": "vMul32",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['mul32']"
+    },
+    "137": {
+      "opcode": "0x89",
+      "rva": "0x4aae0",
+      "cat": "vBranch_je_op0B",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "br=('je', '0x4c5b2', '0x4ab11')"
+    },
+    "138": {
+      "opcode": "0x8a",
+      "rva": "0x49a4e",
+      "cat": "vAdd32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vAdd32 -> vStk[+4]"
+    },
+    "139": {
+      "opcode": "0x8b",
+      "rva": "0x4ca83",
+      "cat": "vPopVReg32_u16",
+      "op_bytes": 2,
+      "rbp_delta": 4,
+      "desc": "vCtx[imm16] = pop32"
+    },
+    "140": {
+      "opcode": "0x8c",
+      "rva": "0x4dd78",
+      "cat": "vPopFlags",
+      "op_bytes": 0,
+      "rbp_delta": 8,
+      "desc": "RFLAGS = pop64"
+    },
+    "141": {
+      "opcode": "0x8d",
+      "rva": "0x4e1d9",
+      "cat": "vNand8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNand8 -> vStk[+2]"
+    },
+    "142": {
+      "opcode": "0x8e",
+      "rva": "0x4ad98",
+      "cat": "vPushVReg16_u16",
+      "op_bytes": 2,
+      "rbp_delta": -2,
+      "desc": "push16 vCtx[imm16]"
+    },
+    "143": {
+      "opcode": "0x8f",
+      "rva": "0x4e04e",
+      "cat": "vWriteMem_SS_16",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "ss:[M8_0] = M2_1"
+    },
+    "144": {
+      "opcode": "0x90",
+      "rva": "0x49b96",
+      "cat": "vShld16",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "shld16"
+    },
+    "145": {
+      "opcode": "0x91",
+      "rva": "0x4aa53",
+      "cat": "vDiv32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "special=['div32']"
+    },
+    "146": {
+      "opcode": "0x92",
+      "rva": "0x4d743",
+      "cat": "vWriteMem_SS_64",
+      "op_bytes": 0,
+      "rbp_delta": 16,
+      "desc": "ss:[M8_0] = M8_1"
+    },
+    "147": {
+      "opcode": "0x93",
+      "rva": "0x4c92f",
+      "cat": "vReadMem16",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push16 *[M8_0]"
+    },
+    "148": {
+      "opcode": "0x94",
+      "rva": "0x4e0aa",
+      "cat": "vWriteMem_SS_8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "ss:[M8_0] = M1_1"
+    },
+    "149": {
+      "opcode": "0x95",
+      "rva": "0x4b869",
+      "cat": "vPushVReg32",
+      "op_bytes": 1,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm8]"
+    },
+    "150": {
+      "opcode": "0x96",
+      "rva": "0x4e2be",
+      "cat": "vNand16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNand16 -> vStk[+2]"
+    },
+    "151": {
+      "opcode": "0x97",
+      "rva": "0x4c873",
+      "cat": "vShl64",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl64"
+    },
+    "152": {
+      "opcode": "0x98",
+      "rva": "0x4df94",
+      "cat": "vDiv32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "special=['div32']"
+    },
+    "153": {
+      "opcode": "0x99",
+      "rva": "0x4aa2d",
+      "cat": "vPushVReg32_u16",
+      "op_bytes": 2,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm16]"
+    },
+    "154": {
+      "opcode": "0x9a",
+      "rva": "0x4dc69",
+      "cat": "vShl32",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl32"
+    },
+    "155": {
+      "opcode": "0x9b",
+      "rva": "0x4b563",
+      "cat": "vPopVSP32",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vSP = pop32"
+    },
+    "156": {
+      "opcode": "0x9c",
+      "rva": "0x4c6fb",
+      "cat": "vBranch_je_op0B",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "br=('je', '0x4a93c', '0x4c725')"
+    },
+    "157": {
+      "opcode": "0x9d",
+      "rva": "0x49b3d",
+      "cat": "vWriteMem16",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "*[M8_0](2B) = M2_2"
+    },
+    "158": {
+      "opcode": "0x9e",
+      "rva": "0x4d419",
+      "cat": "vWriteMem_SS_64",
+      "op_bytes": 0,
+      "rbp_delta": 16,
+      "desc": "ss:[M8_0] = M8_1"
+    },
+    "159": {
+      "opcode": "0x9f",
+      "rva": "0x49612",
+      "cat": "vSub16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vSub16 -> vStk[+2]"
+    },
+    "160": {
+      "opcode": "0xa0",
+      "rva": "0x4a3e6",
+      "cat": "vAdd32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vAdd32 -> vStk[+4]"
+    },
+    "161": {
+      "opcode": "0xa1",
+      "rva": "0x4daf4",
+      "cat": "vPopVReg32",
+      "op_bytes": 1,
+      "rbp_delta": 4,
+      "desc": "vCtx[imm8] = pop32"
+    },
+    "162": {
+      "opcode": "0xa2",
+      "rva": "0x4b539",
+      "cat": "vPushVSP64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "push64 vSP"
+    },
+    "163": {
+      "opcode": "0xa3",
+      "rva": "0x4aec2",
+      "cat": "vShld64",
+      "op_bytes": 0,
+      "rbp_delta": 2,
+      "desc": "shld64"
+    },
+    "164": {
+      "opcode": "0xa4",
+      "rva": "0x4bcda",
+      "cat": "vReadMem_SS_8",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push ss:[M8_0]"
+    },
+    "165": {
+      "opcode": "0xa5",
+      "rva": "0x4a119",
+      "cat": "vImul32",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['imul32']"
+    },
+    "166": {
+      "opcode": "0xa6",
+      "rva": "0x4dc17",
+      "cat": "vPushVReg32",
+      "op_bytes": 1,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm8]"
+    },
+    "167": {
+      "opcode": "0xa7",
+      "rva": "0x490e8",
+      "cat": "vPopVSP64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vSP = pop64"
+    },
+    "168": {
+      "opcode": "0xa8",
+      "rva": "0x4956e",
+      "cat": "vShld32",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "shld32"
+    },
+    "169": {
+      "opcode": "0xa9",
+      "rva": "0x4b4a0",
+      "cat": "vPopVReg64",
+      "op_bytes": 1,
+      "rbp_delta": 8,
+      "desc": "vCtx[imm8] = pop64"
+    },
+    "170": {
+      "opcode": "0xaa",
+      "rva": "0x4da4c",
+      "cat": "vWriteMem_SS_16",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "ss:[M8_0] = M2_2"
+    },
+    "171": {
+      "opcode": "0xab",
+      "rva": "0x4cc35",
+      "cat": "vDiv32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "special=['div32']"
+    },
+    "172": {
+      "opcode": "0xac",
+      "rva": "0x49423",
+      "cat": "vShr32",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shr32"
+    },
+    "173": {
+      "opcode": "0xad",
+      "rva": "0x4ad4d",
+      "cat": "vImul32",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['imul32']"
+    },
+    "174": {
+      "opcode": "0xae",
+      "rva": "0x498ac",
+      "cat": "VM_EXIT",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "restore GPRs+RFLAGS & ret"
+    },
+    "175": {
+      "opcode": "0xaf",
+      "rva": "0x4d0e8",
+      "cat": "vShrd32",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "shrd32"
+    },
+    "176": {
+      "opcode": "0xb0",
+      "rva": "0x4be30",
+      "cat": "vWriteMem_SS_32",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "ss:[M8_0] = M4_2"
+    },
+    "177": {
+      "opcode": "0xb1",
+      "rva": "0x4bdaf",
+      "cat": "vShld32",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "shld32"
+    },
+    "178": {
+      "opcode": "0xb2",
+      "rva": "0x4dc4f",
+      "cat": "vWriteMem_SS_32",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "ss:[M8_0] = M4_1"
+    },
+    "179": {
+      "opcode": "0xb3",
+      "rva": "0x493a4",
+      "cat": "vBranch_je_op0B",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "br=('je', '0x4e387', '0x4d619')"
+    },
+    "180": {
+      "opcode": "0xb4",
+      "rva": "0x4bb7d",
+      "cat": "vShrd64",
+      "op_bytes": 0,
+      "rbp_delta": 2,
+      "desc": "shrd64"
+    },
+    "181": {
+      "opcode": "0xb5",
+      "rva": "0x4c49e",
+      "cat": "vShld64",
+      "op_bytes": 0,
+      "rbp_delta": 2,
+      "desc": "shld64"
+    },
+    "182": {
+      "opcode": "0xb6",
+      "rva": "0x4e169",
+      "cat": "vMul64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['mul64']"
+    },
+    "183": {
+      "opcode": "0xb7",
+      "rva": "0x4e3de",
+      "cat": "vPushVSP16",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "push16 vSP"
+    },
+    "184": {
+      "opcode": "0xb8",
+      "rva": "0x4d125",
+      "cat": "vShl8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl8"
+    },
+    "185": {
+      "opcode": "0xb9",
+      "rva": "0x4acd9",
+      "cat": "vRdtsc",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['rdtsc']"
+    },
+    "186": {
+      "opcode": "0xba",
+      "rva": "0x4cb28",
+      "cat": "vCpuid",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['cpuid']"
+    },
+    "187": {
+      "opcode": "0xbb",
+      "rva": "0x4bc06",
+      "cat": "vShld32",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "shld32"
+    },
+    "188": {
+      "opcode": "0xbc",
+      "rva": "0x4b7a9",
+      "cat": "vShr32",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shr32"
+    },
+    "189": {
+      "opcode": "0xbd",
+      "rva": "0x4cb10",
+      "cat": "vCpuid",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['cpuid']"
+    },
+    "190": {
+      "opcode": "0xbe",
+      "rva": "0x4d8a4",
+      "cat": "vPushVReg16_u16",
+      "op_bytes": 2,
+      "rbp_delta": -2,
+      "desc": "push16 vCtx[imm16]"
+    },
+    "191": {
+      "opcode": "0xbf",
+      "rva": "0x4b65f",
+      "cat": "vReadMem64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "push64 *[M8_0]"
+    },
+    "192": {
+      "opcode": "0xc0",
+      "rva": "0x4c8a4",
+      "cat": "vSub8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vSub8 -> vStk[+2]"
+    },
+    "193": {
+      "opcode": "0xc1",
+      "rva": "0x4c36f",
+      "cat": "vPushVReg32_u16",
+      "op_bytes": 2,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm16]"
+    },
+    "194": {
+      "opcode": "0xc2",
+      "rva": "0x4dd02",
+      "cat": "vNand64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vNand64 -> vStk[+8]"
+    },
+    "195": {
+      "opcode": "0xc3",
+      "rva": "0x4e10e",
+      "cat": "vPushVReg8",
+      "op_bytes": 1,
+      "rbp_delta": -2,
+      "desc": "push8 vCtx[imm8]"
+    },
+    "196": {
+      "opcode": "0xc4",
+      "rva": "0x4aff0",
+      "cat": "vCpuid",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['cpuid']"
+    },
+    "197": {
+      "opcode": "0xc5",
+      "rva": "0x4c3e3",
+      "cat": "vImul32",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['imul32']"
+    },
+    "198": {
+      "opcode": "0xc6",
+      "rva": "0x4a2e6",
+      "cat": "vNand16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNand16 -> vStk[+2]"
+    },
+    "199": {
+      "opcode": "0xc7",
+      "rva": "0x496fa",
+      "cat": "vPopVReg32",
+      "op_bytes": 1,
+      "rbp_delta": 4,
+      "desc": "vCtx[imm8] = pop32"
+    },
+    "200": {
+      "opcode": "0xc8",
+      "rva": "0x4a199",
+      "cat": "vNor8",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNor8 -> vStk[+2]"
+    },
+    "201": {
+      "opcode": "0xc9",
+      "rva": "0x4b78c",
+      "cat": "vAdd64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vAdd64 -> vStk[+8]"
+    },
+    "202": {
+      "opcode": "0xca",
+      "rva": "0x4dd47",
+      "cat": "vImul32",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['imul32']"
+    },
+    "203": {
+      "opcode": "0xcb",
+      "rva": "0x4cb00",
+      "cat": "vReadMem_SS_64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "push ss:[M8_0]"
+    },
+    "204": {
+      "opcode": "0xcc",
+      "rva": "0x4a0b2",
+      "cat": "vPushVReg8_u16",
+      "op_bytes": 2,
+      "rbp_delta": -2,
+      "desc": "push8 vCtx[imm16]"
+    },
+    "205": {
+      "opcode": "0xcd",
+      "rva": "0x4d677",
+      "cat": "vPopVReg16",
+      "op_bytes": 1,
+      "rbp_delta": 2,
+      "desc": "vCtx[imm8] = pop16"
+    },
+    "206": {
+      "opcode": "0xce",
+      "rva": "0x4d38c",
+      "cat": "vDiv32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "special=['div32']"
+    },
+    "207": {
+      "opcode": "0xcf",
+      "rva": "0x4d0de",
+      "cat": "vPopVSP64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vSP = pop64"
+    },
+    "208": {
+      "opcode": "0xd0",
+      "rva": "0x494a0",
+      "cat": "vNand32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vNand32 -> vStk[+4]"
+    },
+    "209": {
+      "opcode": "0xd1",
+      "rva": "0x4948c",
+      "cat": "vNand32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vNand32 -> vStk[+4]"
+    },
+    "210": {
+      "opcode": "0xd2",
+      "rva": "0x49269",
+      "cat": "vReadMem_ES_16",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push es:[M8_0]"
+    },
+    "211": {
+      "opcode": "0xd3",
+      "rva": "0x4bbd7",
+      "cat": "vPopVReg16",
+      "op_bytes": 1,
+      "rbp_delta": 2,
+      "desc": "vCtx[imm8] = pop16"
+    },
+    "212": {
+      "opcode": "0xd4",
+      "rva": "0x4c973",
+      "cat": "vImul16",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['imul16']"
+    },
+    "213": {
+      "opcode": "0xd5",
+      "rva": "0x4a068",
+      "cat": "vPushVSP16",
+      "op_bytes": 0,
+      "rbp_delta": -2,
+      "desc": "push16 vSP"
+    },
+    "214": {
+      "opcode": "0xd6",
+      "rva": "0x4da99",
+      "cat": "vPushVSP64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "push64 vSP"
+    },
+    "215": {
+      "opcode": "0xd7",
+      "rva": "0x49370",
+      "cat": "vPushVReg8",
+      "op_bytes": 1,
+      "rbp_delta": -2,
+      "desc": "push8 vCtx[imm8]"
+    },
+    "216": {
+      "opcode": "0xd8",
+      "rva": "0x4d93a",
+      "cat": "vMul64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['mul64']"
+    },
+    "217": {
+      "opcode": "0xd9",
+      "rva": "0x4d166",
+      "cat": "vPushVSP64",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "push64 vSP"
+    },
+    "218": {
+      "opcode": "0xda",
+      "rva": "0x4d578",
+      "cat": "vWriteMem_SS_8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "ss:[M8_0] = M1_1"
+    },
+    "219": {
+      "opcode": "0xdb",
+      "rva": "0x4c8c6",
+      "cat": "vShl64",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl64"
+    },
+    "220": {
+      "opcode": "0xdc",
+      "rva": "0x4981f",
+      "cat": "vNand64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vNand64 -> vStk[+8]"
+    },
+    "221": {
+      "opcode": "0xdd",
+      "rva": "0x4cbe5",
+      "cat": "vSub16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vSub16 -> vStk[+2]"
+    },
+    "222": {
+      "opcode": "0xde",
+      "rva": "0x4e1a4",
+      "cat": "vPushVReg32",
+      "op_bytes": 1,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm8]"
+    },
+    "223": {
+      "opcode": "0xdf",
+      "rva": "0x4c65b",
+      "cat": "vPopVReg16",
+      "op_bytes": 1,
+      "rbp_delta": 2,
+      "desc": "vCtx[imm8] = pop16"
+    },
+    "224": {
+      "opcode": "0xe0",
+      "rva": "0x4e347",
+      "cat": "vAdd16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vAdd16 -> vStk[+2]"
+    },
+    "225": {
+      "opcode": "0xe1",
+      "rva": "0x49122",
+      "cat": "vPushVReg32_u16",
+      "op_bytes": 2,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm16]"
+    },
+    "226": {
+      "opcode": "0xe2",
+      "rva": "0x4dedb",
+      "cat": "vPushVReg8_u16",
+      "op_bytes": 2,
+      "rbp_delta": -2,
+      "desc": "push8 vCtx[imm16]"
+    },
+    "227": {
+      "opcode": "0xe3",
+      "rva": "0x4ba21",
+      "cat": "vNand16",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "vNand16 -> vStk[+2]"
+    },
+    "228": {
+      "opcode": "0xe4",
+      "rva": "0x4bd8f",
+      "cat": "vPushImm32_stk32",
+      "op_bytes": 4,
+      "rbp_delta": -4,
+      "desc": "push32 imm32"
+    },
+    "229": {
+      "opcode": "0xe5",
+      "rva": "0x4b64b",
+      "cat": "vWriteMem32",
+      "op_bytes": 0,
+      "rbp_delta": 12,
+      "desc": "*[M8_0](4B) = M4_1"
+    },
+    "230": {
+      "opcode": "0xe6",
+      "rva": "0x49a5d",
+      "cat": "vRdtsc",
+      "op_bytes": 0,
+      "rbp_delta": -8,
+      "desc": "special=['rdtsc']"
+    },
+    "231": {
+      "opcode": "0xe7",
+      "rva": "0x4a324",
+      "cat": "vWriteMem64",
+      "op_bytes": 0,
+      "rbp_delta": 16,
+      "desc": "*[M8_0](8B) = M8_1"
+    },
+    "232": {
+      "opcode": "0xe8",
+      "rva": "0x4d5e5",
+      "cat": "vDiv32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "special=['div32']"
+    },
+    "233": {
+      "opcode": "0xe9",
+      "rva": "0x4a2af",
+      "cat": "vNor32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vNor32 -> vStk[+4]"
+    },
+    "234": {
+      "opcode": "0xea",
+      "rva": "0x4d59f",
+      "cat": "vShl32",
+      "op_bytes": 0,
+      "rbp_delta": -6,
+      "desc": "shl32"
+    },
+    "235": {
+      "opcode": "0xeb",
+      "rva": "0x4dd9c",
+      "cat": "vWriteMem16",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "*[M8_0](2B) = M2_1"
+    },
+    "236": {
+      "opcode": "0xec",
+      "rva": "0x49c37",
+      "cat": "vPopFlags",
+      "op_bytes": 0,
+      "rbp_delta": 8,
+      "desc": "RFLAGS = pop64"
+    },
+    "237": {
+      "opcode": "0xed",
+      "rva": "0x4c7a5",
+      "cat": "vPushVReg64_u16",
+      "op_bytes": 2,
+      "rbp_delta": -8,
+      "desc": "push64 vCtx[imm16]"
+    },
+    "238": {
+      "opcode": "0xee",
+      "rva": "0x490cb",
+      "cat": "vReadMem_ES_16",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push es:[M8_0]"
+    },
+    "239": {
+      "opcode": "0xef",
+      "rva": "0x4a36c",
+      "cat": "vPushVReg32_u16",
+      "op_bytes": 2,
+      "rbp_delta": -4,
+      "desc": "push32 vCtx[imm16]"
+    },
+    "240": {
+      "opcode": "0xf0",
+      "rva": "0x4af09",
+      "cat": "vPushImm64_stk64",
+      "op_bytes": 8,
+      "rbp_delta": -8,
+      "desc": "push64 imm64"
+    },
+    "241": {
+      "opcode": "0xf1",
+      "rva": "0x49146",
+      "cat": "vShrd16",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "shrd16"
+    },
+    "242": {
+      "opcode": "0xf2",
+      "rva": "0x4d75e",
+      "cat": "vPushVReg8_u16",
+      "op_bytes": 2,
+      "rbp_delta": -2,
+      "desc": "push8 vCtx[imm16]"
+    },
+    "243": {
+      "opcode": "0xf3",
+      "rva": "0x4bb57",
+      "cat": "vDiv64",
+      "op_bytes": 0,
+      "rbp_delta": 8,
+      "desc": "special=['div64']"
+    },
+    "244": {
+      "opcode": "0xf4",
+      "rva": "0x4aa85",
+      "cat": "vShld64",
+      "op_bytes": 0,
+      "rbp_delta": 2,
+      "desc": "shld64"
+    },
+    "245": {
+      "opcode": "0xf5",
+      "rva": "0x497c2",
+      "cat": "vBranch_jbe_op1B",
+      "op_bytes": 1,
+      "rbp_delta": 0,
+      "desc": "br=('jbe', '0x4d6c0', '0x4d6aa')"
+    },
+    "246": {
+      "opcode": "0xf6",
+      "rva": "0x4c597",
+      "cat": "vReadMem_SS_8",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push ss:[M8_0]"
+    },
+    "247": {
+      "opcode": "0xf7",
+      "rva": "0x49741",
+      "cat": "vPopVReg32",
+      "op_bytes": 1,
+      "rbp_delta": 4,
+      "desc": "vCtx[imm8] = pop32"
+    },
+    "248": {
+      "opcode": "0xf8",
+      "rva": "0x4de23",
+      "cat": "vWriteMem_ES_8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "es:[M8_0] = M1_1"
+    },
+    "249": {
+      "opcode": "0xf9",
+      "rva": "0x4de43",
+      "cat": "vSub32",
+      "op_bytes": 0,
+      "rbp_delta": -4,
+      "desc": "vSub32 -> vStk[+4]"
+    },
+    "250": {
+      "opcode": "0xfa",
+      "rva": "0x4e077",
+      "cat": "vShld64",
+      "op_bytes": 0,
+      "rbp_delta": 2,
+      "desc": "shld64"
+    },
+    "251": {
+      "opcode": "0xfb",
+      "rva": "0x4a504",
+      "cat": "vReadMem8",
+      "op_bytes": 0,
+      "rbp_delta": 6,
+      "desc": "push8 *[M8_0]"
+    },
+    "252": {
+      "opcode": "0xfc",
+      "rva": "0x4d245",
+      "cat": "vPushVReg64",
+      "op_bytes": 1,
+      "rbp_delta": -8,
+      "desc": "push64 vCtx[imm8]"
+    },
+    "253": {
+      "opcode": "0xfd",
+      "rva": "0x4aba9",
+      "cat": "vReadMem32",
+      "op_bytes": 0,
+      "rbp_delta": 4,
+      "desc": "push32 *[M8_0]"
+    },
+    "254": {
+      "opcode": "0xfe",
+      "rva": "0x4d43c",
+      "cat": "vSub64",
+      "op_bytes": 0,
+      "rbp_delta": 0,
+      "desc": "vSub64 -> vStk[+8]"
+    },
+    "255": {
+      "opcode": "0xff",
+      "rva": "0x4cac2",
+      "cat": "vWriteMem_ES_8",
+      "op_bytes": 0,
+      "rbp_delta": 10,
+      "desc": "es:[M8_0] = M1_1"
+    }
+  }
+}

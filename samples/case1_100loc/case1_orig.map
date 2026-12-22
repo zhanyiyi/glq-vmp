@@ -1,0 +1,1509 @@
+Archive member included to satisfy reference by file (symbol)
+
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__main)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-natstart.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__native_startup_lock)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-wildcard.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_dowildcard)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_setargv)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-_newmode.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_newmode)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__mingw_initltssuo_force)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xncommod.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_commode)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__xc_z)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-merr.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_matherr)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xthdloc.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__globallocalestatus)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-mingw_helpers.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__mingw_app_type)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_pei386_runtime_relocator)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-usermatherr.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__mingw_setusermatherr)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xtxtmode.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_fmode)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-crt_handler.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_gnu_exception_handler)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o) (__mingw_TLScallback)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsmcrt.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o) (_CRT_MT)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (exit)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-CRT_fp10.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_fpreset)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc-list.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (__RUNTIME_PSEUDO_RELOC_LIST__)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pesect.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (__mingw_GetSectionForAddress)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (___chkstk_ms)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-gccmain.o) (__DTOR_LIST__)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingwex.a(lib64_libmingwex_a-mingw_matherr.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_MINGW_INSTALL_DEBUG_MATHERR)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_vfprintf.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (vfprintf)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_printf.o)
+                              F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o (printf)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_fprintf.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-merr.o) (fprintf)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt___local_stdio_printf_options.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_vfprintf.o) (__local_stdio_printf_options)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__p___initenv.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__p___initenv)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_amsg_exit.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_amsg_exit)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__getmainargs)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00163.o)
+                              F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o (strcmp)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00168.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (strlen)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00171.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pesect.o) (strncmp)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00163.o) (_head_lib64_libapi_ms_win_crt_string_l1_1_0_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0h.o) (__lib64_libapi_ms_win_crt_string_l1_1_0_a_iname)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00000.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__acrt_iob_func)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00001.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__p__commode)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00002.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__p__fmode)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00003.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_vfprintf.o) (__stdio_common_vfprintf)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00156.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (fflush)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00195.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (setvbuf)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00000.o) (_head_lib64_libapi_ms_win_crt_stdio_l1_1_0_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0h.o) (__lib64_libapi_ms_win_crt_stdio_l1_1_0_a_iname)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00004.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o) (__p___argc)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00005.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o) (__p___argv)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00022.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_cexit)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00024.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o) (_configure_narrow_argv)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00030.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_crt_atexit)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00035.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o) (__imp__exit)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00051.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o) (_initialize_narrow_environment)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00054.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__set_app_type)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00056.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_initterm)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00057.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_initterm_e)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00073.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_set_invalid_parameter_handler)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00086.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (abort)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00087.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o) (__imp_exit)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00101.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-crt_handler.o) (signal)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00004.o) (_head_lib64_libapi_ms_win_crt_runtime_l1_1_0_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0h.o) (__lib64_libapi_ms_win_crt_runtime_l1_1_0_a_iname)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s00012.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__C_specific_handler)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s01088.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (memcpy)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s00012.o) (_head_lib64_libapi_ms_win_crt_private_l1_1_0_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0h.o) (__lib64_libapi_ms_win_crt_private_l1_1_0_a_iname)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0s00009.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-usermatherr.o) (__setusermatherr)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0s00009.o) (_head_lib64_libapi_ms_win_crt_math_l1_1_0_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0h.o) (__lib64_libapi_ms_win_crt_math_l1_1_0_a_iname)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0s00009.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (_configthreadlocale)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0s00009.o) (_head_lib64_libapi_ms_win_crt_locale_l1_1_0_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0h.o) (__lib64_libapi_ms_win_crt_locale_l1_1_0_a_iname)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00023.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o) (_set_new_mode)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00024.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o) (calloc)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00025.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o) (free)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00026.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (malloc)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00023.o) (_head_lib64_libapi_ms_win_crt_heap_l1_1_0_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0h.o) (__lib64_libapi_ms_win_crt_heap_l1_1_0_a_iname)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0s00000.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o) (__p__environ)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0s00000.o) (_head_lib64_libapi_ms_win_crt_environment_l1_1_0_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0h.o) (__lib64_libapi_ms_win_crt_environment_l1_1_0_a_iname)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0s00102.o)
+                              F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o (strtoul)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0s00102.o) (_head_lib64_libapi_ms_win_crt_convert_l1_1_0_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0h.o) (__lib64_libapi_ms_win_crt_convert_l1_1_0_a_iname)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__initenv.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__p___initenv.o) (__imp___initenv)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01535.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (__imp_VirtualQuery)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01533.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (__imp_VirtualProtect)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01485.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o) (__imp_TlsGetValue)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01449.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__imp_Sleep)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01433.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o (__imp_SetUnhandledExceptionFilter)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01162.o)
+                              F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o (__imp_QueryPerformanceFrequency)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01161.o)
+                              F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o (__imp_QueryPerformanceCounter)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01012.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o) (__imp_LeaveCriticalSection)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00918.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o) (__imp_InitializeCriticalSection)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00648.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o) (__imp_GetLastError)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00333.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o) (__imp_EnterCriticalSection)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00295.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o) (__imp_DeleteCriticalSection)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32h.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01535.o) (_head_lib64_libkernel32_a)
+D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32t.o)
+                              D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32h.o) (__lib64_libkernel32_a_iname)
+
+Discarded input sections
+
+ .rdata$.refptr.__ImageBase
+                0x0000000000000000       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .rdata$.refptr.__ImageBase
+                0x0000000000000000       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pesect.o)
+ .rdata$.refptr.__imp__exit
+                0x0000000000000000       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_amsg_exit.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+                0x0000000140000000                __image_base__ = 0x140000000
+                0x0000000000000000                __dll__ = 0x0
+                0x0000000140000000                __ImageBase = 0x140000000
+                0x0000000000001000                __section_alignment__ = 0x1000
+                0x0000000000000200                __file_alignment__ = 0x200
+                0x0000000000000004                __major_os_version__ = 0x4
+                0x0000000000000000                __minor_os_version__ = 0x0
+                0x0000000000000000                __major_image_version__ = 0x0
+                0x0000000000000000                __minor_image_version__ = 0x0
+                0x0000000000000005                __major_subsystem_version__ = 0x5
+                0x0000000000000002                __minor_subsystem_version__ = 0x2
+                0x0000000000000003                __subsystem__ = 0x3
+                0x0000000000200000                __size_of_stack_reserve__ = 0x200000
+                0x0000000000001000                __size_of_stack_commit__ = 0x1000
+                0x0000000000100000                __size_of_heap_reserve__ = 0x100000
+                0x0000000000001000                __size_of_heap_commit__ = 0x1000
+                0x0000000000000000                __loader_flags__ = 0x0
+                0x0000000000000160                __dll_characteristics__ = 0x160
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o
+LOAD F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+LOAD F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+LOAD case1.def
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc_eh.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingwex.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libadvapi32.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libshell32.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libuser32.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libiconv.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc_eh.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingwex.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a
+LOAD D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+                0x0000000000000480                . = SIZEOF_HEADERS
+                0x0000000000001000                . = ALIGN (__section_alignment__)
+
+.text           0x0000000140001000     0x2800
+ *(SORT_NONE(.init))
+ *(.text)
+ .text          0x0000000140001000      0x470 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140001420                WinMainCRTStartup
+                0x0000000140001440                mainCRTStartup
+                0x0000000140001460                atexit
+ .text          0x0000000140001470       0x20 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o
+                0x0000000140001470                __gcc_register_frame
+                0x0000000140001480                __gcc_deregister_frame
+ *fill*         0x0000000140001490       0x30 
+ .text          0x00000001400014c0      0x3c0 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .text          0x0000000140001880      0x700 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+                0x0000000140001880                sha256_transform
+                0x0000000140001ce0                sha256_init
+                0x0000000140001d10                sha256_update
+                0x0000000140001da0                sha256_final
+ .text          0x0000000140001f80       0xe0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+                0x0000000140001f80                __do_global_dtors
+                0x0000000140001fc0                __do_global_ctors
+                0x0000000140002040                __main
+ .text          0x0000000140002060        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-natstart.o)
+ .text          0x0000000140002060        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-wildcard.o)
+ .text          0x0000000140002060       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+                0x0000000140002060                _setargv
+ .text          0x0000000140002070        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-_newmode.o)
+ .text          0x0000000140002070       0xb0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x0000000140002070                __dyn_tls_dtor
+                0x0000000140002090                __dyn_tls_init
+                0x0000000140002110                __tlregdtor
+ .text          0x0000000140002120        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xncommod.o)
+ .text          0x0000000140002120        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+ .text          0x0000000140002120      0x100 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-merr.o)
+                0x0000000140002120                _matherr
+ .text          0x0000000140002220        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xthdloc.o)
+ .text          0x0000000140002220        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-mingw_helpers.o)
+ .text          0x0000000140002220      0x570 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+                0x00000001400023f0                _pei386_runtime_relocator
+ .text          0x0000000140002790       0x50 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-usermatherr.o)
+                0x0000000140002790                __mingw_raise_matherr
+                0x00000001400027d0                __mingw_setusermatherr
+ .text          0x00000001400027e0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xtxtmode.o)
+ .text          0x00000001400027e0      0x370 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-crt_handler.o)
+                0x00000001400027e0                __mingw_SEH_error_handler
+                0x0000000140002990                _gnu_exception_handler
+ *fill*         0x0000000140002b50       0x10 
+ .text          0x0000000140002b60      0x2a0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o)
+                0x0000000140002bd0                ___w64_mingwthr_add_key_dtor
+                0x0000000140002c50                ___w64_mingwthr_remove_key_dtor
+                0x0000000140002cf0                __mingw_TLScallback
+ .text          0x0000000140002e00        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsmcrt.o)
+ .text          0x0000000140002e00       0x20 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o)
+                0x0000000140002e00                exit
+                0x0000000140002e10                _exit
+ .text          0x0000000140002e20       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-CRT_fp10.o)
+                0x0000000140002e20                fpreset
+                0x0000000140002e20                _fpreset
+ .text          0x0000000140002e30        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc-list.o)
+ .text          0x0000000140002e30      0x3f0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pesect.o)
+                0x0000000140002e30                _ValidateImageBase
+                0x0000000140002e60                _FindPESection
+                0x0000000140002eb0                _FindPESectionByName
+                0x0000000140002f40                __mingw_GetSectionForAddress
+                0x0000000140002fc0                __mingw_GetSectionCount
+                0x0000000140003000                _FindPESectionExec
+                0x0000000140003080                _GetPEImageBase
+                0x00000001400030c0                _IsNonwritableInCurrentImage
+                0x0000000140003150                __mingw_enum_import_library_names
+ .text          0x0000000140003220       0x40 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+                0x0000000140003220                ___chkstk_ms
+ .text          0x0000000140003260        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+ .text          0x0000000140003260        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingwex.a(lib64_libmingwex_a-mingw_matherr.o)
+ .text          0x0000000140003260       0x40 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_vfprintf.o)
+                0x0000000140003260                vfprintf
+ .text          0x00000001400032a0       0x60 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_printf.o)
+                0x00000001400032a0                printf
+ .text          0x0000000140003300       0x50 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_fprintf.o)
+                0x0000000140003300                fprintf
+ .text          0x0000000140003350       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt___local_stdio_printf_options.o)
+                0x0000000140003350                __local_stdio_printf_options
+ .text          0x0000000140003360       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__p___initenv.o)
+                0x0000000140003360                __p___initenv
+ .text          0x0000000140003370       0x40 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_amsg_exit.o)
+                0x0000000140003370                _amsg_exit
+ .text          0x00000001400033b0       0x60 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o)
+                0x00000001400033b0                __getmainargs
+ .text          0x0000000140003410        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00163.o)
+                0x0000000140003410                strcmp
+ .text          0x0000000140003418        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00168.o)
+                0x0000000140003418                strlen
+ .text          0x0000000140003420        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00171.o)
+                0x0000000140003420                strncmp
+ *fill*         0x0000000140003428        0x8 
+ .text          0x0000000140003430        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0h.o)
+ .text          0x0000000140003430        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0t.o)
+ .text          0x0000000140003430        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00000.o)
+                0x0000000140003430                __acrt_iob_func
+ .text          0x0000000140003438        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00001.o)
+                0x0000000140003438                __p__commode
+ .text          0x0000000140003440        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00002.o)
+                0x0000000140003440                __p__fmode
+ .text          0x0000000140003448        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00003.o)
+                0x0000000140003448                __stdio_common_vfprintf
+ .text          0x0000000140003450        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00156.o)
+                0x0000000140003450                fflush
+ .text          0x0000000140003458        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00195.o)
+                0x0000000140003458                setvbuf
+ .text          0x0000000140003460        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0h.o)
+ .text          0x0000000140003460        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0t.o)
+ .text          0x0000000140003460        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00004.o)
+                0x0000000140003460                __p___argc
+ .text          0x0000000140003468        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00005.o)
+                0x0000000140003468                __p___argv
+ .text          0x0000000140003470        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00022.o)
+                0x0000000140003470                _cexit
+ .text          0x0000000140003478        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00024.o)
+                0x0000000140003478                _configure_narrow_argv
+ .text          0x0000000140003480        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00030.o)
+                0x0000000140003480                _crt_atexit
+ .text          0x0000000140003488        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00035.o)
+ .text          0x0000000140003488        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00051.o)
+                0x0000000140003488                _initialize_narrow_environment
+ .text          0x0000000140003490        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00054.o)
+                0x0000000140003490                __set_app_type
+ .text          0x0000000140003498        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00056.o)
+                0x0000000140003498                _initterm
+ .text          0x00000001400034a0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00057.o)
+                0x00000001400034a0                _initterm_e
+ .text          0x00000001400034a8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00073.o)
+                0x00000001400034a8                _set_invalid_parameter_handler
+ .text          0x00000001400034b0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00086.o)
+                0x00000001400034b0                abort
+ .text          0x00000001400034b8        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00087.o)
+ .text          0x00000001400034b8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00101.o)
+                0x00000001400034b8                signal
+ .text          0x00000001400034c0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0h.o)
+ .text          0x00000001400034c0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0t.o)
+ .text          0x00000001400034c0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s00012.o)
+                0x00000001400034c0                __C_specific_handler
+ .text          0x00000001400034c8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s01088.o)
+                0x00000001400034c8                memcpy
+ .text          0x00000001400034d0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0h.o)
+ .text          0x00000001400034d0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0t.o)
+ .text          0x00000001400034d0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0s00009.o)
+                0x00000001400034d0                __setusermatherr
+ *fill*         0x00000001400034d8        0x8 
+ .text          0x00000001400034e0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0h.o)
+ .text          0x00000001400034e0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0t.o)
+ .text          0x00000001400034e0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0s00009.o)
+                0x00000001400034e0                _configthreadlocale
+ *fill*         0x00000001400034e8        0x8 
+ .text          0x00000001400034f0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0h.o)
+ .text          0x00000001400034f0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0t.o)
+ .text          0x00000001400034f0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00023.o)
+                0x00000001400034f0                _set_new_mode
+ .text          0x00000001400034f8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00024.o)
+                0x00000001400034f8                calloc
+ .text          0x0000000140003500        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00025.o)
+                0x0000000140003500                free
+ .text          0x0000000140003508        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00026.o)
+                0x0000000140003508                malloc
+ .text          0x0000000140003510        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0h.o)
+ .text          0x0000000140003510        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0t.o)
+ .text          0x0000000140003510        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0s00000.o)
+                0x0000000140003510                __p__environ
+ *fill*         0x0000000140003518        0x8 
+ .text          0x0000000140003520        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0h.o)
+ .text          0x0000000140003520        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0t.o)
+ .text          0x0000000140003520        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0s00102.o)
+                0x0000000140003520                strtoul
+ *fill*         0x0000000140003528        0x8 
+ .text          0x0000000140003530        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0h.o)
+ .text          0x0000000140003530        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0t.o)
+ .text          0x0000000140003530        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__initenv.o)
+ .text          0x0000000140003530        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01535.o)
+                0x0000000140003530                VirtualQuery
+ .text          0x0000000140003538        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01533.o)
+                0x0000000140003538                VirtualProtect
+ .text          0x0000000140003540        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01485.o)
+                0x0000000140003540                TlsGetValue
+ .text          0x0000000140003548        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01449.o)
+                0x0000000140003548                Sleep
+ .text          0x0000000140003550        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01433.o)
+                0x0000000140003550                SetUnhandledExceptionFilter
+ .text          0x0000000140003558        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01162.o)
+                0x0000000140003558                QueryPerformanceFrequency
+ .text          0x0000000140003560        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01161.o)
+                0x0000000140003560                QueryPerformanceCounter
+ .text          0x0000000140003568        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01012.o)
+                0x0000000140003568                LeaveCriticalSection
+ .text          0x0000000140003570        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00918.o)
+                0x0000000140003570                InitializeCriticalSection
+ .text          0x0000000140003578        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00648.o)
+                0x0000000140003578                GetLastError
+ .text          0x0000000140003580        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00333.o)
+                0x0000000140003580                EnterCriticalSection
+ .text          0x0000000140003588        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00295.o)
+                0x0000000140003588                DeleteCriticalSection
+ .text          0x0000000140003590        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32h.o)
+ .text          0x0000000140003590        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32t.o)
+ .text          0x0000000140003590        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+ *(SORT_BY_NAME(.text$*))
+ *(.text.*)
+ .text.startup  0x0000000140003590      0x210 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+                0x0000000140003590                main
+ .text.startup  0x00000001400037a0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+ *(.gnu.linkonce.t.*)
+ *(.glue_7t)
+ *(.glue_7)
+                0x00000001400037b0                . = ALIGN (0x8)
+ *(SORT_NONE(.fini))
+ *(.gcc_exc)
+                [!provide]                        PROVIDE (etext = .)
+ *(.gcc_except_table)
+
+.data           0x0000000140004000      0x200
+                0x0000000140004000                __data_start__ = .
+ *(.data)
+ .data          0x0000000140004000        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+ .data          0x0000000140004000        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o
+ .data          0x0000000140004000        0x0 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .data          0x0000000140004000        0x0 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .data          0x0000000140004000       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+ .data          0x0000000140004010       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-natstart.o)
+                0x0000000140004010                __native_vcclrit_reason
+                0x0000000140004014                __native_dllmain_reason
+ .data          0x0000000140004020        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-wildcard.o)
+ .data          0x0000000140004020        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+ .data          0x0000000140004020        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-_newmode.o)
+ .data          0x0000000140004020        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+ .data          0x0000000140004020        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xncommod.o)
+ .data          0x0000000140004020        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+ .data          0x0000000140004020        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .data          0x0000000140004020       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xthdloc.o)
+                0x0000000140004020                __globallocalestatus
+ .data          0x0000000140004030        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-mingw_helpers.o)
+ .data          0x0000000140004030        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .data          0x0000000140004030        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-usermatherr.o)
+ .data          0x0000000140004030        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xtxtmode.o)
+ .data          0x0000000140004030        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-crt_handler.o)
+ .data          0x0000000140004030        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o)
+ .data          0x0000000140004030       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsmcrt.o)
+                0x0000000140004030                _CRT_MT
+ .data          0x0000000140004040        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o)
+ .data          0x0000000140004040        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-CRT_fp10.o)
+ .data          0x0000000140004040        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc-list.o)
+ .data          0x0000000140004040        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pesect.o)
+ .data          0x0000000140004040        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+ .data          0x0000000140004040        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+ .data          0x0000000140004040       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingwex.a(lib64_libmingwex_a-mingw_matherr.o)
+                0x0000000140004040                _MINGW_INSTALL_DEBUG_MATHERR
+ .data          0x0000000140004050        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_vfprintf.o)
+ .data          0x0000000140004050        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_printf.o)
+ .data          0x0000000140004050        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_fprintf.o)
+ .data          0x0000000140004050       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt___local_stdio_printf_options.o)
+ .data          0x0000000140004060       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__p___initenv.o)
+                0x0000000140004060                __imp___p___initenv
+ .data          0x0000000140004070       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_amsg_exit.o)
+                0x0000000140004070                __imp__amsg_exit
+ .data          0x0000000140004080       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o)
+                0x0000000140004080                __imp___getmainargs
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00163.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00168.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00171.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0h.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0t.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00000.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00001.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00002.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00003.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00156.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00195.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0h.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0t.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00004.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00005.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00022.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00024.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00030.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00035.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00051.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00054.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00056.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00057.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00073.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00086.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00087.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00101.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0h.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0t.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s00012.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s01088.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0h.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0t.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0s00009.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0h.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0t.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0s00009.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0h.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0t.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00023.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00024.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00025.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00026.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0h.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0t.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0s00000.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0h.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0t.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0s00102.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0h.o)
+ .data          0x0000000140004090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0t.o)
+ .data          0x0000000140004090       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__initenv.o)
+                0x0000000140004090                __imp___initenv
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01535.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01533.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01485.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01449.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01433.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01162.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01161.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01012.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00918.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00648.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00333.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00295.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32h.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32t.o)
+ .data          0x00000001400040a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+ *(.data2)
+ *(SORT_BY_NAME(.data$*))
+ *(.jcr)
+                0x00000001400040a0                __data_end__ = .
+ *(.data_cygwin_nocopy)
+
+.rdata          0x0000000140005000      0xa00
+ *(.rdata)
+ .rdata         0x0000000140005000      0x1d0 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ *fill*         0x00000001400051d0       0x10 
+ .rdata         0x00000001400051e0      0x120 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .rdata         0x0000000140005300       0x60 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x0000000140005300                __dyn_tls_init_callback
+                0x0000000140005320                _tls_used
+ .rdata         0x0000000140005360      0x140 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .rdata         0x00000001400054a0      0x160 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .rdata         0x0000000140005600       0x50 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-crt_handler.o)
+ .rdata         0x0000000140005650       0x20 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_amsg_exit.o)
+ *(SORT_BY_NAME(.rdata$*))
+ .rdata$.refptr._CRT_MT
+                0x0000000140005670       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x0000000140005670                .refptr._CRT_MT
+ .rdata$.refptr._MINGW_INSTALL_DEBUG_MATHERR
+                0x0000000140005680       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005680                .refptr._MINGW_INSTALL_DEBUG_MATHERR
+ .rdata$.refptr.__CTOR_LIST__
+                0x0000000140005690       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+                0x0000000140005690                .refptr.__CTOR_LIST__
+ .rdata$.refptr.__ImageBase
+                0x00000001400056a0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x00000001400056a0                .refptr.__ImageBase
+ .rdata$.refptr.__RUNTIME_PSEUDO_RELOC_LIST_END__
+                0x00000001400056b0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+                0x00000001400056b0                .refptr.__RUNTIME_PSEUDO_RELOC_LIST_END__
+ .rdata$.refptr.__RUNTIME_PSEUDO_RELOC_LIST__
+                0x00000001400056c0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+                0x00000001400056c0                .refptr.__RUNTIME_PSEUDO_RELOC_LIST__
+ .rdata$.refptr.__dyn_tls_init_callback
+                0x00000001400056d0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x00000001400056d0                .refptr.__dyn_tls_init_callback
+ .rdata$.refptr.__globallocalestatus
+                0x00000001400056e0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x00000001400056e0                .refptr.__globallocalestatus
+ .rdata$.refptr.__imp___initenv
+                0x00000001400056f0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__p___initenv.o)
+                0x00000001400056f0                .refptr.__imp___initenv
+ .rdata$.refptr.__imp__exit
+                0x0000000140005700       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o)
+                0x0000000140005700                .refptr.__imp__exit
+ .rdata$.refptr.__imp_exit
+                0x0000000140005710       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o)
+                0x0000000140005710                .refptr.__imp_exit
+ .rdata$.refptr.__mingw_app_type
+                0x0000000140005720       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005720                .refptr.__mingw_app_type
+ .rdata$.refptr.__mingw_initltsdrot_force
+                0x0000000140005730       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005730                .refptr.__mingw_initltsdrot_force
+ .rdata$.refptr.__mingw_initltsdyn_force
+                0x0000000140005740       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005740                .refptr.__mingw_initltsdyn_force
+ .rdata$.refptr.__mingw_initltssuo_force
+                0x0000000140005750       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005750                .refptr.__mingw_initltssuo_force
+ .rdata$.refptr.__mingw_oldexcpt_handler
+                0x0000000140005760       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005760                .refptr.__mingw_oldexcpt_handler
+ .rdata$.refptr.__native_startup_lock
+                0x0000000140005770       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005770                .refptr.__native_startup_lock
+ .rdata$.refptr.__native_startup_state
+                0x0000000140005780       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005780                .refptr.__native_startup_state
+ .rdata$.refptr.__xc_a
+                0x0000000140005790       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005790                .refptr.__xc_a
+ .rdata$.refptr.__xc_z
+                0x00000001400057a0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x00000001400057a0                .refptr.__xc_z
+ .rdata$.refptr.__xi_a
+                0x00000001400057b0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x00000001400057b0                .refptr.__xi_a
+ .rdata$.refptr.__xi_z
+                0x00000001400057c0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x00000001400057c0                .refptr.__xi_z
+ .rdata$.refptr._commode
+                0x00000001400057d0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x00000001400057d0                .refptr._commode
+ .rdata$.refptr._dowildcard
+                0x00000001400057e0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x00000001400057e0                .refptr._dowildcard
+ .rdata$.refptr._fmode
+                0x00000001400057f0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x00000001400057f0                .refptr._fmode
+ .rdata$.refptr._gnu_exception_handler
+                0x0000000140005800       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005800                .refptr._gnu_exception_handler
+ .rdata$.refptr._matherr
+                0x0000000140005810       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005810                .refptr._matherr
+ .rdata$.refptr._newmode
+                0x0000000140005820       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140005820                .refptr._newmode
+ .rdata$zzz     0x0000000140005830       0x50 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .rdata$zzz     0x0000000140005880       0x50 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+                0x00000001400058d0                . = ALIGN (0x4)
+                0x00000001400058d0                __rt_psrelocs_start = .
+ *(.rdata_runtime_pseudo_reloc)
+                0x00000001400058d0                __rt_psrelocs_end = .
+                0x00000001400058d0                . = ALIGN (0x8)
+                0x00000001400058d0                __DELAY_IMPORT_DIRECTORY_start__ = .
+ SORT_BY_NAME(*)(.didat$2)
+ SORT_BY_NAME(*)(.didat$3)
+                0x00000001400058d0                __DELAY_IMPORT_DIRECTORY_end__ = .
+                0x00000001400058d0                . = (. + (__DELAY_IMPORT_DIRECTORY_end__ - __DELAY_IMPORT_DIRECTORY_start__)?0x20:0x0)
+                0x00000001400058d0                . = ALIGN (0x8)
+ SORT_BY_NAME(*)(.didat$4)
+ SORT_BY_NAME(*)(.didat$6)
+ SORT_BY_NAME(*)(.didat$7)
+                0x00000001400058d0                . = ALIGN (0x8)
+                0x00000001400058d0                ___CTOR_LIST__ = .
+                0x00000001400058d0                __CTOR_LIST__ = .
+                0x00000001400058d0        0x4 LONG 0xffffffffffffffff
+                0x00000001400058d4        0x4 LONG 0xffffffffffffffff
+ *(.ctors)
+ *(.ctor)
+ *(SORT_BY_NAME(.ctors.*))
+ .ctors.65535   0x00000001400058d8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+                0x00000001400058e0        0x4 LONG 0x0
+                0x00000001400058e4        0x4 LONG 0x0
+                0x00000001400058e8                ___DTOR_LIST__ = .
+                0x00000001400058e8                __DTOR_LIST__ = .
+                0x00000001400058e8        0x4 LONG 0xffffffffffffffff
+                0x00000001400058ec        0x4 LONG 0xffffffffffffffff
+ *(.dtors)
+ *(.dtor)
+ *(SORT_BY_NAME(.dtors.*))
+                0x00000001400058f0        0x4 LONG 0x0
+                0x00000001400058f4        0x4 LONG 0x0
+                0x00000001400058f8                ___crt_xc_start__ = .
+ *(SORT_BY_NAME(.CRT$XC*))
+ .CRT$XCA       0x00000001400058f8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                0x00000001400058f8                __xc_a
+ .CRT$XCZ       0x0000000140005900        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                0x0000000140005900                __xc_z
+                0x0000000140005908                ___crt_xc_end__ = .
+                0x0000000140005908                ___crt_xi_start__ = .
+ *(SORT_BY_NAME(.CRT$XI*))
+ .CRT$XIA       0x0000000140005908        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                0x0000000140005908                __xi_a
+ .CRT$XIZ       0x0000000140005910        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+                0x0000000140005910                __xi_z
+                0x0000000140005918                ___crt_xi_end__ = .
+                0x0000000140005918                ___crt_xl_start__ = .
+ *(SORT_BY_NAME(.CRT$XL*))
+ .CRT$XLA       0x0000000140005918        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x0000000140005918                __xl_a
+ .CRT$XLC       0x0000000140005920        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x0000000140005920                __xl_c
+ .CRT$XLD       0x0000000140005928        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x0000000140005928                __xl_d
+ .CRT$XLZ       0x0000000140005930        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x0000000140005930                __xl_z
+                0x0000000140005938                ___crt_xp_start__ = .
+ *(SORT_BY_NAME(.CRT$XP*))
+                0x0000000140005938                ___crt_xp_end__ = .
+                0x0000000140005938                ___crt_xt_start__ = .
+ *(SORT_BY_NAME(.CRT$XT*))
+                0x0000000140005938                ___crt_xt_end__ = .
+                0x0000000140005938                ___crt_xd_start__ = .
+ *(SORT_BY_NAME(.CRT$XD*))
+ .CRT$XDA       0x0000000140005938        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+ .CRT$XDZ       0x0000000140005940        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x0000000140005948                ___crt_xd_end__ = .
+                0x00000001400058d0                ___RUNTIME_PSEUDO_RELOC_LIST_END__ = __rt_psrelocs_end
+                0x00000001400058d0                __RUNTIME_PSEUDO_RELOC_LIST_END__ = __rt_psrelocs_end
+                0x00000001400058d0                ___RUNTIME_PSEUDO_RELOC_LIST__ = __rt_psrelocs_start
+                0x00000001400058d0                __RUNTIME_PSEUDO_RELOC_LIST__ = __rt_psrelocs_start
+
+.eh_frame
+ *(.eh_frame*)
+
+.pdata          0x0000000140006000      0x400
+ *(.pdata*)
+ .pdata         0x0000000140006000       0x48 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+ .pdata         0x0000000140006048       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o
+ .pdata         0x0000000140006060       0x18 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .pdata.startup
+                0x0000000140006078        0xc F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .pdata         0x0000000140006084       0x30 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .pdata         0x00000001400060b4       0x24 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+ .pdata         0x00000001400060d8        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+ .pdata         0x00000001400060e4       0x24 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+ .pdata         0x0000000140006108        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .pdata         0x0000000140006114       0x24 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .pdata         0x0000000140006138       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-usermatherr.o)
+ .pdata         0x0000000140006150       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-crt_handler.o)
+ .pdata         0x0000000140006168       0x30 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o)
+ .pdata         0x0000000140006198       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o)
+ .pdata         0x00000001400061b0        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-CRT_fp10.o)
+ .pdata         0x00000001400061bc       0x6c D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pesect.o)
+ .pdata         0x0000000140006228        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_vfprintf.o)
+ .pdata         0x0000000140006234        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_printf.o)
+ .pdata         0x0000000140006240        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_fprintf.o)
+ .pdata         0x000000014000624c        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt___local_stdio_printf_options.o)
+ .pdata         0x0000000140006258        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__p___initenv.o)
+ .pdata         0x0000000140006264        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_amsg_exit.o)
+ .pdata         0x0000000140006270        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o)
+ .pdata.startup
+                0x000000014000627c        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+
+.xdata          0x0000000140007000      0x400
+ *(.xdata*)
+ .xdata         0x0000000140007000       0x64 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+ .xdata         0x0000000140007064        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o
+ .xdata         0x000000014000706c       0x28 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .xdata.startup
+                0x0000000140007094       0x14 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .xdata         0x00000001400070a8       0x54 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .xdata         0x00000001400070fc       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+ .xdata         0x0000000140007114        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+ .xdata         0x0000000140007118       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+ .xdata         0x000000014000712c       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .xdata         0x0000000140007144       0x30 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .xdata         0x0000000140007174        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-usermatherr.o)
+ .xdata         0x0000000140007180       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-crt_handler.o)
+ .xdata         0x0000000140007190       0x30 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o)
+ .xdata         0x00000001400071c0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o)
+ .xdata         0x00000001400071d0        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-CRT_fp10.o)
+ .xdata         0x00000001400071d4       0x30 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pesect.o)
+ .xdata         0x0000000140007204        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_vfprintf.o)
+ .xdata         0x0000000140007210        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_printf.o)
+ .xdata         0x000000014000721c        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_fprintf.o)
+ .xdata         0x0000000140007228        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt___local_stdio_printf_options.o)
+ .xdata         0x000000014000722c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__p___initenv.o)
+ .xdata         0x0000000140007230        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_amsg_exit.o)
+ .xdata         0x0000000140007238       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o)
+ .xdata.startup
+                0x0000000140007248        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+
+.bss            0x0000000140008000      0x180
+                0x0000000140008000                __bss_start__ = .
+ *(.bss)
+ .bss           0x0000000140008000       0x30 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o
+                0x0000000140008000                __mingw_module_is_dll
+ .bss           0x0000000140008030        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o
+ .bss           0x0000000140008030        0x0 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .bss           0x0000000140008030        0x0 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .bss           0x0000000140008030       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-gccmain.o)
+ .bss           0x0000000140008040       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-natstart.o)
+                0x0000000140008040                __native_startup_lock
+                0x0000000140008048                __native_startup_state
+ .bss           0x0000000140008050       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-wildcard.o)
+                0x0000000140008050                _dowildcard
+ .bss           0x0000000140008060        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-dllargv.o)
+ .bss           0x0000000140008060       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-_newmode.o)
+                0x0000000140008060                _newmode
+ .bss           0x0000000140008070       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x0000000140008070                __mingw_initltssuo_force
+                0x0000000140008074                __mingw_initltsdyn_force
+                0x0000000140008078                __mingw_initltsdrot_force
+                0x000000014000807c                _tls_index
+ .bss           0x0000000140008080       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xncommod.o)
+                0x0000000140008080                _commode
+ .bss           0x0000000140008090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-cinitexe.o)
+ .bss           0x0000000140008090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-merr.o)
+ .bss           0x0000000140008090        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xthdloc.o)
+ .bss           0x0000000140008090       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-mingw_helpers.o)
+                0x0000000140008090                __mingw_app_type
+ .bss           0x00000001400080a0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc.o)
+ .bss           0x00000001400080b0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-usermatherr.o)
+ .bss           0x00000001400080c0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-xtxtmode.o)
+                0x00000001400080c0                _fmode
+ .bss           0x00000001400080d0       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-crt_handler.o)
+                0x00000001400080d0                __mingw_oldexcpt_handler
+ .bss           0x00000001400080e0       0x60 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsthrd.o)
+ .bss           0x0000000140008140        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlsmcrt.o)
+ .bss           0x0000000140008140        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-exit_wrappers.o)
+ .bss           0x0000000140008140        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-CRT_fp10.o)
+ .bss           0x0000000140008140       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pseudo-reloc-list.o)
+ .bss           0x0000000140008150        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-pesect.o)
+ .bss           0x0000000140008150        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+ .bss           0x0000000140008150       0x20 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingwex.a(lib64_libmingwex_a-mingw_matherr.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_vfprintf.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_printf.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_fprintf.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt___local_stdio_printf_options.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__p___initenv.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt_amsg_exit.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-ucrt__getmainargs.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00163.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00168.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00171.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0h.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0t.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00000.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00001.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00002.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00003.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00156.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00195.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0h.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0t.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00004.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00005.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00022.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00024.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00030.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00035.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00051.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00054.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00056.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00057.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00073.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00086.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00087.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00101.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0h.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0t.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s00012.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s01088.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0h.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0t.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0s00009.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0h.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0t.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0s00009.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0h.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0t.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00023.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00024.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00025.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00026.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0h.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0t.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0s00000.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0h.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0t.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0s00102.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0h.o)
+ .bss           0x0000000140008170        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0t.o)
+ .bss           0x0000000140008170       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(lib64_libucrt_extra_a-__initenv.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01535.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01533.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01485.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01449.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01433.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01162.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01161.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01012.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00918.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00648.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00333.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00295.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32h.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32t.o)
+ .bss           0x0000000140008180        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+ *(COMMON)
+                0x0000000140008180                __bss_end__ = .
+
+.edata          0x0000000140009000      0x200
+ *(.edata)
+ .edata         0x0000000140009000       0x9d dll stuff
+
+/DISCARD/
+ *(.debug$S)
+ *(.debug$T)
+ *(.debug$F)
+ *(.drectve)
+ *(.note.GNU-stack)
+ *(.gnu.lto_*)
+ *(.gnu_object_only)
+
+.idata          0x000000014000a000      0xa00
+ SORT_BY_NAME(*)(.idata$2)
+ .idata$2       0x000000014000a000       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32h.o)
+                0x000000014000a000                _head_lib64_libkernel32_a
+ .idata$2       0x000000014000a014       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0h.o)
+                0x000000014000a014                _head_lib64_libapi_ms_win_crt_convert_l1_1_0_a
+ .idata$2       0x000000014000a028       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0h.o)
+                0x000000014000a028                _head_lib64_libapi_ms_win_crt_environment_l1_1_0_a
+ .idata$2       0x000000014000a03c       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0h.o)
+                0x000000014000a03c                _head_lib64_libapi_ms_win_crt_heap_l1_1_0_a
+ .idata$2       0x000000014000a050       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0h.o)
+                0x000000014000a050                _head_lib64_libapi_ms_win_crt_locale_l1_1_0_a
+ .idata$2       0x000000014000a064       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0h.o)
+                0x000000014000a064                _head_lib64_libapi_ms_win_crt_math_l1_1_0_a
+ .idata$2       0x000000014000a078       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0h.o)
+                0x000000014000a078                _head_lib64_libapi_ms_win_crt_private_l1_1_0_a
+ .idata$2       0x000000014000a08c       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0h.o)
+                0x000000014000a08c                _head_lib64_libapi_ms_win_crt_runtime_l1_1_0_a
+ .idata$2       0x000000014000a0a0       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0h.o)
+                0x000000014000a0a0                _head_lib64_libapi_ms_win_crt_stdio_l1_1_0_a
+ .idata$2       0x000000014000a0b4       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0h.o)
+                0x000000014000a0b4                _head_lib64_libapi_ms_win_crt_string_l1_1_0_a
+ SORT_BY_NAME(*)(.idata$3)
+                0x000000014000a0c8        0x4 LONG 0x0
+                0x000000014000a0cc        0x4 LONG 0x0
+                0x000000014000a0d0        0x4 LONG 0x0
+                0x000000014000a0d4        0x4 LONG 0x0
+                0x000000014000a0d8        0x4 LONG 0x0
+                0x000000014000a0e0                . = ALIGN (0x8)
+ *fill*         0x000000014000a0dc        0x4 
+ SORT_BY_NAME(*)(.idata$4)
+ .idata$4       0x000000014000a0e0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32h.o)
+ .idata$4       0x000000014000a0e0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00295.o)
+ .idata$4       0x000000014000a0e8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00333.o)
+ .idata$4       0x000000014000a0f0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00648.o)
+ .idata$4       0x000000014000a0f8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00918.o)
+ .idata$4       0x000000014000a100        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01012.o)
+ .idata$4       0x000000014000a108        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01161.o)
+ .idata$4       0x000000014000a110        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01162.o)
+ .idata$4       0x000000014000a118        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01433.o)
+ .idata$4       0x000000014000a120        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01449.o)
+ .idata$4       0x000000014000a128        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01485.o)
+ .idata$4       0x000000014000a130        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01533.o)
+ .idata$4       0x000000014000a138        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01535.o)
+ .idata$4       0x000000014000a140        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32t.o)
+ .idata$4       0x000000014000a148        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0h.o)
+ .idata$4       0x000000014000a148        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0s00102.o)
+ .idata$4       0x000000014000a150        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0t.o)
+ .idata$4       0x000000014000a158        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0h.o)
+ .idata$4       0x000000014000a158        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0s00000.o)
+ .idata$4       0x000000014000a160        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0t.o)
+ .idata$4       0x000000014000a168        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0h.o)
+ .idata$4       0x000000014000a168        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00023.o)
+ .idata$4       0x000000014000a170        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00024.o)
+ .idata$4       0x000000014000a178        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00025.o)
+ .idata$4       0x000000014000a180        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00026.o)
+ .idata$4       0x000000014000a188        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0t.o)
+ .idata$4       0x000000014000a190        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0h.o)
+ .idata$4       0x000000014000a190        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0s00009.o)
+ .idata$4       0x000000014000a198        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0t.o)
+ .idata$4       0x000000014000a1a0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0h.o)
+ .idata$4       0x000000014000a1a0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0s00009.o)
+ .idata$4       0x000000014000a1a8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0t.o)
+ .idata$4       0x000000014000a1b0        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0h.o)
+ .idata$4       0x000000014000a1b0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s00012.o)
+ .idata$4       0x000000014000a1b8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s01088.o)
+ .idata$4       0x000000014000a1c0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0t.o)
+ .idata$4       0x000000014000a1c8        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0h.o)
+ .idata$4       0x000000014000a1c8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00004.o)
+ .idata$4       0x000000014000a1d0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00005.o)
+ .idata$4       0x000000014000a1d8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00022.o)
+ .idata$4       0x000000014000a1e0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00024.o)
+ .idata$4       0x000000014000a1e8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00030.o)
+ .idata$4       0x000000014000a1f0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00035.o)
+ .idata$4       0x000000014000a1f8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00051.o)
+ .idata$4       0x000000014000a200        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00054.o)
+ .idata$4       0x000000014000a208        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00056.o)
+ .idata$4       0x000000014000a210        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00057.o)
+ .idata$4       0x000000014000a218        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00073.o)
+ .idata$4       0x000000014000a220        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00086.o)
+ .idata$4       0x000000014000a228        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00087.o)
+ .idata$4       0x000000014000a230        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00101.o)
+ .idata$4       0x000000014000a238        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0t.o)
+ .idata$4       0x000000014000a240        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0h.o)
+ .idata$4       0x000000014000a240        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00000.o)
+ .idata$4       0x000000014000a248        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00001.o)
+ .idata$4       0x000000014000a250        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00002.o)
+ .idata$4       0x000000014000a258        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00003.o)
+ .idata$4       0x000000014000a260        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00156.o)
+ .idata$4       0x000000014000a268        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00195.o)
+ .idata$4       0x000000014000a270        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0t.o)
+ .idata$4       0x000000014000a278        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0h.o)
+ .idata$4       0x000000014000a278        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00163.o)
+ .idata$4       0x000000014000a280        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00168.o)
+ .idata$4       0x000000014000a288        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00171.o)
+ .idata$4       0x000000014000a290        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0t.o)
+                0x000000014000a298                __IAT_start__ = .
+ SORT_BY_NAME(*)(.idata$5)
+ .idata$5       0x000000014000a298        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32h.o)
+ .idata$5       0x000000014000a298        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00295.o)
+                0x000000014000a298                __imp_DeleteCriticalSection
+ .idata$5       0x000000014000a2a0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00333.o)
+                0x000000014000a2a0                __imp_EnterCriticalSection
+ .idata$5       0x000000014000a2a8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00648.o)
+                0x000000014000a2a8                __imp_GetLastError
+ .idata$5       0x000000014000a2b0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00918.o)
+                0x000000014000a2b0                __imp_InitializeCriticalSection
+ .idata$5       0x000000014000a2b8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01012.o)
+                0x000000014000a2b8                __imp_LeaveCriticalSection
+ .idata$5       0x000000014000a2c0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01161.o)
+                0x000000014000a2c0                __imp_QueryPerformanceCounter
+ .idata$5       0x000000014000a2c8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01162.o)
+                0x000000014000a2c8                __imp_QueryPerformanceFrequency
+ .idata$5       0x000000014000a2d0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01433.o)
+                0x000000014000a2d0                __imp_SetUnhandledExceptionFilter
+ .idata$5       0x000000014000a2d8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01449.o)
+                0x000000014000a2d8                __imp_Sleep
+ .idata$5       0x000000014000a2e0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01485.o)
+                0x000000014000a2e0                __imp_TlsGetValue
+ .idata$5       0x000000014000a2e8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01533.o)
+                0x000000014000a2e8                __imp_VirtualProtect
+ .idata$5       0x000000014000a2f0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01535.o)
+                0x000000014000a2f0                __imp_VirtualQuery
+ .idata$5       0x000000014000a2f8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32t.o)
+ .idata$5       0x000000014000a300        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0h.o)
+ .idata$5       0x000000014000a300        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0s00102.o)
+                0x000000014000a300                __imp_strtoul
+ .idata$5       0x000000014000a308        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0t.o)
+ .idata$5       0x000000014000a310        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0h.o)
+ .idata$5       0x000000014000a310        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0s00000.o)
+                0x000000014000a310                __imp___p__environ
+ .idata$5       0x000000014000a318        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0t.o)
+ .idata$5       0x000000014000a320        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0h.o)
+ .idata$5       0x000000014000a320        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00023.o)
+                0x000000014000a320                __imp__set_new_mode
+ .idata$5       0x000000014000a328        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00024.o)
+                0x000000014000a328                __imp_calloc
+ .idata$5       0x000000014000a330        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00025.o)
+                0x000000014000a330                __imp_free
+ .idata$5       0x000000014000a338        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00026.o)
+                0x000000014000a338                __imp_malloc
+ .idata$5       0x000000014000a340        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0t.o)
+ .idata$5       0x000000014000a348        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0h.o)
+ .idata$5       0x000000014000a348        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0s00009.o)
+                0x000000014000a348                __imp__configthreadlocale
+ .idata$5       0x000000014000a350        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0t.o)
+ .idata$5       0x000000014000a358        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0h.o)
+ .idata$5       0x000000014000a358        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0s00009.o)
+                0x000000014000a358                __imp___setusermatherr
+ .idata$5       0x000000014000a360        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0t.o)
+ .idata$5       0x000000014000a368        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0h.o)
+ .idata$5       0x000000014000a368        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s00012.o)
+                0x000000014000a368                __imp___C_specific_handler
+ .idata$5       0x000000014000a370        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s01088.o)
+                0x000000014000a370                __imp_memcpy
+ .idata$5       0x000000014000a378        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0t.o)
+ .idata$5       0x000000014000a380        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0h.o)
+ .idata$5       0x000000014000a380        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00004.o)
+                0x000000014000a380                __imp___p___argc
+ .idata$5       0x000000014000a388        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00005.o)
+                0x000000014000a388                __imp___p___argv
+ .idata$5       0x000000014000a390        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00022.o)
+                0x000000014000a390                __imp__cexit
+ .idata$5       0x000000014000a398        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00024.o)
+                0x000000014000a398                __imp__configure_narrow_argv
+ .idata$5       0x000000014000a3a0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00030.o)
+                0x000000014000a3a0                __imp__crt_atexit
+ .idata$5       0x000000014000a3a8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00035.o)
+                0x000000014000a3a8                __imp__exit
+ .idata$5       0x000000014000a3b0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00051.o)
+                0x000000014000a3b0                __imp__initialize_narrow_environment
+ .idata$5       0x000000014000a3b8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00054.o)
+                0x000000014000a3b8                __imp___set_app_type
+ .idata$5       0x000000014000a3c0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00056.o)
+                0x000000014000a3c0                __imp__initterm
+ .idata$5       0x000000014000a3c8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00057.o)
+                0x000000014000a3c8                __imp__initterm_e
+ .idata$5       0x000000014000a3d0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00073.o)
+                0x000000014000a3d0                __imp__set_invalid_parameter_handler
+ .idata$5       0x000000014000a3d8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00086.o)
+                0x000000014000a3d8                __imp_abort
+ .idata$5       0x000000014000a3e0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00087.o)
+                0x000000014000a3e0                __imp_exit
+ .idata$5       0x000000014000a3e8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00101.o)
+                0x000000014000a3e8                __imp_signal
+ .idata$5       0x000000014000a3f0        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0t.o)
+ .idata$5       0x000000014000a3f8        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0h.o)
+ .idata$5       0x000000014000a3f8        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00000.o)
+                0x000000014000a3f8                __imp___acrt_iob_func
+ .idata$5       0x000000014000a400        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00001.o)
+                0x000000014000a400                __imp___p__commode
+ .idata$5       0x000000014000a408        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00002.o)
+                0x000000014000a408                __imp___p__fmode
+ .idata$5       0x000000014000a410        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00003.o)
+                0x000000014000a410                __imp___stdio_common_vfprintf
+ .idata$5       0x000000014000a418        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00156.o)
+                0x000000014000a418                __imp_fflush
+ .idata$5       0x000000014000a420        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00195.o)
+                0x000000014000a420                __imp_setvbuf
+ .idata$5       0x000000014000a428        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0t.o)
+ .idata$5       0x000000014000a430        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0h.o)
+ .idata$5       0x000000014000a430        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00163.o)
+                0x000000014000a430                __imp_strcmp
+ .idata$5       0x000000014000a438        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00168.o)
+                0x000000014000a438                __imp_strlen
+ .idata$5       0x000000014000a440        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00171.o)
+                0x000000014000a440                __imp_strncmp
+ .idata$5       0x000000014000a448        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0t.o)
+                0x000000014000a450                __IAT_end__ = .
+ SORT_BY_NAME(*)(.idata$6)
+ .idata$6       0x000000014000a450       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00295.o)
+ .idata$6       0x000000014000a468       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00333.o)
+ .idata$6       0x000000014000a480       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00648.o)
+ .idata$6       0x000000014000a490       0x1c D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00918.o)
+ .idata$6       0x000000014000a4ac       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01012.o)
+ .idata$6       0x000000014000a4c4       0x1a D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01161.o)
+ .idata$6       0x000000014000a4de       0x1c D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01162.o)
+ .idata$6       0x000000014000a4fa       0x1e D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01433.o)
+ .idata$6       0x000000014000a518        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01449.o)
+ .idata$6       0x000000014000a520        0xe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01485.o)
+ .idata$6       0x000000014000a52e       0x12 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01533.o)
+ .idata$6       0x000000014000a540       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01535.o)
+ .idata$6       0x000000014000a550        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0s00102.o)
+ .idata$6       0x000000014000a55a       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0s00000.o)
+ .idata$6       0x000000014000a56a       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00023.o)
+ .idata$6       0x000000014000a57a        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00024.o)
+ .idata$6       0x000000014000a584        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00025.o)
+ .idata$6       0x000000014000a58c        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00026.o)
+ .idata$6       0x000000014000a596       0x16 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0s00009.o)
+ .idata$6       0x000000014000a5ac       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0s00009.o)
+ .idata$6       0x000000014000a5c0       0x18 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s00012.o)
+ .idata$6       0x000000014000a5d8        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s01088.o)
+ .idata$6       0x000000014000a5e2        0xe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00004.o)
+ .idata$6       0x000000014000a5f0        0xe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00005.o)
+ .idata$6       0x000000014000a5fe        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00022.o)
+ .idata$6       0x000000014000a608       0x1a D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00024.o)
+ .idata$6       0x000000014000a622        0xe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00030.o)
+ .idata$6       0x000000014000a630        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00035.o)
+ .idata$6       0x000000014000a638       0x22 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00051.o)
+ .idata$6       0x000000014000a65a       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00054.o)
+ .idata$6       0x000000014000a66a        0xc D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00056.o)
+ .idata$6       0x000000014000a676        0xe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00057.o)
+ .idata$6       0x000000014000a684       0x22 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00073.o)
+ .idata$6       0x000000014000a6a6        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00086.o)
+ .idata$6       0x000000014000a6ae        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00087.o)
+ .idata$6       0x000000014000a6b6        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00101.o)
+ .idata$6       0x000000014000a6c0       0x12 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00000.o)
+ .idata$6       0x000000014000a6d2       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00001.o)
+ .idata$6       0x000000014000a6e2        0xe D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00002.o)
+ .idata$6       0x000000014000a6f0       0x1a D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00003.o)
+ .idata$6       0x000000014000a70a        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00156.o)
+ .idata$6       0x000000014000a714        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00195.o)
+ .idata$6       0x000000014000a71e        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00163.o)
+ .idata$6       0x000000014000a728        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00168.o)
+ .idata$6       0x000000014000a732        0xa D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00171.o)
+ SORT_BY_NAME(*)(.idata$7)
+ .idata$7       0x000000014000a73c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00295.o)
+ .idata$7       0x000000014000a740        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00333.o)
+ .idata$7       0x000000014000a744        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00648.o)
+ .idata$7       0x000000014000a748        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s00918.o)
+ .idata$7       0x000000014000a74c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01012.o)
+ .idata$7       0x000000014000a750        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01161.o)
+ .idata$7       0x000000014000a754        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01162.o)
+ .idata$7       0x000000014000a758        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01433.o)
+ .idata$7       0x000000014000a75c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01449.o)
+ .idata$7       0x000000014000a760        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01485.o)
+ .idata$7       0x000000014000a764        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01533.o)
+ .idata$7       0x000000014000a768        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32s01535.o)
+ .idata$7       0x000000014000a76c       0x10 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libkernel32.a(libkernel32t.o)
+                0x000000014000a76c                __lib64_libkernel32_a_iname
+ .idata$7       0x000000014000a77c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0s00102.o)
+ .idata$7       0x000000014000a780       0x24 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-convert-l1-1-0t.o)
+                0x000000014000a780                __lib64_libapi_ms_win_crt_convert_l1_1_0_a_iname
+ .idata$7       0x000000014000a7a4        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0s00000.o)
+ .idata$7       0x000000014000a7a8       0x28 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-environment-l1-1-0t.o)
+                0x000000014000a7a8                __lib64_libapi_ms_win_crt_environment_l1_1_0_a_iname
+ .idata$7       0x000000014000a7d0        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00023.o)
+ .idata$7       0x000000014000a7d4        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00024.o)
+ .idata$7       0x000000014000a7d8        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00025.o)
+ .idata$7       0x000000014000a7dc        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0s00026.o)
+ .idata$7       0x000000014000a7e0       0x20 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-heap-l1-1-0t.o)
+                0x000000014000a7e0                __lib64_libapi_ms_win_crt_heap_l1_1_0_a_iname
+ .idata$7       0x000000014000a800        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0s00009.o)
+ .idata$7       0x000000014000a804       0x24 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-locale-l1-1-0t.o)
+                0x000000014000a804                __lib64_libapi_ms_win_crt_locale_l1_1_0_a_iname
+ .idata$7       0x000000014000a828        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0s00009.o)
+ .idata$7       0x000000014000a82c       0x20 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-math-l1-1-0t.o)
+                0x000000014000a82c                __lib64_libapi_ms_win_crt_math_l1_1_0_a_iname
+ .idata$7       0x000000014000a84c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s00012.o)
+ .idata$7       0x000000014000a850        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0s01088.o)
+ .idata$7       0x000000014000a854       0x24 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-private-l1-1-0t.o)
+                0x000000014000a854                __lib64_libapi_ms_win_crt_private_l1_1_0_a_iname
+ .idata$7       0x000000014000a878        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00004.o)
+ .idata$7       0x000000014000a87c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00005.o)
+ .idata$7       0x000000014000a880        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00022.o)
+ .idata$7       0x000000014000a884        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00024.o)
+ .idata$7       0x000000014000a888        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00030.o)
+ .idata$7       0x000000014000a88c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00035.o)
+ .idata$7       0x000000014000a890        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00051.o)
+ .idata$7       0x000000014000a894        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00054.o)
+ .idata$7       0x000000014000a898        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00056.o)
+ .idata$7       0x000000014000a89c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00057.o)
+ .idata$7       0x000000014000a8a0        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00073.o)
+ .idata$7       0x000000014000a8a4        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00086.o)
+ .idata$7       0x000000014000a8a8        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00087.o)
+ .idata$7       0x000000014000a8ac        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0s00101.o)
+ .idata$7       0x000000014000a8b0       0x24 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-runtime-l1-1-0t.o)
+                0x000000014000a8b0                __lib64_libapi_ms_win_crt_runtime_l1_1_0_a_iname
+ .idata$7       0x000000014000a8d4        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00000.o)
+ .idata$7       0x000000014000a8d8        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00001.o)
+ .idata$7       0x000000014000a8dc        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00002.o)
+ .idata$7       0x000000014000a8e0        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00003.o)
+ .idata$7       0x000000014000a8e4        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00156.o)
+ .idata$7       0x000000014000a8e8        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0s00195.o)
+ .idata$7       0x000000014000a8ec       0x20 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-stdio-l1-1-0t.o)
+                0x000000014000a8ec                __lib64_libapi_ms_win_crt_stdio_l1_1_0_a_iname
+ .idata$7       0x000000014000a90c        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00163.o)
+ .idata$7       0x000000014000a910        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00168.o)
+ .idata$7       0x000000014000a914        0x4 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0s00171.o)
+ .idata$7       0x000000014000a918       0x24 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmsvcrt.a(libapi-ms-win-crt-string-l1-1-0t.o)
+                0x000000014000a918                __lib64_libapi_ms_win_crt_string_l1_1_0_a_iname
+
+.didat
+ SORT_BY_NAME(*)(.didat$5)
+
+.tls            0x000000014000b000      0x200
+                0x000000014000b000                ___tls_start__ = .
+ *(.tls$AAA)
+ *(.tls)
+ .tls           0x000000014000b000        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x000000014000b000                _tls_start
+ *(.tls$)
+ *(SORT_BY_NAME(.tls$*))
+ .tls$ZZZ       0x000000014000b008        0x8 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/lib/../lib/libmingw32.a(lib64_libmingw32_a-tlssup.o)
+                0x000000014000b008                _tls_end
+ *(.tls$ZZZ)
+                0x000000014000b010                ___tls_end__ = .
+
+.endjunk        0x000000014000c000        0x0
+                [!provide]                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x000000014000c000                __end__ = .
+
+.rsrc
+ *(.rsrc)
+ *(.rsrc$*)
+
+.reloc          0x000000014000c000      0x200
+ *(.reloc)
+ .reloc         0x000000014000c000       0x64 dll stuff
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.debug_aranges  0x000000014000d000      0x200
+ *(.debug_aranges)
+ .debug_aranges
+                0x000000014000d000       0x40 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .debug_aranges
+                0x000000014000d040       0x30 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .debug_aranges
+                0x000000014000d070       0x30 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+ .debug_aranges
+                0x000000014000d0a0       0x20 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+
+.zdebug_aranges
+ *(.zdebug_aranges)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.zdebug_pubnames
+ *(.zdebug_pubnames)
+
+.debug_info     0x000000014000e000     0x2200
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x000000014000e000      0xa14 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .debug_info    0x000000014000ea14      0x48c F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .debug_info    0x000000014000eea0       0x28 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+ .debug_info    0x000000014000eec8     0x121e D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+
+.zdebug_info
+ *(.zdebug_info .zdebug.gnu.linkonce.wi.*)
+
+.debug_abbrev   0x0000000140011000      0x400
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000140011000      0x1d4 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .debug_abbrev  0x00000001400111d4      0x13a F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .debug_abbrev  0x000000014001130e       0x14 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+ .debug_abbrev  0x0000000140011322       0xb6 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+
+.zdebug_abbrev
+ *(.zdebug_abbrev)
+
+.debug_line     0x0000000140012000      0xa00
+ *(.debug_line)
+ .debug_line    0x0000000140012000      0x39e F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .debug_line    0x000000014001239e      0x5ba F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .debug_line    0x0000000140012958       0x5c D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+ .debug_line    0x00000001400129b4       0x48 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+
+.zdebug_line
+ *(.zdebug_line)
+
+.debug_frame    0x0000000140013000      0x400
+ *(.debug_frame*)
+ .debug_frame   0x0000000140013000       0xd8 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .debug_frame   0x00000001400130d8      0x138 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .debug_frame   0x0000000140013210       0x48 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+
+.zdebug_frame
+ *(.zdebug_frame*)
+
+.debug_str      0x0000000140014000      0x200
+ *(.debug_str)
+ .debug_str     0x0000000140014000        0x0 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .debug_str     0x0000000140014000        0x0 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .debug_str     0x0000000140014000       0xa3 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+ .debug_str     0x00000001400140a3        0x0 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+
+.zdebug_str
+ *(.zdebug_str)
+
+.debug_loc
+ *(.debug_loc)
+
+.zdebug_loc
+ *(.zdebug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.zdebug_macinfo
+ *(.zdebug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.zdebug_weaknames
+ *(.zdebug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.zdebug_funcnames
+ *(.zdebug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.zdebug_typenames
+ *(.zdebug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.zdebug_varnames
+ *(.zdebug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.zdebug_pubtypes
+ *(.zdebug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.zdebug_ranges
+ *(.zdebug_ranges)
+
+.debug_types
+ *(.debug_types .gnu.linkonce.wt.*)
+
+.zdebug_types
+ *(.zdebug_types .gnu.linkonce.wt.*)
+
+.debug_addr
+ *(.debug_addr)
+
+.zdebug_addr
+ *(.zdebug_addr)
+
+.debug_line_str
+                0x0000000140015000      0x400
+ *(.debug_line_str)
+ .debug_line_str
+                0x0000000140015000       0xe2 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .debug_line_str
+                0x00000001400150e2       0xd1 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+ .debug_line_str
+                0x00000001400151b3       0x97 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_chkstk_ms.o)
+ .debug_line_str
+                0x000000014001524a      0x161 D:/mingw/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/libgcc.a(_ctors.o)
+
+.zdebug_line_str
+ *(.zdebug_line_str)
+
+.debug_loclists
+                0x0000000140016000      0x600
+ *(.debug_loclists)
+ .debug_loclists
+                0x0000000140016000      0x1f0 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+ .debug_loclists
+                0x00000001400161f0      0x308 F:\0-工具集\vmp研究\samples\_tmp\ccCcge4v.o
+
+.zdebug_loclists
+ *(.zdebug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.zdebug_macro
+ *(.zdebug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.zdebug_names
+ *(.zdebug_names)
+
+.debug_rnglists
+                0x0000000140017000      0x200
+ *(.debug_rnglists)
+ .debug_rnglists
+                0x0000000140017000       0x64 F:\0-工具集\vmp研究\samples\_tmp\ccXy94Ga.o
+
+.zdebug_rnglists
+ *(.zdebug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.zdebug_str_offsets
+ *(.zdebug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.debug_gdb_scripts
+ *(.debug_gdb_scripts)
+
+.zdebug_gdb_scripts
+ *(.zdebug_gdb_scripts)
+OUTPUT(case1_orig_debug.exe pei-x86-64)
+LOAD dll stuff

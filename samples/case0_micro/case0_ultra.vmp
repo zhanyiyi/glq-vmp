@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document>
+    <Protection InputFileName="case0_orig.exe" Options="0" CheckKernelDebugger="false" CompressionMode="0" VMCodeSectionName=".vmp" VMExecutorCount="1" LicenseDataFileName="" OutputFileName="case0_ultra.exe" WaterMarkName="" RunParameters="">
+        <Folders/>
+        <Procedures>
+            <Procedure MapAddress="fn_arith_mba" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="fn_branch_loop" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="fn_switch" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="fn_mem_struct" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="fn_call_chain" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+        </Procedures>
+    </Protection>
+    <DLLBox/>
+    <Script IncludedInCompilation="false"></Script>
+</Document>

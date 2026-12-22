@@ -1,0 +1,97 @@
+{
+  "case0_orig.exe": {
+    "returncode": 0,
+    "stdout": "fn_arith_mba  = 0x8F70F4A8EC2F1E0D\nfn_branch_loop= 0x8DE0FCDA\nfn_switch     = 0x9635A5D1\nfn_mem_struct = 0x01234A1556D72D40\nfn_call_chain = 0xDB2D8E763B50574C\ndigest        = 0xD89ECC11179DC1D0\nSTATUS        = PASS\n",
+    "stderr": "",
+    "bench_iters": 2000,
+    "bench_samples_us": [
+      0.1678,
+      0.1053,
+      0.1058
+    ],
+    "bench_median_us": 0.1058,
+    "bench_mean_us": 0.1263,
+    "bench_raw": [
+      "BENCH iters=2000 total_us=335.50 avg_us=0.1678 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=210.60 avg_us=0.1053 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=211.70 avg_us=0.1058 sink=5446704C8D977F00"
+    ],
+    "matches_orig": true
+  },
+  "case0_mut.exe": {
+    "returncode": 0,
+    "stdout": "fn_arith_mba  = 0x8F70F4A8EC2F1E0D\nfn_branch_loop= 0x8DE0FCDA\nfn_switch     = 0x9635A5D1\nfn_mem_struct = 0x01234A1556D72D40\nfn_call_chain = 0xDB2D8E763B50574C\ndigest        = 0xD89ECC11179DC1D0\nSTATUS        = PASS\n",
+    "stderr": "",
+    "bench_iters": 2000,
+    "bench_samples_us": [
+      0.1979,
+      0.2084,
+      0.2777
+    ],
+    "bench_median_us": 0.2084,
+    "bench_mean_us": 0.228,
+    "bench_raw": [
+      "BENCH iters=2000 total_us=395.90 avg_us=0.1979 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=416.90 avg_us=0.2084 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=555.50 avg_us=0.2777 sink=5446704C8D977F00"
+    ],
+    "matches_orig": true
+  },
+  "case0_virt.exe": {
+    "returncode": 0,
+    "stdout": "fn_arith_mba  = 0x8F70F4A8EC2F1E0D\nfn_branch_loop= 0x8DE0FCDA\nfn_switch     = 0x9635A5D1\nfn_mem_struct = 0x01234A1556D72D40\nfn_call_chain = 0xDB2D8E763B50574C\ndigest        = 0xD89ECC11179DC1D0\nSTATUS        = PASS\n",
+    "stderr": "",
+    "bench_iters": 2000,
+    "bench_samples_us": [
+      311.5273,
+      307.0623,
+      315.9151
+    ],
+    "bench_median_us": 311.5273,
+    "bench_mean_us": 311.5016,
+    "bench_raw": [
+      "BENCH iters=2000 total_us=623054.70 avg_us=311.5273 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=614124.50 avg_us=307.0623 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=631830.20 avg_us=315.9151 sink=5446704C8D977F00"
+    ],
+    "matches_orig": true
+  },
+  "case0_ultra.exe": {
+    "returncode": 0,
+    "stdout": "fn_arith_mba  = 0x8F70F4A8EC2F1E0D\nfn_branch_loop= 0x8DE0FCDA\nfn_switch     = 0x9635A5D1\nfn_mem_struct = 0x01234A1556D72D40\nfn_call_chain = 0xDB2D8E763B50574C\ndigest        = 0xD89ECC11179DC1D0\nSTATUS        = PASS\n",
+    "stderr": "",
+    "bench_iters": 2000,
+    "bench_samples_us": [
+      661.5229,
+      661.0144,
+      657.6138
+    ],
+    "bench_median_us": 661.0144,
+    "bench_mean_us": 660.0504,
+    "bench_raw": [
+      "BENCH iters=2000 total_us=1323045.90 avg_us=661.5229 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=1322028.80 avg_us=661.0144 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=1315227.70 avg_us=657.6138 sink=5446704C8D977F00"
+    ],
+    "matches_orig": true
+  },
+  "case0_virt_packed.exe": {
+    "returncode": 0,
+    "stdout": "fn_arith_mba  = 0x8F70F4A8EC2F1E0D\nfn_branch_loop= 0x8DE0FCDA\nfn_switch     = 0x9635A5D1\nfn_mem_struct = 0x01234A1556D72D40\nfn_call_chain = 0xDB2D8E763B50574C\ndigest        = 0xD89ECC11179DC1D0\nSTATUS        = PASS\n",
+    "stderr": "",
+    "bench_iters": 2000,
+    "bench_samples_us": [
+      317.0567,
+      345.2933,
+      413.6048
+    ],
+    "bench_median_us": 345.2933,
+    "bench_mean_us": 358.6516,
+    "bench_raw": [
+      "BENCH iters=2000 total_us=634113.30 avg_us=317.0567 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=690586.50 avg_us=345.2933 sink=5446704C8D977F00",
+      "BENCH iters=2000 total_us=827209.50 avg_us=413.6048 sink=5446704C8D977F00"
+    ],
+    "matches_orig": true
+  }
+}

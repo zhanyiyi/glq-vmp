@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document>
+    <Protection InputFileName="case2_orig.exe" Options="0" CheckKernelDebugger="false" CompressionMode="0" VMCodeSectionName=".vmp" VMExecutorCount="1" LicenseDataFileName="" OutputFileName="case2_virt_all20.exe" WaterMarkName="" RunParameters="">
+        <Folders/>
+        <Procedures>
+            <Procedure MapAddress="mjson" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_find" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_get_number" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_get_bool" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_get_string" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_get_hex" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_next" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_get_base64" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_base64_dec" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_printf" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_vprintf" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_print_str" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_print_int" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_print_long" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_print_buf" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_print_dbl" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_snprintf" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_pretty" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_merge" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+            <Procedure MapAddress="mjson_globmatch" IncludedInCompilation="true" Options="0" CompilationType="0"/>
+        </Procedures>
+    </Protection>
+    <DLLBox/>
+    <Script IncludedInCompilation="false"></Script>
+</Document>

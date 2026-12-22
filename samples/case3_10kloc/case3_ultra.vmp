@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document>
+    <Protection InputFileName="case3_orig.exe" Options="0" CheckKernelDebugger="false" CompressionMode="0" VMCodeSectionName=".vmp" VMExecutorCount="1" LicenseDataFileName="" OutputFileName="case3_ultra.exe" WaterMarkName="" RunParameters="">
+        <Folders/>
+        <Procedures>
+            <Procedure MapAddress="adler32_z" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="crc32_z" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="compress2" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="uncompress" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="deflate" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+            <Procedure MapAddress="inflate" IncludedInCompilation="true" Options="0" CompilationType="2"/>
+        </Procedures>
+    </Protection>
+    <DLLBox/>
+    <Script IncludedInCompilation="false"></Script>
+</Document>

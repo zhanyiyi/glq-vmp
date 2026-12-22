@@ -1,0 +1,69 @@
+{
+  "elapsed_ms": 10902.7,
+  "fn_arith_mba": {
+    "orig_insns": 38,
+    "mut_insns": 85,
+    "mut_unmodeled": [],
+    "orig_raw_cost": 206,
+    "mut_raw_cost": 206,
+    "orig_simp_cost": 176,
+    "mut_simp_cost": 176,
+    "orig_simp_c": "((((~rcx) & rdx) - ((~rdx) | rcx)) + (((((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) % (((uint64_t)((((uint32_t)r8) * 8) & 0x78)) + (rdx | 1))) << 0xd) ^ (((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) / (((uint64_t)((((uint32_t)r8) * 8) & 0x78)) + (rdx | 1)))))",
+    "mut_simp_c": "((((~rcx) & rdx) - ((~rdx) | rcx)) + (((((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) % (((uint64_t)((((uint32_t)r8) * 8) & 0x78)) + (rdx | 1))) << 0xd) ^ (((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) / (((uint64_t)((((uint32_t)r8) * 8) & 0x78)) + (rdx | 1)))))",
+    "orig_simp_epistemic": {
+      "tier": "ProvedWithinModel",
+      "detail": "exp_a_orig_arith via z3-qfbv-congruence(1steps)",
+      "cert_digest": "cc1ad954d4314e2efb89605ec788dfccb0215e2e388075009d439d7bad83ab58",
+      "premises": [
+        "z3_qfbv_unsat",
+        "congruence_of_equality"
+      ]
+    },
+    "mut_simp_epistemic": {
+      "tier": "ProvedWithinModel",
+      "detail": "exp_a_mut_arith via z3-qfbv-congruence(1steps)",
+      "cert_digest": "0f3a06226720c269c8563ea59fcf2757bd6c2c5b8669c3dac6b690c78ff7411f",
+      "premises": [
+        "z3_qfbv_unsat",
+        "congruence_of_equality"
+      ]
+    },
+    "z3_orig_vs_mut": "proved_model",
+    "z3_orig_vs_mut_epistemic": {
+      "tier": "ProvedWithinModel",
+      "detail": "exp_a_orig_vs_mut_arith via syntactic-identity",
+      "cert_digest": "7f3dd7ee39eeec5f9e4b001b7e2d412807dfa8b47d52c17bb3639811c8016755"
+    },
+    "callee_saved_and_rsp_equiv": {
+      "rbx": "proved_model",
+      "rbp": "proved_model",
+      "rsi": "proved_model",
+      "rdi": "proved_model",
+      "r12": "proved_model",
+      "r13": "proved_model",
+      "r14": "proved_model",
+      "r15": "proved_model",
+      "rsp": "proved_model"
+    },
+    "unicorn_diff": {
+      "vectors": 220,
+      "passed": 220,
+      "failed": 0,
+      "abi_preserved": true
+    }
+  },
+  "fn_call_chain_mba_demo": {
+    "raw_c": "((h1 ^ h2) + ((h1 & h2) << 1))",
+    "raw_cost": 17,
+    "simplified_c": "(h1 + h2)",
+    "simplified_cost": 4,
+    "epistemic": {
+      "tier": "ProvedWithinModel",
+      "detail": "fn_call_chain_mba via z3-qfbv",
+      "cert_digest": "d556d88abb408b04a342476d71357687d221e7e4d5903927e5785113fcba7026",
+      "premises": [
+        "z3_qfbv_unsat"
+      ]
+    }
+  }
+}

@@ -1,0 +1,274 @@
+﻿=== SPECIAL / BRANCH / UNKNOWN HANDLERS (12) ===
+  op=0x05 @ 0x4e28b [vAlu16(not,xchg,movsx)] opB=0 br=[]
+    mov r9w, word ptr [rbp + riz] ; mov r8w, word ptr [rbp + 2] ; test dh, 0xa0 ; sub rbp, 6 ; cmp si, r8w ; sub r9w, r8w ; not r8b ; xchg r8b, r8b ; movsx r8w, r15b ; pushfq ; bswap r8w ; pop r8 ; jmp 0x14004ae55 ; mov word ptr [rbp + 8], r9w
+  op=0x11 @ 0x4b951 [vSpecialBranch(je)] opB=0 br=[('je', '0x4b5d7', '0x4b983')]
+    mov rdi, qword ptr [rbp + riz] ; clc ; movsx ax, r8b ; or rax, 0x1ea2c39c ; mov rax, qword ptr [rbp + 8] ; cmp sil, 0x83 ; stc ; add rbp, 0xc ; test dil, 0x80 ; xor r9d, r9d ; cmp rax, r9 ; je 0x14004b5d7
+  op=0x25 @ 0x49e67 [vAlu32(not,nop,cbw)] opB=0 br=[]
+    mov ecx, dword ptr [rbp + riz] ; btc eax, 0x37 ; rcl eax, 0x34 ; cwde ; mov eax, dword ptr [rbp + 4] ; clc ; sub rbp, 4 ; stc ; cmp esi, 0x17be0211 ; sub ecx, eax ; not ax ; nop ; cbw ; pushfq
+  op=0x50 @ 0x4db53 [vAlu64(mov,clc,sub)] opB=0 br=[]
+    mov rdi, qword ptr [rbp + riz] ; mov rcx, qword ptr [rbp + 8] ; clc ; sub rdi, rcx ; pushfq ; mov cl, 0x12 ; movsx ecx, bp ; pop rcx ; jmp 0x14004b71a ; mov qword ptr [rbp + 8], rdi ; jmp 0x14004b835 ; mov qword ptr [rbp + riz], rcx ; jmp 0x14004b6fb ; jmp 0x14004cce7
+  op=0x54 @ 0x492b6 [vAlu8(sub,xchg,mov)] opB=0 br=[]
+    movzx cx, byte ptr [rbp + riz] ; mov bl, byte ptr [rbp + 2] ; jmp 0x14004a03c ; sub rbp, 6 ; test r9b, r12b ; cmp r8b, bpl ; test esp, 0xc695a42d ; sub cl, bl ; xchg bh, bl ; mov bl, r11b ; pushfq ; movzx bx, r8b ; pop rbx ; mov word ptr [rbp + 8], cx
+  op=0x59 @ 0x4b0c5 [vSpecialBranch(jbe)] opB=1 br=[('jbe', '0x4dfff', '0x4dfea')]
+    movzx r10d, byte ptr [rsi] ; add rsi, 1 ; shl bh, cl ; push rsi ; sub dh, 0xa3 ; cmp r9w, r11w ; push r11 ; cmp eax, r14d ; mov ebx, r10d ; mov edx, ebx ; cmc ; stc ; cmp dil, 0x24 ; sub ecx, ecx
+  op=0x60 @ 0x4b2f9 [vSpecialBranch(jbe)] opB=1 br=[('jbe', '0x4b68f', '0x4b685')]
+    movzx r10d, byte ptr [rsi] ; mov bl, 0x9b ; add rsi, 1 ; clc ; sbb bh, 0x87 ; btr rbx, rcx ; push rsi ; push r11 ; mov ebx, r10d ; mov edx, ebx ; jmp 0x14004d74d ; sub ecx, ecx ; test rax, rdx ; cmp ebx, 4
+  op=0x91 @ 0x49d72 [vSpecialBranch(je)] opB=0 br=[('je', '0x4a91d', '0x4bfad')]
+    mov r10, qword ptr [rbp + riz] ; mov rdi, qword ptr [rbp + 8] ; test sp, 0x248f ; cmp si, 0x5dad ; add rbp, 0xc ; xor ebx, ebx ; clc ; cmp rdi, rbx ; jmp 0x14004bfa7 ; je 0x14004a91d
+  op=0x99 @ 0x493b5 [vSpecialBranch(jbe)] opB=1 br=[('jbe', '0x49402', '0x493f2')]
+    movzx edi, byte ptr [rsi] ; add rsi, 1 ; cmc ; movsx ebx, r10w ; push rsi ; sub dx, cx ; add dl, 0x80 ; push r11 ; not bx ; ror bl, cl ; or dl, bpl ; mov ebx, edi ; bsr dx, si ; sar rdx, cl
+  op=0xc6 @ 0x4dc9d [vSpecialBranch(je)] opB=0 br=[('je', '0x4c15e', '0x4dcd9')]
+    mov r10, qword ptr [rbp + riz] ; movzx rcx, bp ; shl ch, 0xab ; test dl, dil ; mov rcx, qword ptr [rbp + 8] ; cmp r10, 0x73118809 ; test bl, r14b ; test r10d, 0x180ae621 ; add rbp, 0xc ; clc ; xor r8d, r8d ; cmp r8d, edx ; stc ; cmp rcx, r8
+  op=0xda @ 0x4e035 [vSpecialBranch(je)] opB=0 br=[('je', '0x4b39c', '0x4df02')]
+    mov rbx, qword ptr [rbp + riz] ; cmp bp, r14w ; mov al, cl ; add ah, 0x1d ; mov rax, qword ptr [rbp + 8] ; cmp si, 0x479f ; cmp edx, r12d ; add rbp, 0xc ; jmp 0x14004b3de ; sub r9d, r9d ; cmp r10b, r14b ; test cl, r12b ; jmp 0x14004d852 ; cmp rax, r9
+  op=0xfc @ 0x4dec3 [vAlu8(movzx,mov,setb)] opB=0 br=[]
+    movzx cx, byte ptr [rbp + riz] ; or dil, r12b ; mov dil, byte ptr [rbp + 2] ; cmc ; sub rbp, 6 ; sub cl, dil ; movzx di, r9b ; mov di, r13w ; setb dil ; pushfq ; pop rdi ; jmp 0x140049159 ; mov word ptr [rbp + 8], cx ; jmp 0x14004cb86
+
+=== STATIC BYTECODE DECODE FROM 0xe344d ===
+  [  0]  0xe344d: 486420               op=0x48 vPushVReg16_u16idx     0x2064
+  [  1]  0xe3450: 00                   op=0x00 vShl32                 
+  [  2]  0xe3451: 00                   op=0x00 vShl32                 
+  [  3]  0xe3452: 00                   op=0x00 vShl32                 
+  [  4]  0xe3453: 00                   op=0x00 vShl32                 
+  [  5]  0xe3454: 00                   op=0x00 vShl32                 
+  [  6]  0xe3455: 00                   op=0x00 vShl32                 
+  [  7]  0xe3456: 00                   op=0x00 vShl32                 
+  [  8]  0xe3457: 51                   op=0x51 vShr64                 
+  [  9]  0xe3458: 1898                 op=0x18 vPopVReg64             0x98
+  [ 10]  0xe345a: 3e                   op=0x3e vReadMem64             
+  [ 11]  0xe345b: a5b0                 op=0xa5 vPopVReg64             0xb0
+  [ 12]  0xe345d: 0bd3daceec4b48c4d5   op=0x0b vPushImm64_to_64       0xd5c4484beccedad3
+  [ 13]  0xe3466: b7b0                 op=0xb7 vPushVReg64            0xb0
+  [ 14]  0xe3468: 40                   op=0x40 vShl64                 
+  [ 15]  0xe3469: 1898                 op=0x18 vPopVReg64             0x98
+  [ 16]  0xe346b: 642c253113b4b73b2a   op=0x64 vPushImm64_to_64       0x2a3bb7b41331252c
+  [ 17]  0xe3474: 4db0                 op=0x4d vPushVReg64            0xb0
+  [ 18]  0xe3476: 80b0                 op=0x80 vPushVReg64            0xb0
+  [ 19]  0xe3478: 2c                   op=0x2c vNor64                 
+  [ 20]  0xe3479: a570                 op=0xa5 vPopVReg64             0x70
+  [ 21]  0xe347b: 40                   op=0x40 vShl64                 
+  [ 22]  0xe347c: 1890                 op=0x18 vPopVReg64             0x90
+  [ 23]  0xe347e: 40                   op=0x40 vShl64                 
+  [ 24]  0xe347f: a580                 op=0xa5 vPopVReg64             0x80
+  [ 25]  0xe3481: 1868                 op=0x18 vPopVReg64             0x68
+  [ 26]  0xe3483: 0b9800000000000000   op=0x0b vPushImm64_to_64       0x0000000000000098
+  [ 27]  0xe348c: b748                 op=0xb7 vPushVReg64            0x48
+  [ 28]  0xe348e: 8a                   op=0x8a vAdd64                 
+  [ 29]  0xe348f: a590                 op=0xa5 vPopVReg64             0x90
+  [ 30]  0xe3491: 1898                 op=0x18 vPopVReg64             0x98
+  [ 31]  0xe3493: 4d40                 op=0x4d vPushVReg64            0x40
+  [ 32]  0xe3495: 8028                 op=0x80 vPushVReg64            0x28
+  [ 33]  0xe3497: b700                 op=0xb7 vPushVReg64            0x00
+  [ 34]  0xe3499: 4d50                 op=0x4d vPushVReg64            0x50
+  [ 35]  0xe349b: 8060                 op=0x80 vPushVReg64            0x60
+  [ 36]  0xe349d: b788                 op=0xb7 vPushVReg64            0x88
+  [ 37]  0xe349f: 4d58                 op=0x4d vPushVReg64            0x58
+  [ 38]  0xe34a1: 8020                 op=0x80 vPushVReg64            0x20
+  [ 39]  0xe34a3: b718                 op=0xb7 vPushVReg64            0x18
+  [ 40]  0xe34a5: 4d68                 op=0x4d vPushVReg64            0x68
+  [ 41]  0xe34a7: 80a0                 op=0x80 vPushVReg64            0xa0
+  [ 42]  0xe34a9: b7a8                 op=0xb7 vPushVReg64            0xa8
+  [ 43]  0xe34ab: 4d38                 op=0x4d vPushVReg64            0x38
+  [ 44]  0xe34ad: 8010                 op=0x80 vPushVReg64            0x10
+  [ 45]  0xe34af: b7b8                 op=0xb7 vPushVReg64            0xb8
+  [ 46]  0xe34b1: 4d98                 op=0x4d vPushVReg64            0x98
+  [ 47]  0xe34b3: 8030                 op=0x80 vPushVReg64            0x30
+  [ 48]  0xe34b5: a5b0                 op=0xa5 vPopVReg64             0xb0
+  [ 49]  0xe34b7: 1878                 op=0x18 vPopVReg64             0x78
+  [ 50]  0xe34b9: a590                 op=0xa5 vPopVReg64             0x90
+  [ 51]  0xe34bb: 1830                 op=0x18 vPopVReg64             0x30
+  [ 52]  0xe34bd: a598                 op=0xa5 vPopVReg64             0x98
+  [ 53]  0xe34bf: 1848                 op=0x18 vPopVReg64             0x48
+  [ 54]  0xe34c1: a5a8                 op=0xa5 vPopVReg64             0xa8
+  [ 55]  0xe34c3: 1880                 op=0x18 vPopVReg64             0x80
+  [ 56]  0xe34c5: a518                 op=0xa5 vPopVReg64             0x18
+  [ 57]  0xe34c7: 1820                 op=0x18 vPopVReg64             0x20
+  [ 58]  0xe34c9: a570                 op=0xa5 vPopVReg64             0x70
+  [ 59]  0xe34cb: 18b8                 op=0x18 vPopVReg64             0xb8
+  [ 60]  0xe34cd: a510                 op=0xa5 vPopVReg64             0x10
+  [ 61]  0xe34cf: 1858                 op=0x18 vPopVReg64             0x58
+  [ 62]  0xe34d1: a538                 op=0xa5 vPopVReg64             0x38
+  [ 63]  0xe34d3: 1888                 op=0x18 vPopVReg64             0x88
+  [ 64]  0xe34d5: a540                 op=0xa5 vPopVReg64             0x40
+  [ 65]  0xe34d7: 640000000000000000   op=0x64 vPushImm64_to_64       0x0000000000000000
+  [ 66]  0xe34e0: b7a8                 op=0xb7 vPushVReg64            0xa8
+  [ 67]  0xe34e2: 51                   op=0x51 vShr64                 
+  [ 68]  0xe34e3: 1860                 op=0x18 vPopVReg64             0x60
+  [ 69]  0xe34e5: a5c0                 op=0xa5 vPopVReg64             0xc0
+  [ 70]  0xe34e7: 4d78                 op=0x4d vPushVReg64            0x78
+  [ 71]  0xe34e9: 92                   op=0x92 vReadMem64             
+  [ 72]  0xe34ea: 1868                 op=0x18 vPopVReg64             0x68
+  [ 73]  0xe34ec: 0b6b1cc171f2d8e817   op=0x0b vPushImm64_to_64       0x17e8d8f271c11c6b
+  [ 74]  0xe34f5: 8068                 op=0x80 vPushVReg64            0x68
+  [ 75]  0xe34f7: 40                   op=0x40 vShl64                 
+  [ 76]  0xe34f8: a508                 op=0xa5 vPopVReg64             0x08
+  [ 77]  0xe34fa: 6494e33e8e0d2717e8   op=0x64 vPushImm64_to_64       0xe817270d8e3ee394
+  [ 78]  0xe3503: b768                 op=0xb7 vPushVReg64            0x68
+  [ 79]  0xe3505: 4d68                 op=0x4d vPushVReg64            0x68
+  [ 80]  0xe3507: 5d                   op=0x5d vNor64                 
+  [ 81]  0xe3508: 18a0                 op=0x18 vPopVReg64             0xa0
+  [ 82]  0xe350a: 40                   op=0x40 vShl64                 
+  [ 83]  0xe350b: a560                 op=0xa5 vPopVReg64             0x60
+  [ 84]  0xe350d: 40                   op=0x40 vShl64                 
+  [ 85]  0xe350e: 1808                 op=0x18 vPopVReg64             0x08
+  [ 86]  0xe3510: a568                 op=0xa5 vPopVReg64             0x68
+  [ 87]  0xe3512: 8068                 op=0x80 vPushVReg64            0x68
+  [ 88]  0xe3514: b718                 op=0xb7 vPushVReg64            0x18
+  [ 89]  0xe3516: 50                   op=0x50 vAlu64(mov,clc,sub)    
+  [ 90]  0xe3517: 1800                 op=0x18 vPopVReg64             0x00
+  [ 91]  0xe3519: a5a0                 op=0xa5 vPopVReg64             0xa0
+  [ 92]  0xe351b: 320600               op=0x32 vPushImm16_to_16       0x0006
+  [ 93]  0xe351e: 4d00                 op=0x4d vPushVReg64            0x00
+  [ 94]  0xe3520: d0                   op=0xd0 vShr64                 
+  [ 95]  0xe3521: 1860                 op=0x18 vPopVReg64             0x60
+  [ 96]  0xe3523: f9                   op=0xf9 vPushVSP64             
+  [ 97]  0xe3524: c7                   op=0xc7 vReadMem64             
+  [ 98]  0xe3525: 77                   op=0x77 vNor64                 
+  [ 99]  0xe3526: a508                 op=0xa5 vPopVReg64             0x08
+  [100]  0xe3528: 0bfeffffffffffffff   op=0x0b vPushImm64_to_64       0xfffffffffffffffe
+  [101]  0xe3531: ac                   op=0xac vNor64                 
+  [102]  0xe3532: 1808                 op=0x18 vPopVReg64             0x08
+  [103]  0xe3534: 64ffffffffffffffff   op=0x64 vPushImm64_to_64       0xffffffffffffffff
+  [104]  0xe353d: 8a                   op=0x8a vAdd64                 
+  [105]  0xe353e: a530                 op=0xa5 vPopVReg64             0x30
+  [106]  0xe3540: 18a0                 op=0x18 vPopVReg64             0xa0
+  [107]  0xe3542: 0b6e32074001000000   op=0x0b vPushImm64_to_64       0x000000014007326e
+  [108]  0xe354b: 80a8                 op=0x80 vPushVReg64            0xa8
+  [109]  0xe354d: 51                   op=0x51 vShr64                 
+  [110]  0xe354e: a508                 op=0xa5 vPopVReg64             0x08
+  [111]  0xe3550: b7a0                 op=0xb7 vPushVReg64            0xa0
+  [112]  0xe3552: 4da0                 op=0x4d vPushVReg64            0xa0
+  [113]  0xe3554: cc                   op=0xcc vNor64                 
+  [114]  0xe3555: 1850                 op=0x18 vPopVReg64             0x50
+  [115]  0xe3557: 40                   op=0x40 vShl64                 
+  [116]  0xe3558: a5b8                 op=0xa5 vPopVReg64             0xb8
+  [117]  0xe355a: 02                   op=0x02 vPushVSP64             
+  [118]  0xe355b: ca                   op=0xca vReadMem64             
+  [119]  0xe355c: 40                   op=0x40 vShl64                 
+
+=== BYTES AROUND 0xb6654 (fn_arith_mba 0x9E3779B97F4A7C15) ===
+  Candidate vPushImm64 at 0xb6652 (off=-2): op=0x64 vPushImm64_to_64
+  Candidate vPushImm64 at 0xb6653 (off=-1): op=0x0b vPushImm64_to_64
+  Byte @ 0xb6653 = 0x0b -> vPushImm64_to_64 (op_size=8)
+
+=== STATIC BYTECODE DECODE FROM 0xb6653 ===
+  [  0]  0xb6653: 0b157c4a7fb979379e   op=0x0b vPushImm64_to_64       0x9e3779b97f4a7c15
+  [  1]  0xb665c: 1820                 op=0x18 vPopVReg64             0x20
+  [  2]  0xb665e: b8e0ffffff           op=0xb8 vPushImm32_to_32       0xffffffe0
+  [  3]  0xb6663: 8b60                 op=0x8b vPushVReg32            0x60
+  [  4]  0xb6665: f260                 op=0xf2 vPushVReg32            0x60
+  [  5]  0xb6667: e4                   op=0xe4 vNand32                
+  [  6]  0xb6668: a590                 op=0xa5 vPopVReg64             0x90
+  [  7]  0xb666a: d3                   op=0xd3 vNor32                 
+  [  8]  0xb666b: 1890                 op=0x18 vPopVReg64             0x90
+  [  9]  0xb666d: ef60                 op=0xef vPopVReg32             0x60
+  [ 10]  0xb666f: 2800000000           op=0x28 vPushImm32_to_32       0x00000000
+  [ 11]  0xb6674: 3564                 op=0x35 vPopVReg32             0x64
+  [ 12]  0xb6676: 4d20                 op=0x4d vPushVReg64            0x20
+  [ 13]  0xb6678: 8020                 op=0x80 vPushVReg64            0x20
+  [ 14]  0xb667a: 40                   op=0x40 vShl64                 
+  [ 15]  0xb667b: a550                 op=0xa5 vPopVReg64             0x50
+  [ 16]  0xb667d: b710                 op=0xb7 vPushVReg64            0x10
+  [ 17]  0xb667f: 40                   op=0x40 vShl64                 
+  [ 18]  0xb6680: 1800                 op=0x18 vPopVReg64             0x00
+  [ 19]  0xb6682: 4d20                 op=0x4d vPushVReg64            0x20
+  [ 20]  0xb6684: 8010                 op=0x80 vPushVReg64            0x10
+  [ 21]  0xb6686: b710                 op=0xb7 vPushVReg64            0x10
+  [ 22]  0xb6688: 40                   op=0x40 vShl64                 
+  [ 23]  0xb6689: a500                 op=0xa5 vPopVReg64             0x00
+  [ 24]  0xb668b: 40                   op=0x40 vShl64                 
+  [ 25]  0xb668c: 1858                 op=0x18 vPopVReg64             0x58
+  [ 26]  0xb668e: 40                   op=0x40 vShl64                 
+  [ 27]  0xb668f: a5b8                 op=0xa5 vPopVReg64             0xb8
+  [ 28]  0xb6691: 1858                 op=0x18 vPopVReg64             0x58
+  [ 29]  0xb6693: 64b9e5e41c6d4758bf   op=0x64 vPushImm64_to_64       0xbf58476d1ce4e5b9
+  [ 30]  0xb669c: a520                 op=0xa5 vPopVReg64             0x20
+  [ 31]  0xb669e: b807000000           op=0xb8 vPushImm32_to_32       0x00000007
+  [ 32]  0xb66a3: 4960                 op=0x49 vPushVReg32            0x60
+  [ 33]  0xb66a5: c2                   op=0xc2 vAdd32                 
+  [ 34]  0xb66a6: 1870                 op=0x18 vPopVReg64             0x70
+  [ 35]  0xb66a8: 8360                 op=0x83 vPopVReg32             0x60
+  [ 36]  0xb66aa: 2800000000           op=0x28 vPushImm32_to_32       0x00000000
+  [ 37]  0xb66af: b164                 op=0xb1 vPopVReg32             0x64
+  [ 38]  0xb66b1: de60                 op=0xde vPushImm8_to_16        0x60
+  [ 39]  0xb66b3: 4d58                 op=0x4d vPushVReg64            0x58
+  [ 40]  0xb66b5: 02                   op=0x02 vPushVSP64             
+  [ 41]  0xb66b6: ca                   op=0xca vReadMem64             
+  [ 42]  0xb66b7: 16                   op=0x16 vShld64                
+  [ 43]  0xb66b8: a510                 op=0xa5 vPopVReg64             0x10
+  [ 44]  0xb66ba: 18b8                 op=0x18 vPopVReg64             0xb8
+  [ 45]  0xb66bc: 8b68                 op=0x8b vPushVReg32            0x68
+  [ 46]  0xb66be: d660                 op=0xd6 vPopVReg32             0x60
+  [ 47]  0xb66c0: b800000000           op=0xb8 vPushImm32_to_32       0x00000000
+  [ 48]  0xb66c5: ef64                 op=0xef vPopVReg32             0x64
+  [ 49]  0xb66c7: 8020                 op=0x80 vPushVReg64            0x20
+  [ 50]  0xb66c9: b7b8                 op=0xb7 vPushVReg64            0xb8
+  [ 51]  0xb66cb: 57                   op=0x57 vImul(r8)              
+  [ 52]  0xb66cc: a508                 op=0xa5 vPopVReg64             0x08
+  [ 53]  0xb66ce: 1890                 op=0x18 vPopVReg64             0x90
+  [ 54]  0xb66d0: a590                 op=0xa5 vPopVReg64             0x90
+  [ 55]  0xb66d2: 28f8ffffff           op=0x28 vPushImm32_to_32       0xfffffff8
+  [ 56]  0xb66d7: f260                 op=0xf2 vPushVReg32            0x60
+  [ 57]  0xb66d9: 4960                 op=0x49 vPushVReg32            0x60
+  [ 58]  0xb66db: d9                   op=0xd9 vNor32                 
+  [ 59]  0xb66dc: 1800                 op=0x18 vPopVReg64             0x00
+  [ 60]  0xb66de: 2d                   op=0x2d vNor32                 
+  [ 61]  0xb66df: a508                 op=0xa5 vPopVReg64             0x08
+  [ 62]  0xb66e1: 3560                 op=0x35 vPopVReg32             0x60
+  [ 63]  0xb66e3: b800000000           op=0xb8 vPushImm32_to_32       0x00000000
+  [ 64]  0xb66e8: 8364                 op=0x83 vPopVReg32             0x64
+  [ 65]  0xb66ea: 4d38                 op=0x4d vPushVReg64            0x38
+  [ 66]  0xb66ec: 1808                 op=0x18 vPopVReg64             0x08
+  [ 67]  0xb66ee: 2801000000           op=0x28 vPushImm32_to_32       0x00000001
+  [ 68]  0xb66f3: 8b60                 op=0x8b vPushVReg32            0x60
+  [ 69]  0xb66f5: f4                   op=0xf4 vShl32                 
+  [ 70]  0xb66f6: a550                 op=0xa5 vPopVReg64             0x50
+  [ 71]  0xb66f8: b160                 op=0xb1 vPopVReg32             0x60
+  [ 72]  0xb66fa: b800000000           op=0xb8 vPushImm32_to_32       0x00000000
+  [ 73]  0xb66ff: d664                 op=0xd6 vPopVReg32             0x64
+  [ 74]  0xb6701: 4a60                 op=0x4a vPushImm8_to_16        0x60
+  [ 75]  0xb6703: 8008                 op=0x80 vPushVReg64            0x08
+  [ 76]  0xb6705: 06                   op=0x06 vShr64                 
+  [ 77]  0xb6706: 1850                 op=0x18 vPopVReg64             0x50
+  [ 78]  0xb6708: a508                 op=0xa5 vPopVReg64             0x08
+  [ 79]  0xb670a: 320300               op=0x32 vPushImm16_to_16       0x0003
+  [ 80]  0xb670d: b768                 op=0xb7 vPushVReg64            0x68
+  [ 81]  0xb670f: 7a                   op=0x7a vShl64                 
+  [ 82]  0xb6710: 18b8                 op=0x18 vPopVReg64             0xb8
+  [ 83]  0xb6712: 0b0000000000000000   op=0x0b vPushImm64_to_64       0x0000000000000000
+  [ 84]  0xb671b: 8a                   op=0x8a vAdd64                 
+  [ 85]  0xb671c: a5b8                 op=0xa5 vPopVReg64             0xb8
+  [ 86]  0xb671e: 18b8                 op=0x18 vPopVReg64             0xb8
+  [ 87]  0xb6720: 2887ffffff           op=0x28 vPushImm32_to_32       0xffffff87
+  [ 88]  0xb6725: f2b8                 op=0xf2 vPushVReg32            0xb8
+  [ 89]  0xb6727: 49b8                 op=0x49 vPushVReg32            0xb8
+  [ 90]  0xb6729: ec                   op=0xec vNand32                
+  [ 91]  0xb672a: a520                 op=0xa5 vPopVReg64             0x20
+  [ 92]  0xb672c: 98                   op=0x98 vNor32                 
+  [ 93]  0xb672d: 1850                 op=0x18 vPopVReg64             0x50
+  [ 94]  0xb672f: efb8                 op=0xef vPopVReg32             0xb8
+  [ 95]  0xb6731: b800000000           op=0xb8 vPushImm32_to_32       0x00000000
+  [ 96]  0xb6736: 35bc                 op=0x35 vPopVReg32             0xbc
+  [ 97]  0xb6738: 4d08                 op=0x4d vPushVReg64            0x08
+  [ 98]  0xb673a: 8008                 op=0x80 vPushVReg64            0x08
+  [ 99]  0xb673c: 40                   op=0x40 vShl64                 
+  [100]  0xb673d: a560                 op=0xa5 vPopVReg64             0x60
+  [101]  0xb673f: b790                 op=0xb7 vPushVReg64            0x90
+  [102]  0xb6741: 40                   op=0x40 vShl64                 
+  [103]  0xb6742: 1860                 op=0x18 vPopVReg64             0x60
+  [104]  0xb6744: 4d08                 op=0x4d vPushVReg64            0x08
+  [105]  0xb6746: 8090                 op=0x80 vPushVReg64            0x90
+  [106]  0xb6748: b790                 op=0xb7 vPushVReg64            0x90
+  [107]  0xb674a: 40                   op=0x40 vShl64                 
+  [108]  0xb674b: a510                 op=0xa5 vPopVReg64             0x10
+  [109]  0xb674d: 40                   op=0x40 vShl64                 
+  [110]  0xb674e: 1848                 op=0x18 vPopVReg64             0x48
+  [111]  0xb6750: 40                   op=0x40 vShl64                 
+  [112]  0xb6751: a520                 op=0xa5 vPopVReg64             0x20
+  [113]  0xb6753: 1810                 op=0x18 vPopVReg64             0x10
+  [114]  0xb6755: 4d38                 op=0x4d vPushVReg64            0x38
+  [115]  0xb6757: a520                 op=0xa5 vPopVReg64             0x20
+  [116]  0xb6759: 64feffffffffffffff   op=0x64 vPushImm64_to_64       0xfffffffffffffffe
+  [117]  0xb6762: 8020                 op=0x80 vPushVReg64            0x20
+  [118]  0xb6764: b720                 op=0xb7 vPushVReg64            0x20
+  [119]  0xb6766: d5                   op=0xd5 vNor64                 

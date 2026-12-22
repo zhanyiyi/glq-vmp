@@ -1,0 +1,1857 @@
+{
+  "case2_orig.exe": {
+    "file": "case2_orig.exe",
+    "path": "case2_orig.exe",
+    "file_size": 35328,
+    "file_entropy": 5.717,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x1440",
+    "entry_point_section": ".text",
+    "num_sections": 10,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "vsize": 23088,
+        "raw_size": 23552,
+        "entropy": 6.1575,
+        "flags": "RX"
+      },
+      {
+        "name": ".data",
+        "rva": 28672,
+        "vsize": 192,
+        "raw_size": 512,
+        "entropy": 0.7572,
+        "flags": "RW"
+      },
+      {
+        "name": ".rdata",
+        "rva": 32768,
+        "vsize": 2680,
+        "raw_size": 3072,
+        "entropy": 4.4774,
+        "flags": "R"
+      },
+      {
+        "name": ".pdata",
+        "rva": 36864,
+        "vsize": 1080,
+        "raw_size": 1536,
+        "entropy": 3.1557,
+        "flags": "R"
+      },
+      {
+        "name": ".xdata",
+        "rva": 40960,
+        "vsize": 984,
+        "raw_size": 1024,
+        "entropy": 4.1627,
+        "flags": "R"
+      },
+      {
+        "name": ".bss",
+        "rva": 45056,
+        "vsize": 416,
+        "raw_size": 0,
+        "entropy": 0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".edata",
+        "rva": 49152,
+        "vsize": 550,
+        "raw_size": 1024,
+        "entropy": 3.0613,
+        "flags": "R"
+      },
+      {
+        "name": ".idata",
+        "rva": 53248,
+        "vsize": 2456,
+        "raw_size": 2560,
+        "entropy": 3.9247,
+        "flags": "R"
+      },
+      {
+        "name": ".tls",
+        "rva": 57344,
+        "vsize": 16,
+        "raw_size": 512,
+        "entropy": -0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".reloc",
+        "rva": 61440,
+        "vsize": 108,
+        "raw_size": 512,
+        "entropy": 1.3965,
+        "flags": "R"
+      }
+    ],
+    "import_dll_count": 10,
+    "import_func_count": 48,
+    "import_dlls": [
+      {
+        "dll": "KERNEL32.dll",
+        "count": 12
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "count": 5
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-private-l1-1-0.dll",
+        "count": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "count": 14
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "count": 6
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "count": 4
+      }
+    ],
+    "export_count": 20,
+    "pdata_count": 90,
+    "targets": {
+      "mjson": {
+        "rva": "0x2ff0",
+        "va": "0x140002ff0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x2ff0",
+          "end": "0x3435",
+          "size": 1093,
+          "unwind": "0xa100"
+        },
+        "first_bytes": "415641554154555756534883ec7085d2",
+        "stub_insns": [
+          "0x2ff0: push r14",
+          "0x2ff2: push r13",
+          "0x2ff4: push r12",
+          "0x2ff6: push rbp",
+          "0x2ff7: push rdi",
+          "0x2ff8: push rsi",
+          "0x2ff9: push rbx",
+          "0x2ffa: sub rsp, 0x70"
+        ],
+        "first_branch_target": null
+      },
+      "mjson_find": {
+        "rva": "0x3440",
+        "va": "0x140003440",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3440",
+          "end": "0x34ae",
+          "size": 110,
+          "unwind": "0xa114"
+        },
+        "first_bytes": "4883ec68660f6f05b44f000048b80000",
+        "stub_insns": [
+          "0x3440: sub rsp, 0x68",
+          "0x3444: movdqa xmm0, xmmword ptr [rip + 0x4fb4]",
+          "0x344c: movabs rax, 0xffffffff00000000",
+          "0x3456: cmp byte ptr [r8], 0x24",
+          "0x345a: movups xmmword ptr [rsp + 0x28], xmm0"
+        ],
+        "first_branch_target": null
+      },
+      "mjson_get_string": {
+        "rva": "0x3610",
+        "va": "0x140003610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3610",
+          "end": "0x37b5",
+          "size": 421,
+          "unwind": "0xa12c"
+        },
+        "first_bytes": "41554154555756534883ec488bb424a0",
+        "stub_insns": [
+          "0x3610: push r13",
+          "0x3612: push r12",
+          "0x3614: push rbp",
+          "0x3615: push rdi",
+          "0x3616: push rsi",
+          "0x3617: push rbx",
+          "0x3618: sub rsp, 0x48",
+          "0x361c: mov esi, dword ptr [rsp + 0xa0]"
+        ],
+        "first_branch_target": null
+      },
+      "mjson_base64_dec": {
+        "rva": "0x38a0",
+        "va": "0x1400038a0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x38a0",
+          "end": "0x3bb5",
+          "size": 789,
+          "unwind": "0xa14c"
+        },
+        "first_bytes": "4154555756534863d24889c84801ca48",
+        "stub_insns": [
+          "0x38a0: push r12",
+          "0x38a2: push rbp",
+          "0x38a3: push rdi",
+          "0x38a4: push rsi",
+          "0x38a5: push rbx",
+          "0x38a6: movsxd rdx, edx",
+          "0x38a9: mov rax, rcx",
+          "0x38ac: add rdx, rcx"
+        ],
+        "first_branch_target": null
+      },
+      "mjson_pretty": {
+        "rva": "0x4a60",
+        "va": "0x140004a60",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4a60",
+          "end": "0x4acd",
+          "size": 109,
+          "unwind": "0xa22c"
+        },
+        "first_bytes": "5756534883ec504889cb4c89c14c89cf",
+        "stub_insns": [
+          "0x4a60: push rdi",
+          "0x4a61: push rsi",
+          "0x4a62: push rbx",
+          "0x4a63: sub rsp, 0x50",
+          "0x4a67: mov rbx, rcx",
+          "0x4a6a: mov rcx, r8",
+          "0x4a6d: mov rdi, r9",
+          "0x4a70: mov qword ptr [rsp + 0x30], r8"
+        ],
+        "first_branch_target": null
+      },
+      "mjson_merge": {
+        "rva": "0x4610",
+        "va": "0x140004610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4610",
+          "end": "0x4a55",
+          "size": 1093,
+          "unwind": "0xa204"
+        },
+        "first_bytes": "5541574156415541545756534881ecd8",
+        "stub_insns": [
+          "0x4610: push rbp",
+          "0x4611: push r15",
+          "0x4613: push r14",
+          "0x4615: push r13",
+          "0x4617: push r12",
+          "0x4619: push rdi",
+          "0x461a: push rsi",
+          "0x461b: push rbx"
+        ],
+        "first_branch_target": null
+      }
+    }
+  },
+  "case2_virt_1fn.exe": {
+    "file": "case2_virt_1fn.exe",
+    "path": "case2_virt_1fn.exe",
+    "file_size": 1237504,
+    "file_entropy": 5.912,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x13157b",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "vsize": 23088,
+        "raw_size": 23552,
+        "entropy": 6.1946,
+        "flags": "RX"
+      },
+      {
+        "name": ".data",
+        "rva": 28672,
+        "vsize": 192,
+        "raw_size": 512,
+        "entropy": 0.7572,
+        "flags": "RW"
+      },
+      {
+        "name": ".rdata",
+        "rva": 32768,
+        "vsize": 2680,
+        "raw_size": 3072,
+        "entropy": 4.4774,
+        "flags": "R"
+      },
+      {
+        "name": ".pdata",
+        "rva": 36864,
+        "vsize": 1080,
+        "raw_size": 1536,
+        "entropy": 4.2017,
+        "flags": "R"
+      },
+      {
+        "name": ".xdata",
+        "rva": 40960,
+        "vsize": 984,
+        "raw_size": 1024,
+        "entropy": 4.1627,
+        "flags": "R"
+      },
+      {
+        "name": ".bss",
+        "rva": 45056,
+        "vsize": 416,
+        "raw_size": 0,
+        "entropy": 0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".edata",
+        "rva": 49152,
+        "vsize": 550,
+        "raw_size": 1024,
+        "entropy": 3.0613,
+        "flags": "R"
+      },
+      {
+        "name": ".idata",
+        "rva": 53248,
+        "vsize": 2456,
+        "raw_size": 2560,
+        "entropy": 6.0374,
+        "flags": "R"
+      },
+      {
+        "name": ".tls",
+        "rva": 57344,
+        "vsize": 16,
+        "raw_size": 512,
+        "entropy": -0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp0",
+        "rva": 61440,
+        "vsize": 946817,
+        "raw_size": 947200,
+        "entropy": 5.871,
+        "flags": "RX"
+      },
+      {
+        "name": ".vmp1",
+        "rva": 1011712,
+        "vsize": 1312,
+        "raw_size": 1536,
+        "entropy": 2.705,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp2",
+        "rva": 1015808,
+        "vsize": 252532,
+        "raw_size": 252928,
+        "entropy": 5.916,
+        "flags": "RX"
+      },
+      {
+        "name": ".reloc",
+        "rva": 1269760,
+        "vsize": 712,
+        "raw_size": 1024,
+        "entropy": 4.1982,
+        "flags": "R"
+      }
+    ],
+    "import_dll_count": 11,
+    "import_func_count": 153,
+    "import_dlls": [
+      {
+        "dll": "KERNEL32.dll",
+        "count": 12
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "count": 5
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-private-l1-1-0.dll",
+        "count": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "count": 14
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "count": 6
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "count": 4
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "count": 105
+      }
+    ],
+    "export_count": 20,
+    "pdata_count": 1087,
+    "targets": {
+      "mjson": {
+        "rva": "0x2ff0",
+        "va": "0x140002ff0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x2ff0",
+          "end": "0x3435",
+          "size": 1093,
+          "unwind": "0xa100"
+        },
+        "first_bytes": "e9df1f02004898c3210a04000ae40400",
+        "stub_insns": [
+          "0x2ff0: jmp 0x140024fd4",
+          "0x2ff5: cdqe",
+          "0x2ff7: ret",
+          "0x2ff8: and dword ptr [rdx], ecx",
+          "0x2ffa: add al, 0",
+          "0x2ffc: or ah, ah",
+          "0x2ffe: add al, 0",
+          "0x3000: add eax, 0xca000a64"
+        ],
+        "first_branch_target": {
+          "rva": "0x24fd4",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_find": {
+        "rva": "0x3440",
+        "va": "0x140003440",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3440",
+          "end": "0x34ae",
+          "size": 110,
+          "unwind": "0xa114"
+        },
+        "first_bytes": "4883ec68660f6f05b44f000048b80000",
+        "stub_insns": [
+          "0x3440: sub rsp, 0x68",
+          "0x3444: movdqa xmm0, xmmword ptr [rip + 0x4fb4]",
+          "0x344c: movabs rax, 0xffffffff00000000",
+          "0x3456: cmp byte ptr [r8], 0x24",
+          "0x345a: movups xmmword ptr [rsp + 0x28], xmm0"
+        ],
+        "first_branch_target": null
+      },
+      "mjson_get_string": {
+        "rva": "0x3610",
+        "va": "0x140003610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3610",
+          "end": "0x37b5",
+          "size": 421,
+          "unwind": "0xa12c"
+        },
+        "first_bytes": "41554154555756534883ec488bb424a0",
+        "stub_insns": [
+          "0x3610: push r13",
+          "0x3612: push r12",
+          "0x3614: push rbp",
+          "0x3615: push rdi",
+          "0x3616: push rsi",
+          "0x3617: push rbx",
+          "0x3618: sub rsp, 0x48",
+          "0x361c: mov esi, dword ptr [rsp + 0xa0]"
+        ],
+        "first_branch_target": null
+      },
+      "mjson_base64_dec": {
+        "rva": "0x38a0",
+        "va": "0x1400038a0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x38a0",
+          "end": "0x3bb5",
+          "size": 789,
+          "unwind": "0xa14c"
+        },
+        "first_bytes": "4154555756534863d24889c84801ca48",
+        "stub_insns": [
+          "0x38a0: push r12",
+          "0x38a2: push rbp",
+          "0x38a3: push rdi",
+          "0x38a4: push rsi",
+          "0x38a5: push rbx",
+          "0x38a6: movsxd rdx, edx",
+          "0x38a9: mov rax, rcx",
+          "0x38ac: add rdx, rcx"
+        ],
+        "first_branch_target": null
+      },
+      "mjson_pretty": {
+        "rva": "0x4a60",
+        "va": "0x140004a60",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4a60",
+          "end": "0x4acd",
+          "size": 109,
+          "unwind": "0xa22c"
+        },
+        "first_bytes": "5756534883ec504889cb4c89c14c89cf",
+        "stub_insns": [
+          "0x4a60: push rdi",
+          "0x4a61: push rsi",
+          "0x4a62: push rbx",
+          "0x4a63: sub rsp, 0x50",
+          "0x4a67: mov rbx, rcx",
+          "0x4a6a: mov rcx, r8",
+          "0x4a6d: mov rdi, r9",
+          "0x4a70: mov qword ptr [rsp + 0x30], r8"
+        ],
+        "first_branch_target": null
+      },
+      "mjson_merge": {
+        "rva": "0x4610",
+        "va": "0x140004610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4610",
+          "end": "0x4a55",
+          "size": 1093,
+          "unwind": "0xa204"
+        },
+        "first_bytes": "5541574156415541545756534881ecd8",
+        "stub_insns": [
+          "0x4610: push rbp",
+          "0x4611: push r15",
+          "0x4613: push r14",
+          "0x4615: push r13",
+          "0x4617: push r12",
+          "0x4619: push rdi",
+          "0x461a: push rsi",
+          "0x461b: push rbx"
+        ],
+        "first_branch_target": null
+      }
+    }
+  },
+  "case2_mut.exe": {
+    "file": "case2_mut.exe",
+    "path": "case2_mut.exe",
+    "file_size": 1207808,
+    "file_entropy": 6.0332,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x102a9b",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "vsize": 23088,
+        "raw_size": 23552,
+        "entropy": 6.2931,
+        "flags": "RX"
+      },
+      {
+        "name": ".data",
+        "rva": 28672,
+        "vsize": 192,
+        "raw_size": 512,
+        "entropy": 0.7572,
+        "flags": "RW"
+      },
+      {
+        "name": ".rdata",
+        "rva": 32768,
+        "vsize": 2680,
+        "raw_size": 3072,
+        "entropy": 4.4774,
+        "flags": "R"
+      },
+      {
+        "name": ".pdata",
+        "rva": 36864,
+        "vsize": 1080,
+        "raw_size": 1536,
+        "entropy": 4.3224,
+        "flags": "R"
+      },
+      {
+        "name": ".xdata",
+        "rva": 40960,
+        "vsize": 984,
+        "raw_size": 1024,
+        "entropy": 4.1627,
+        "flags": "R"
+      },
+      {
+        "name": ".bss",
+        "rva": 45056,
+        "vsize": 416,
+        "raw_size": 0,
+        "entropy": 0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".edata",
+        "rva": 49152,
+        "vsize": 550,
+        "raw_size": 1024,
+        "entropy": 3.0613,
+        "flags": "R"
+      },
+      {
+        "name": ".idata",
+        "rva": 53248,
+        "vsize": 2456,
+        "raw_size": 2560,
+        "entropy": 6.1208,
+        "flags": "R"
+      },
+      {
+        "name": ".tls",
+        "rva": 57344,
+        "vsize": 16,
+        "raw_size": 512,
+        "entropy": -0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp0",
+        "rva": 61440,
+        "vsize": 920391,
+        "raw_size": 920576,
+        "entropy": 6.0073,
+        "flags": "RX"
+      },
+      {
+        "name": ".vmp1",
+        "rva": 983040,
+        "vsize": 1312,
+        "raw_size": 1536,
+        "entropy": 2.7033,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp2",
+        "rva": 987136,
+        "vsize": 249360,
+        "raw_size": 249856,
+        "entropy": 6.0004,
+        "flags": "RX"
+      },
+      {
+        "name": ".reloc",
+        "rva": 1236992,
+        "vsize": 712,
+        "raw_size": 1024,
+        "entropy": 4.1951,
+        "flags": "R"
+      }
+    ],
+    "import_dll_count": 11,
+    "import_func_count": 153,
+    "import_dlls": [
+      {
+        "dll": "KERNEL32.dll",
+        "count": 12
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "count": 5
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-private-l1-1-0.dll",
+        "count": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "count": 14
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "count": 6
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "count": 4
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "count": 105
+      }
+    ],
+    "export_count": 20,
+    "pdata_count": 1092,
+    "targets": {
+      "mjson": {
+        "rva": "0x2ff0",
+        "va": "0x140002ff0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x2ff0",
+          "end": "0x3435",
+          "size": 1093,
+          "unwind": "0xa100"
+        },
+        "first_bytes": "e977d70400c3f3c321000000c0840100",
+        "stub_insns": [
+          "0x2ff0: jmp 0x14005076c",
+          "0x2ff5: ret",
+          "0x2ff6: repz ret",
+          "0x2ff8: and dword ptr [rax], eax",
+          "0x2ffa: add byte ptr [rax], al",
+          "0x2ffc: rol byte ptr [rcx + rax + 0x184ca00], 0",
+          "0x3004: sub byte ptr [rsi - 0x6c97ffff], dh",
+          "0x300a: mov dword ptr [rbp - 0x47491734], ebp"
+        ],
+        "first_branch_target": {
+          "rva": "0x5076c",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_find": {
+        "rva": "0x3440",
+        "va": "0x140003440",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3440",
+          "end": "0x34ae",
+          "size": 110,
+          "unwind": "0xa114"
+        },
+        "first_bytes": "e9451d0500727b612205931903000000",
+        "stub_insns": [
+          "0x3440: jmp 0x14005518a",
+          "0x3445: jb 0x1400034c2"
+        ],
+        "first_branch_target": {
+          "rva": "0x5518a",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_get_string": {
+        "rva": "0x3610",
+        "va": "0x140003610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3610",
+          "end": "0x37b5",
+          "size": 421,
+          "unwind": "0xa12c"
+        },
+        "first_bytes": "e934e50400a000ab80be302db8a050ab",
+        "stub_insns": [
+          "0x3610: jmp 0x140051b49",
+          "0x3615: movabs al, byte ptr [0xa0b82d30be80ab00]",
+          "0x361e: push rax",
+          "0x361f: stosd dword ptr [rdi], eax",
+          "0x3620: mov byte ptr [rsi - 0x5fa7d2b8], bh",
+          "0x3626: adc byte ptr [rbx + 0x2d70be60], ch"
+        ],
+        "first_branch_target": {
+          "rva": "0x51b49",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_base64_dec": {
+        "rva": "0x38a0",
+        "va": "0x1400038a0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x38a0",
+          "end": "0x3bb5",
+          "size": 789,
+          "unwind": "0xa14c"
+        },
+        "first_bytes": "e986d604004efbac2205931901000000",
+        "stub_insns": [
+          "0x38a0: jmp 0x140050f2b",
+          "0x38a5: sti",
+          "0x38a7: lodsb al, byte ptr [rsi]",
+          "0x38a8: and al, byte ptr [rip + 0x11993]",
+          "0x38ae: add byte ptr [rax], al",
+          "0x38b0: or al, 0x90",
+          "0x38b2: add al, byte ptr [rax]",
+          "0x38b4: add byte ptr [rax], al"
+        ],
+        "first_branch_target": {
+          "rva": "0x50f2b",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_pretty": {
+        "rva": "0x4a60",
+        "va": "0x140004a60",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4a60",
+          "end": "0x4acd",
+          "size": 109,
+          "unwind": "0xa22c"
+        },
+        "first_bytes": "e909ed0400ab28be682d60a0b8aba0be",
+        "stub_insns": [
+          "0x4a60: jmp 0x14005376e",
+          "0x4a65: stosd dword ptr [rdi], eax",
+          "0x4a66: sub byte ptr [rsi - 0x5f9fd298], bh",
+          "0x4a6c: mov eax, 0x40bea0ab",
+          "0x4a71: sub eax, 0xab98a0a8",
+          "0x4a76: and byte ptr [rsi - 0x5fe7d2f8], bh"
+        ],
+        "first_branch_target": {
+          "rva": "0x5376e",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_merge": {
+        "rva": "0x4610",
+        "va": "0x140004610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4610",
+          "end": "0x4a55",
+          "size": 1093,
+          "unwind": "0xa204"
+        },
+        "first_bytes": "e96eff0400a008aba0be282d40a050ab",
+        "stub_insns": [
+          "0x4610: jmp 0x140054583",
+          "0x4615: movabs al, byte ptr [0xa0402d28bea0ab08]",
+          "0x461e: push rax",
+          "0x461f: stosd dword ptr [rdi], eax",
+          "0x4620: mov al, 0xbe",
+          "0x4622: jo 0x140004651",
+          "0x4624: mov byte ptr [rax - 0x41cf54b8], ah",
+          "0x462a: push 0x78a0982d"
+        ],
+        "first_branch_target": {
+          "rva": "0x54583",
+          "section": ".vmp0"
+        }
+      }
+    }
+  },
+  "case2_virt.exe": {
+    "file": "case2_virt.exe",
+    "path": "case2_virt.exe",
+    "file_size": 1286144,
+    "file_entropy": 5.8362,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x11bbae",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "vsize": 23088,
+        "raw_size": 23552,
+        "entropy": 6.2484,
+        "flags": "RX"
+      },
+      {
+        "name": ".data",
+        "rva": 28672,
+        "vsize": 192,
+        "raw_size": 512,
+        "entropy": 0.7572,
+        "flags": "RW"
+      },
+      {
+        "name": ".rdata",
+        "rva": 32768,
+        "vsize": 2680,
+        "raw_size": 3072,
+        "entropy": 4.4774,
+        "flags": "R"
+      },
+      {
+        "name": ".pdata",
+        "rva": 36864,
+        "vsize": 1080,
+        "raw_size": 1536,
+        "entropy": 4.4161,
+        "flags": "R"
+      },
+      {
+        "name": ".xdata",
+        "rva": 40960,
+        "vsize": 984,
+        "raw_size": 1024,
+        "entropy": 4.1627,
+        "flags": "R"
+      },
+      {
+        "name": ".bss",
+        "rva": 45056,
+        "vsize": 416,
+        "raw_size": 0,
+        "entropy": 0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".edata",
+        "rva": 49152,
+        "vsize": 550,
+        "raw_size": 1024,
+        "entropy": 3.0613,
+        "flags": "R"
+      },
+      {
+        "name": ".idata",
+        "rva": 53248,
+        "vsize": 2456,
+        "raw_size": 2560,
+        "entropy": 6.1226,
+        "flags": "R"
+      },
+      {
+        "name": ".tls",
+        "rva": 57344,
+        "vsize": 16,
+        "raw_size": 512,
+        "entropy": -0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp0",
+        "rva": 61440,
+        "vsize": 998015,
+        "raw_size": 998400,
+        "entropy": 5.7971,
+        "flags": "RX"
+      },
+      {
+        "name": ".vmp1",
+        "rva": 1060864,
+        "vsize": 1312,
+        "raw_size": 1536,
+        "entropy": 2.7262,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp2",
+        "rva": 1064960,
+        "vsize": 250224,
+        "raw_size": 250368,
+        "entropy": 5.8302,
+        "flags": "RX"
+      },
+      {
+        "name": ".reloc",
+        "rva": 1318912,
+        "vsize": 712,
+        "raw_size": 1024,
+        "entropy": 4.1921,
+        "flags": "R"
+      }
+    ],
+    "import_dll_count": 11,
+    "import_func_count": 153,
+    "import_dlls": [
+      {
+        "dll": "KERNEL32.dll",
+        "count": 12
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "count": 5
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-private-l1-1-0.dll",
+        "count": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "count": 14
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "count": 6
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "count": 4
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "count": 105
+      }
+    ],
+    "export_count": 20,
+    "pdata_count": 1092,
+    "targets": {
+      "mjson": {
+        "rva": "0x2ff0",
+        "va": "0x140002ff0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x2ff0",
+          "end": "0x3435",
+          "size": 1093,
+          "unwind": "0xa100"
+        },
+        "first_bytes": "e990bb0100c3c3ee2100000040a70100",
+        "stub_insns": [
+          "0x2ff0: jmp 0x14001eb85",
+          "0x2ff5: ret",
+          "0x2ff6: ret",
+          "0x2ff7: out dx, al",
+          "0x2ff8: and dword ptr [rax], eax",
+          "0x2ffa: add byte ptr [rax], al",
+          "0x2ffc: cmpsd dword ptr [rsi], dword ptr [rdi]",
+          "0x2ffe: add dword ptr [rax], eax"
+        ],
+        "first_branch_target": {
+          "rva": "0x1eb85",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_find": {
+        "rva": "0x3440",
+        "va": "0x140003440",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3440",
+          "end": "0x34ae",
+          "size": 110,
+          "unwind": "0xa114"
+        },
+        "first_bytes": "e925a201004a999911330a0027011b00",
+        "stub_insns": [
+          "0x3440: jmp 0x14001d66a",
+          "0x3445: cqo",
+          "0x3447: cdq",
+          "0x3448: adc dword ptr [rbx], esi",
+          "0x344a: or al, byte ptr [rax]"
+        ],
+        "first_branch_target": {
+          "rva": "0x1d66a",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_get_string": {
+        "rva": "0x3610",
+        "va": "0x140003610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3610",
+          "end": "0x37b5",
+          "size": 421,
+          "unwind": "0xa12c"
+        },
+        "first_bytes": "e945fbffff7298a55034207248a57034",
+        "stub_insns": [
+          "0x3610: jmp 0x14000315a",
+          "0x3615: jb 0x1400035af",
+          "0x3617: movsd dword ptr [rdi], dword ptr [rsi]",
+          "0x3618: push rax",
+          "0x3619: xor al, 0x20",
+          "0x361b: jb 0x140003665",
+          "0x361d: movsd dword ptr [rdi], dword ptr [rsi]",
+          "0x361e: jo 0x140003654"
+        ],
+        "first_branch_target": {
+          "rva": "0x315a",
+          "section": ".text"
+        }
+      },
+      "mjson_base64_dec": {
+        "rva": "0x38a0",
+        "va": "0x1400038a0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x38a0",
+          "end": "0x3bb5",
+          "size": 789,
+          "unwind": "0xa14c"
+        },
+        "first_bytes": "e922a30100a681ba2205931902000000",
+        "stub_insns": [
+          "0x38a0: jmp 0x14001dbc7",
+          "0x38a5: cmpsb byte ptr [rsi], byte ptr [rdi]",
+          "0x38a6: cmp dword ptr [rdx + 0x19930522], 2",
+          "0x38b0: movsb byte ptr [rdi], byte ptr [rsi]",
+          "0x38b1: add r8b, byte ptr [r8]",
+          "0x38b4: add byte ptr [rax], al",
+          "0x38b6: add byte ptr [rax], al",
+          "0x38b8: add byte ptr [rax], al"
+        ],
+        "first_branch_target": {
+          "rva": "0x1dbc7",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_pretty": {
+        "rva": "0x4a60",
+        "va": "0x140004a60",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4a60",
+          "end": "0x4acd",
+          "size": 109,
+          "unwind": "0xa22c"
+        },
+        "first_bytes": "e9d0010200349872b0a588341072a0a5",
+        "stub_insns": [
+          "0x4a60: jmp 0x140024c35",
+          "0x4a65: xor al, 0x98",
+          "0x4a67: jb 0x140004a19",
+          "0x4a69: movsd dword ptr [rdi], dword ptr [rsi]",
+          "0x4a6a: mov byte ptr [rax + rdx], dh",
+          "0x4a6d: jb 0x140004a0f",
+          "0x4a6f: movsd dword ptr [rdi], dword ptr [rsi]",
+          "0x4a70: and byte ptr [rax + riz*2], dh"
+        ],
+        "first_branch_target": {
+          "rva": "0x24c35",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_merge": {
+        "rva": "0x4610",
+        "va": "0x140004610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4610",
+          "end": "0x4a55",
+          "size": 1093,
+          "unwind": "0xa204"
+        },
+        "first_bytes": "e977900100a558343872a0a580349072",
+        "stub_insns": [
+          "0x4610: jmp 0x14001d68c",
+          "0x4615: movsd dword ptr [rdi], dword ptr [rsi]",
+          "0x4616: pop rax",
+          "0x4617: xor al, 0x38",
+          "0x4619: jb 0x1400045bb",
+          "0x461b: movsd dword ptr [rdi], dword ptr [rsi]",
+          "0x461c: xor byte ptr [rax + rdx*4], 0x72",
+          "0x4620: and byte ptr [rbp + 0x72003488], ah"
+        ],
+        "first_branch_target": {
+          "rva": "0x1d68c",
+          "section": ".vmp0"
+        }
+      }
+    }
+  },
+  "case2_ultra.exe": {
+    "file": "case2_ultra.exe",
+    "path": "case2_ultra.exe",
+    "file_size": 1339392,
+    "file_entropy": 5.7554,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x14b112",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "vsize": 23088,
+        "raw_size": 23552,
+        "entropy": 6.2745,
+        "flags": "RX"
+      },
+      {
+        "name": ".data",
+        "rva": 28672,
+        "vsize": 192,
+        "raw_size": 512,
+        "entropy": 0.7572,
+        "flags": "RW"
+      },
+      {
+        "name": ".rdata",
+        "rva": 32768,
+        "vsize": 2680,
+        "raw_size": 3072,
+        "entropy": 4.4774,
+        "flags": "R"
+      },
+      {
+        "name": ".pdata",
+        "rva": 36864,
+        "vsize": 1080,
+        "raw_size": 1536,
+        "entropy": 4.0006,
+        "flags": "R"
+      },
+      {
+        "name": ".xdata",
+        "rva": 40960,
+        "vsize": 984,
+        "raw_size": 1024,
+        "entropy": 4.1627,
+        "flags": "R"
+      },
+      {
+        "name": ".bss",
+        "rva": 45056,
+        "vsize": 416,
+        "raw_size": 0,
+        "entropy": 0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".edata",
+        "rva": 49152,
+        "vsize": 550,
+        "raw_size": 1024,
+        "entropy": 3.0613,
+        "flags": "R"
+      },
+      {
+        "name": ".idata",
+        "rva": 53248,
+        "vsize": 2456,
+        "raw_size": 2560,
+        "entropy": 6.0581,
+        "flags": "R"
+      },
+      {
+        "name": ".tls",
+        "rva": 57344,
+        "vsize": 16,
+        "raw_size": 512,
+        "entropy": -0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp0",
+        "rva": 61440,
+        "vsize": 1050594,
+        "raw_size": 1050624,
+        "entropy": 5.716,
+        "flags": "RX"
+      },
+      {
+        "name": ".vmp1",
+        "rva": 1114112,
+        "vsize": 1312,
+        "raw_size": 1536,
+        "entropy": 2.7189,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp2",
+        "rva": 1118208,
+        "vsize": 250960,
+        "raw_size": 251392,
+        "entropy": 5.7484,
+        "flags": "RX"
+      },
+      {
+        "name": ".reloc",
+        "rva": 1372160,
+        "vsize": 712,
+        "raw_size": 1024,
+        "entropy": 4.1926,
+        "flags": "R"
+      }
+    ],
+    "import_dll_count": 11,
+    "import_func_count": 153,
+    "import_dlls": [
+      {
+        "dll": "KERNEL32.dll",
+        "count": 12
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "count": 5
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-private-l1-1-0.dll",
+        "count": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "count": 14
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "count": 6
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "count": 4
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "count": 105
+      }
+    ],
+    "export_count": 20,
+    "pdata_count": 1092,
+    "targets": {
+      "mjson": {
+        "rva": "0x2ff0",
+        "va": "0x140002ff0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x2ff0",
+          "end": "0x3435",
+          "size": 1093,
+          "unwind": "0xa100"
+        },
+        "first_bytes": "e9ca1c0200c3c3c3211b0a001be46c00",
+        "stub_insns": [
+          "0x2ff0: jmp 0x140024cbf",
+          "0x2ff5: ret",
+          "0x2ff6: ret",
+          "0x2ff7: ret",
+          "0x2ff8: and dword ptr [rbx], ebx",
+          "0x2ffa: or al, byte ptr [rax]",
+          "0x2ffc: sbb esp, esp",
+          "0x2ffe: insb byte ptr [rdi], dx"
+        ],
+        "first_branch_target": {
+          "rva": "0x24cbf",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_find": {
+        "rva": "0x3440",
+        "va": "0x140003440",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3440",
+          "end": "0x34ae",
+          "size": 110,
+          "unwind": "0xa114"
+        },
+        "first_bytes": "e9cc6801008d02bb09190b5519531401",
+        "stub_insns": [
+          "0x3440: jmp 0x140019d11",
+          "0x3445: lea eax, [rdx]",
+          "0x3447: mov ebx, 0x550b1909",
+          "0x344c: sbb dword ptr [rbx + 0x14], edx",
+          "0x344f: add dword ptr [rip + 0xbf00d00], esp",
+          "0x3455: loopne 0x140003460",
+          "0x3457: rol byte ptr [rdi], 1",
+          "0x3459: rol byte ptr [rip + 0x3600470], 0x30"
+        ],
+        "first_branch_target": {
+          "rva": "0x19d11",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_get_string": {
+        "rva": "0x3610",
+        "va": "0x140003610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3610",
+          "end": "0x37b5",
+          "size": 421,
+          "unwind": "0xa12c"
+        },
+        "first_bytes": "e9a30200003478ac0834b8ac003460ac",
+        "stub_insns": [
+          "0x3610: jmp 0x1400038b8",
+          "0x3615: xor al, 0x78",
+          "0x3617: lodsb al, byte ptr [rsi]",
+          "0x3618: or byte ptr [rax + rdi*4], dh",
+          "0x361b: lodsb al, byte ptr [rsi]",
+          "0x361c: add byte ptr [rax + riz*2], dh",
+          "0x361f: lodsb al, byte ptr [rsi]",
+          "0x3620: pop rax"
+        ],
+        "first_branch_target": {
+          "rva": "0x38b8",
+          "section": ".text"
+        }
+      },
+      "mjson_base64_dec": {
+        "rva": "0x38a0",
+        "va": "0x1400038a0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x38a0",
+          "end": "0x3bb5",
+          "size": 789,
+          "unwind": "0xa14c"
+        },
+        "first_bytes": "e9abe701000cc58e21000000c09b0100",
+        "stub_insns": [
+          "0x38a0: jmp 0x140022050",
+          "0x38a5: or al, 0xc5",
+          "0x38a7: mov fs, word ptr [rcx]",
+          "0x38a9: add byte ptr [rax], al",
+          "0x38ab: add al, al",
+          "0x38ad: wait",
+          "0x38ae: add dword ptr [rax], eax",
+          "0x38b0: out dx, eax"
+        ],
+        "first_branch_target": {
+          "rva": "0x22050",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_pretty": {
+        "rva": "0x4a60",
+        "va": "0x140004a60",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4a60",
+          "end": "0x4acd",
+          "size": 109,
+          "unwind": "0xa22c"
+        },
+        "first_bytes": "e973fdffffacb83458ac783418aca034",
+        "stub_insns": [
+          "0x4a60: jmp 0x1400047d8",
+          "0x4a65: lodsb al, byte ptr [rsi]",
+          "0x4a66: mov eax, 0x78ac5834",
+          "0x4a6b: xor al, 0x18",
+          "0x4a6d: lodsb al, byte ptr [rsi]",
+          "0x4a6e: movabs al, byte ptr [0x48ac8834a8ac9034]",
+          "0x4a77: xor al, 0xb0",
+          "0x4a79: lodsb al, byte ptr [rsi]"
+        ],
+        "first_branch_target": {
+          "rva": "0x47d8",
+          "section": ".text"
+        }
+      },
+      "mjson_merge": {
+        "rva": "0x4610",
+        "va": "0x140004610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4610",
+          "end": "0x4a55",
+          "size": 1093,
+          "unwind": "0xa204"
+        },
+        "first_bytes": "e986ca00003438ac6034a8ac003448ac",
+        "stub_insns": [
+          "0x4610: jmp 0x14001109b",
+          "0x4615: xor al, 0x38",
+          "0x4617: lodsb al, byte ptr [rsi]"
+        ],
+        "first_branch_target": {
+          "rva": "0x1109b",
+          "section": ".vmp0"
+        }
+      }
+    }
+  },
+  "case2_virt_all20.exe": {
+    "file": "case2_virt_all20.exe",
+    "path": "case2_virt_all20.exe",
+    "file_size": 1372672,
+    "file_entropy": 5.8279,
+    "image_base": "0x140000000",
+    "entry_point_rva": "0x1228c5",
+    "entry_point_section": ".vmp2",
+    "num_sections": 13,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "vsize": 23088,
+        "raw_size": 23552,
+        "entropy": 6.3007,
+        "flags": "RX"
+      },
+      {
+        "name": ".data",
+        "rva": 28672,
+        "vsize": 192,
+        "raw_size": 512,
+        "entropy": 0.7572,
+        "flags": "RW"
+      },
+      {
+        "name": ".rdata",
+        "rva": 32768,
+        "vsize": 2680,
+        "raw_size": 3072,
+        "entropy": 4.4774,
+        "flags": "R"
+      },
+      {
+        "name": ".pdata",
+        "rva": 36864,
+        "vsize": 1080,
+        "raw_size": 1536,
+        "entropy": 4.0923,
+        "flags": "R"
+      },
+      {
+        "name": ".xdata",
+        "rva": 40960,
+        "vsize": 984,
+        "raw_size": 1024,
+        "entropy": 4.1627,
+        "flags": "R"
+      },
+      {
+        "name": ".bss",
+        "rva": 45056,
+        "vsize": 416,
+        "raw_size": 0,
+        "entropy": 0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".edata",
+        "rva": 49152,
+        "vsize": 550,
+        "raw_size": 1024,
+        "entropy": 3.0613,
+        "flags": "R"
+      },
+      {
+        "name": ".idata",
+        "rva": 53248,
+        "vsize": 2456,
+        "raw_size": 2560,
+        "entropy": 6.0441,
+        "flags": "R"
+      },
+      {
+        "name": ".tls",
+        "rva": 57344,
+        "vsize": 16,
+        "raw_size": 512,
+        "entropy": -0.0,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp0",
+        "rva": 61440,
+        "vsize": 1078590,
+        "raw_size": 1078784,
+        "entropy": 5.7744,
+        "flags": "RX"
+      },
+      {
+        "name": ".vmp1",
+        "rva": 1142784,
+        "vsize": 1312,
+        "raw_size": 1536,
+        "entropy": 2.7123,
+        "flags": "RW"
+      },
+      {
+        "name": ".vmp2",
+        "rva": 1146880,
+        "vsize": 256488,
+        "raw_size": 256512,
+        "entropy": 5.9017,
+        "flags": "RX"
+      },
+      {
+        "name": ".reloc",
+        "rva": 1404928,
+        "vsize": 712,
+        "raw_size": 1024,
+        "entropy": 4.1849,
+        "flags": "R"
+      }
+    ],
+    "import_dll_count": 11,
+    "import_func_count": 153,
+    "import_dlls": [
+      {
+        "dll": "KERNEL32.dll",
+        "count": 12
+      },
+      {
+        "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+        "count": 5
+      },
+      {
+        "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-math-l1-1-0.dll",
+        "count": 1
+      },
+      {
+        "dll": "api-ms-win-crt-private-l1-1-0.dll",
+        "count": 3
+      },
+      {
+        "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "count": 14
+      },
+      {
+        "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "count": 6
+      },
+      {
+        "dll": "api-ms-win-crt-string-l1-1-0.dll",
+        "count": 4
+      },
+      {
+        "dll": "KERNEL32.dll",
+        "count": 105
+      }
+    ],
+    "export_count": 20,
+    "pdata_count": 1106,
+    "targets": {
+      "mjson": {
+        "rva": "0x2ff0",
+        "va": "0x140002ff0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x2ff0",
+          "end": "0x3435",
+          "size": 1093,
+          "unwind": "0xa100"
+        },
+        "first_bytes": "e977e7000068569f5e6ce859ec040068",
+        "stub_insns": [
+          "0x2ff0: jmp 0x14001176c",
+          "0x2ff5: push 0x6c5e9f56",
+          "0x2ffa: call 0x140051c58",
+          "0x2fff: push 0x6c5e24d9",
+          "0x3004: call 0x140051c58",
+          "0x3009: push -0x13a0be24"
+        ],
+        "first_branch_target": {
+          "rva": "0x1176c",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_find": {
+        "rva": "0x3440",
+        "va": "0x140003440",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3440",
+          "end": "0x34ae",
+          "size": 110,
+          "unwind": "0xa114"
+        },
+        "first_bytes": "e94901020088868a21000000c0840100",
+        "stub_insns": [
+          "0x3440: jmp 0x14002358e",
+          "0x3445: mov byte ptr [rsi + 0x218a], al",
+          "0x344b: add al, al",
+          "0x344d: test byte ptr [rcx], al",
+          "0x344f: add dl, cl",
+          "0x3451: test byte ptr [rcx], al",
+          "0x3453: add byte ptr [rax], ah",
+          "0x3455: popfq"
+        ],
+        "first_branch_target": {
+          "rva": "0x2358e",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_get_string": {
+        "rva": "0x3610",
+        "va": "0x140003610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x3610",
+          "end": "0x37b5",
+          "size": 421,
+          "unwind": "0xa12c"
+        },
+        "first_bytes": "e9e76c01006db07b0842786d587b9842",
+        "stub_insns": [
+          "0x3610: jmp 0x14001a2fc",
+          "0x3615: insd dword ptr [rdi], dx",
+          "0x3616: mov al, 0x7b",
+          "0x3618: or byte ptr [rdx + 0x78], al",
+          "0x361b: insd dword ptr [rdi], dx",
+          "0x361c: pop rax",
+          "0x361d: jnp 0x1400035b7"
+        ],
+        "first_branch_target": {
+          "rva": "0x1a2fc",
+          "section": ".vmp0"
+        }
+      },
+      "mjson_base64_dec": {
+        "rva": "0x38a0",
+        "va": "0x1400038a0",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x38a0",
+          "end": "0x3bb5",
+          "size": 789,
+          "unwind": "0xa14c"
+        },
+        "first_bytes": "e94bf9ffffbd83642108040008c40800",
+        "stub_insns": [
+          "0x38a0: jmp 0x1400031f0",
+          "0x38a5: mov ebp, 0x8216483",
+          "0x38aa: add al, 0",
+          "0x38ac: or ah, al",
+          "0x38ae: or byte ptr [rax], al",
+          "0x38b0: add al, 0x54",
+          "0x38b2: or dword ptr [rax], eax",
+          "0x38b4: rcr byte ptr [rbx - 0x6410ffff], 1"
+        ],
+        "first_branch_target": {
+          "rva": "0x31f0",
+          "section": ".text"
+        }
+      },
+      "mjson_pretty": {
+        "rva": "0x4a60",
+        "va": "0x140004a60",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4a60",
+          "end": "0x4acd",
+          "size": 109,
+          "unwind": "0xa22c"
+        },
+        "first_bytes": "e9aee5ffff42306db07ba042506d687b",
+        "stub_insns": [
+          "0x4a60: jmp 0x140003013",
+          "0x4a65: xor byte ptr [rbp - 0x50], bpl",
+          "0x4a69: jnp 0x140004a0b",
+          "0x4a6b: push rax",
+          "0x4a6d: insd dword ptr [rdi], dx",
+          "0x4a6e: push -0x7fbd9f85",
+          "0x4a73: insd dword ptr [rdi], dx",
+          "0x4a74: mov byte ptr [rbx - 0x70], bh"
+        ],
+        "first_branch_target": {
+          "rva": "0x3013",
+          "section": ".text"
+        }
+      },
+      "mjson_merge": {
+        "rva": "0x4610",
+        "va": "0x140004610",
+        "section": ".text",
+        "pdata": {
+          "begin": "0x4610",
+          "end": "0x4a55",
+          "size": 1093,
+          "unwind": "0xa204"
+        },
+        "first_bytes": "e92f87010042306d587b1042486d387b",
+        "stub_insns": [
+          "0x4610: jmp 0x14001cd44",
+          "0x4615: xor byte ptr [rbp + 0x58], bpl",
+          "0x4619: jnp 0x14000462b",
+          "0x461b: insd dword ptr [rdi], dx",
+          "0x461e: cmp byte ptr [rbx], bh",
+          "0x4621: movabs al, byte ptr [0x786d9842807ba86d]",
+          "0x462b: jnp 0x1400045b5"
+        ],
+        "first_branch_target": {
+          "rva": "0x1cd44",
+          "section": ".vmp0"
+        }
+      }
+    }
+  }
+}

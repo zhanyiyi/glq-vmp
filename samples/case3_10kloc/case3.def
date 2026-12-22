@@ -1,0 +1,18 @@
+EXPORTS
+    adler32
+    adler32_z
+    crc32
+    crc32_z
+    compress2
+    uncompress
+    deflateInit_
+    deflateInit2_
+    deflate
+    deflateEnd
+    inflateInit_
+    inflateInit2_
+    inflate
+    inflateEnd
+    inflate_fast
+    inflate_table
+    zlibVersion

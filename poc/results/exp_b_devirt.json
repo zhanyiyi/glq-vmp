@@ -1,0 +1,619 @@
+{
+  "orig_fn_arith_mba": {
+    "c": "((((~rcx) & rdx) - ((~rdx) | rcx)) + (((((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) % (((uint64_t)((((uint32_t)r8) * 8) & 0x78)) + (rdx | 1))) << 0xd) ^ (((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) / (((uint64_t)((((uint32_t)r8) * 8) & 0x78)) + (rdx | 1)))))",
+    "cost": 176,
+    "epistemic": {
+      "tier": "ProvedWithinModel",
+      "detail": "orig_fn_arith_mba via z3-qfbv-congruence(1steps)",
+      "cert_digest": "7239552e5888b2566d18aeec8dbf95b496e3e75d0f4b23bd01dce0a827e1ce64",
+      "premises": [
+        "z3_qfbv_unsat",
+        "congruence_of_equality"
+      ]
+    }
+  },
+  "cases": {
+    "virt_fn_arith_mba": {
+      "function": "fn_arith_mba",
+      "binary": "case0_virt.exe",
+      "entry_rva": "0x1490",
+      "elapsed_ms": 6688.8,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(3 proofs)",
+        "cert_digest": "b45410d8dfb37d1180c492b82aebf01a45ba21332efb2bdc500ffae41695211f",
+        "premises": [
+          "z3_qfbv_unsat",
+          "congruence_of_equality"
+        ]
+      },
+      "vm": {
+        "vm_entry_va": "0x14004aaca",
+        "init_vip_va": "0x1400e3301",
+        "dispatcher_va": "0x14004cce7",
+        "handler_table_va": "0x14004bafc",
+        "handler_count": 256,
+        "vjmp_opcodes": [
+          "0x1d"
+        ],
+        "vm_exit_opcodes": [
+          "0x47",
+          "0xc0",
+          "0xea"
+        ]
+      },
+      "prologue_notes": [
+        "guard_branch@291->0x14007326e",
+        "bridge_vjmp@0x140073301->0x1400b65c7"
+      ],
+      "core_entry_vip": "0x1400b65c7",
+      "vblock_count": 1,
+      "total_vops": 307,
+      "total_native_insns": 6283,
+      "blocks": [
+        {
+          "vip": "0x1400b65c7",
+          "vops": 307,
+          "native_insns": 6283,
+          "terminator": "vm_exit",
+          "target_true": null,
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            0,
+            9,
+            16
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:dda403ffa5b1]"
+        }
+      ],
+      "closed_form_c": "((((((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) % (((uint64_t)(((uint32_t)(r8 << 3)) & 0x78)) + (rdx | 1))) << 0xd) ^ (((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) / (((uint64_t)(((uint32_t)(r8 << 3)) & 0x78)) + (rdx | 1)))) + (((~rcx) & rdx) - ((~rdx) | rcx)))",
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled VMP 3.12 PoC | Epistemic: [PROVED:b45410d8dfb3]\n// Core entry vIP: 0x1400b65c7 | vBBs: 1 | total vOps: 307\n// Guard bridge: guard_branch@291->0x14007326e -> bridge_vjmp@0x140073301->0x1400b65c7\nuint64_t fn_arith_mba(uint64_t r8, uint64_t rcx, uint64_t rdx) {\n    return ((((((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) % (((uint64_t)(((uint32_t)(r8 << 3)) & 0x78)) + (rdx | 1))) << 0xd) ^ (((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) / (((uint64_t)(((uint32_t)(r8 << 3)) & 0x78)) + (rdx | 1)))) + (((~rcx) & rdx) - ((~rdx) | rcx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "orig_vs_virt_fn_arith_mba via z3-qfbv",
+          "cert_digest": "83ce45666c2b83f9ce110ba55e081a04ac3c361344fa53215a790ac1ce8610c9",
+          "premises": [
+            "z3_qfbv_unsat"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 220,
+        "passed": 220,
+        "failed": 0,
+        "golden_digest": "0x8f70f4a8ec2f1e0d",
+        "golden_ok": true
+      }
+    },
+    "virt_fn_branch_loop": {
+      "function": "fn_branch_loop",
+      "binary": "case0_virt.exe",
+      "entry_rva": "0x1520",
+      "elapsed_ms": 4693.1,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(50 proofs)",
+        "cert_digest": "c797f23730758d16c35d809c244c0fa0ef437c601eeda2f80f5c97fe4717f9c3",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "vm": {
+        "vm_entry_va": "0x14004aaca",
+        "init_vip_va": "0x14006d67a",
+        "dispatcher_va": "0x14004cce7",
+        "handler_table_va": "0x14004bafc",
+        "handler_count": 256,
+        "vjmp_opcodes": [
+          "0x1d"
+        ],
+        "vm_exit_opcodes": [
+          "0x47",
+          "0xc0",
+          "0xea"
+        ]
+      },
+      "prologue_notes": [
+        "guard_branch@290->0x1400c6103",
+        "bridge_vjmp@0x1400c6196->0x14005cc3f"
+      ],
+      "core_entry_vip": "0x14005cc3f",
+      "vblock_count": 10,
+      "total_vops": 1024,
+      "total_native_insns": 20327,
+      "blocks": [
+        {
+          "vip": "0x14005cc3f",
+          "vops": 95,
+          "native_insns": 1880,
+          "terminator": "cbranch",
+          "target_true": "0x14000a1c8",
+          "target_false": "0x14008de75",
+          "branch_cond": "(((uint32_t)S4) == 0)",
+          "live_in_slots": [
+            4,
+            16
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:f0cba409f815]"
+        },
+        {
+          "vip": "0x14000a1c8",
+          "vops": 43,
+          "native_insns": 830,
+          "terminator": "vm_exit",
+          "target_true": null,
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [],
+          "native_call_target": null,
+          "epistemic": "[PROVED:a524ae72561e]"
+        },
+        {
+          "vip": "0x14008de75",
+          "vops": 111,
+          "native_insns": 2222,
+          "terminator": "jmp",
+          "target_true": "0x14001d323",
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            1,
+            9
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:b0c6b9eb6052]"
+        },
+        {
+          "vip": "0x14001d323",
+          "vops": 110,
+          "native_insns": 2137,
+          "terminator": "cbranch",
+          "target_true": "0x140026840",
+          "target_false": "0x14008e59a",
+          "branch_cond": "(~((((uint32_t)S8) & 1) == 0))",
+          "live_in_slots": [
+            0,
+            1,
+            3,
+            4,
+            8
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:ae8c18136b94]"
+        },
+        {
+          "vip": "0x140026840",
+          "vops": 218,
+          "native_insns": 4382,
+          "terminator": "cbranch",
+          "target_true": "0x140026a1e",
+          "target_false": "0x140078565",
+          "branch_cond": "((((((uint32_t)S2) + ((((uint32_t)S9) ^ 0xedb88320) ^ ((uint32_t)S14))) & 3) - 2) == 0)",
+          "live_in_slots": [
+            2,
+            9,
+            10,
+            11,
+            14
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:f8befebe8729]"
+        },
+        {
+          "vip": "0x14008e59a",
+          "vops": 97,
+          "native_insns": 1966,
+          "terminator": "jmp",
+          "target_true": "0x1400268f8",
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            2,
+            9,
+            10,
+            11,
+            14
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:d6f2f73eebb4]"
+        },
+        {
+          "vip": "0x140026a1e",
+          "vops": 45,
+          "native_insns": 840,
+          "terminator": "jmp",
+          "target_true": "0x140078565",
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            4,
+            6,
+            9,
+            12,
+            15
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:7d2e7ad6c91a]"
+        },
+        {
+          "vip": "0x140078565",
+          "vops": 103,
+          "native_insns": 2010,
+          "terminator": "cbranch",
+          "target_true": "0x14000cd50",
+          "target_false": "0x14001d323",
+          "branch_cond": "(((((uint32_t)S4) + 0x1000193) - ((uint32_t)S6)) == 0)",
+          "live_in_slots": [
+            4,
+            6,
+            11,
+            12,
+            15
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:82e5d454fe30]"
+        },
+        {
+          "vip": "0x1400268f8",
+          "vops": 133,
+          "native_insns": 2658,
+          "terminator": "cbranch",
+          "target_true": "0x140026a1e",
+          "target_false": "0x140078565",
+          "branch_cond": "(((((uint32_t)S15) & 3) - 2) == 0)",
+          "live_in_slots": [
+            0,
+            1,
+            9,
+            15,
+            16
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:573ef3db19a1]"
+        },
+        {
+          "vip": "0x14000cd50",
+          "vops": 69,
+          "native_insns": 1402,
+          "terminator": "vm_exit",
+          "target_true": null,
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            1,
+            8
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:13946578cb91]"
+        }
+      ],
+      "closed_form_c": null,
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled VMP 3.12 PoC | Epistemic: [PROVED:c797f2373075]\n// Core entry vIP: 0x14005cc3f | vBBs: 10 | total vOps: 1024\n// Guard bridge: guard_branch@290->0x1400c6103 -> bridge_vjmp@0x1400c6196->0x14005cc3f\nuint64_t fn_branch_loop(uint64_t rcx, uint64_t rdx) {\n    uint64_t S0, S1, S2, S3, S4, S6, S8, S9, S10, S11, S12, S14, S15, S16;\n    S4 = rdx;\n    S16 = rcx;\n  vbb_14005cc3f:  // 95 vOps, 1880 native insns\n    uint64_t next_S1 = S16;\n    uint64_t next_S9 = S4;\n    S1 = next_S1;\n    S9 = next_S9;\n    if ((((uint32_t)S4) == 0)) goto vbb_14000a1c8;\n    else goto vbb_14008de75;\n  vbb_14000a1c8:  // 43 vOps, 830 native insns\n    return 0xa5a55a5a;\n  vbb_14008de75:  // 111 vOps, 2222 native insns\n    uint64_t next_S0 = ((uint64_t)((((uint32_t)S9) * 0x1000193) + 0x30004b9));\n    uint64_t next_S1 = ((uint64_t)(((uint32_t)S1) ^ 0xa5a55a5a));\n    uint64_t next_S3 = 0;\n    uint64_t next_S4 = 0x30004b9;\n    uint64_t next_S8 = ((uint64_t)(~((uint32_t)S1)));\n    S0 = next_S0;\n    S1 = next_S1;\n    S3 = next_S3;\n    S4 = next_S4;\n    S8 = next_S8;\n    goto vbb_14001d323;\n  vbb_14001d323:  // 110 vOps, 2137 native insns\n    uint64_t next_S2 = S1;\n    uint64_t next_S9 = ((uint64_t)(((uint32_t)S8) >> 1));\n    uint64_t next_S10 = S0;\n    uint64_t next_S11 = S4;\n    uint64_t next_S14 = S3;\n    S2 = next_S2;\n    S9 = next_S9;\n    S10 = next_S10;\n    S11 = next_S11;\n    S14 = next_S14;\n    if ((~((((uint32_t)S8) & 1) == 0))) goto vbb_140026840;\n    else goto vbb_14008e59a;\n  vbb_140026840:  // 218 vOps, 4382 native insns\n    uint64_t next_S4 = S11;\n    uint64_t next_S6 = S10;\n    uint64_t next_S9 = ((uint64_t)(((((uint32_t)S2) + ((((uint32_t)S9) ^ 0xedb88320) ^ ((uint32_t)S14))) >> 5) ^ (((uint32_t)S9) ^ 0xedb88320)));\n    uint64_t next_S11 = ((uint64_t)(((uint32_t)S9) ^ 0xedb88320));\n    uint64_t next_S12 = S14;\n    uint64_t next_S15 = ((uint64_t)(((uint32_t)S2) + ((((uint32_t)S9) ^ 0xedb88320) ^ ((uint32_t)S14))));\n    S4 = next_S4;\n    S6 = next_S6;\n    S9 = next_S9;\n    S11 = next_S11;\n    S12 = next_S12;\n    S15 = next_S15;\n    if (((((((uint32_t)S2) + ((((uint32_t)S9) ^ 0xedb88320) ^ ((uint32_t)S14))) & 3) - 2) == 0)) goto vbb_140026a1e;\n    else goto vbb_140078565;\n  vbb_14008e59a:  // 97 vOps, 1966 native insns\n    uint64_t next_S0 = S14;\n    uint64_t next_S1 = S11;\n    uint64_t next_S9 = ((uint64_t)(((uint32_t)S9) ^ ((uint32_t)S11)));\n    uint64_t next_S15 = ((uint64_t)(((uint32_t)S2) ^ rol32((((uint32_t)S9) ^ ((uint32_t)S11)), 3)));\n    uint64_t next_S16 = S10;\n    S0 = next_S0;\n    S1 = next_S1;\n    S9 = next_S9;\n    S15 = next_S15;\n    S16 = next_S16;\n    goto vbb_1400268f8;\n  vbb_140026a1e:  // 45 vOps, 840 native insns\n    S11 = ((uint64_t)((uint32_t)S9));\n    goto vbb_140078565;\n  vbb_140078565:  // 103 vOps, 2010 native insns\n    uint64_t next_S0 = S6;\n    uint64_t next_S1 = S15;\n    uint64_t next_S3 = ((uint64_t)(((uint32_t)S12) + 0x45d9f3b));\n    uint64_t next_S4 = ((uint64_t)(((uint32_t)S4) + 0x1000193));\n    uint64_t next_S8 = S11;\n    S0 = next_S0;\n    S1 = next_S1;\n    S3 = next_S3;\n    S4 = next_S4;\n    S8 = next_S8;\n    if ((((((uint32_t)S4) + 0x1000193) - ((uint32_t)S6)) == 0)) goto vbb_14000cd50;\n    else goto vbb_14001d323;\n  vbb_1400268f8:  // 133 vOps, 2658 native insns\n    uint64_t next_S4 = S1;\n    uint64_t next_S6 = S16;\n    uint64_t next_S9 = ((uint64_t)((((uint32_t)S15) >> 5) ^ ((uint32_t)S9)));\n    uint64_t next_S11 = S9;\n    uint64_t next_S12 = S0;\n    S4 = next_S4;\n    S6 = next_S6;\n    S9 = next_S9;\n    S11 = next_S11;\n    S12 = next_S12;\n    if ((((((uint32_t)S15) & 3) - 2) == 0)) goto vbb_140026a1e;\n    else goto vbb_140078565;\n  vbb_14000cd50:  // 69 vOps, 1402 native insns\n    return ((uint64_t)(~(((uint32_t)S1) ^ ((uint32_t)S8))));\n}",
+      "frontiers": [],
+      "differential": {
+        "vectors": 128,
+        "passed": 128,
+        "failed": 0,
+        "first_mismatch": null,
+        "golden_digest": "0x8de0fcda",
+        "golden_ok": true
+      }
+    },
+    "ultra_fn_arith_mba": {
+      "function": "fn_arith_mba_ultra",
+      "binary": "case0_ultra.exe",
+      "entry_rva": "0x1490",
+      "elapsed_ms": 12116.8,
+      "epistemic": {
+        "tier": "ProvedWithinModel",
+        "detail": "merkle(22 proofs)",
+        "cert_digest": "11ee456cbbb428d9e6121d9843e0266817867f2f6d9d137a2f3c427d5cb07e25",
+        "premises": [
+          "z3_qfbv_unsat"
+        ]
+      },
+      "vm": {
+        "vm_entry_va": "0x14004ac72",
+        "init_vip_va": "0x1400bc34b",
+        "dispatcher_va": "0x14004b9a8",
+        "handler_table_va": "0x14004be40",
+        "handler_count": 256,
+        "vjmp_opcodes": [
+          "0x3a"
+        ],
+        "vm_exit_opcodes": [
+          "0x28",
+          "0xae"
+        ]
+      },
+      "prologue_notes": [
+        "guard_branch@115->0x1400bc44d",
+        "guard_branch@931->0x1400a475e",
+        "bridge_vjmp@0x1400a48e3->0x1400764b0"
+      ],
+      "core_entry_vip": "0x1400764b0",
+      "vblock_count": 5,
+      "total_vops": 1082,
+      "total_native_insns": 28202,
+      "blocks": [
+        {
+          "vip": "0x1400764b0",
+          "vops": 46,
+          "native_insns": 1156,
+          "terminator": "jmp",
+          "target_true": "0x1400a7a2d",
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            4,
+            8,
+            13
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:a45e7c4dff10]"
+        },
+        {
+          "vip": "0x1400a7a2d",
+          "vops": 484,
+          "native_insns": 12688,
+          "terminator": "jmp",
+          "target_true": "0x1400e2785",
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            1,
+            2,
+            5
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:06bfb5aff577]"
+        },
+        {
+          "vip": "0x1400e2785",
+          "vops": 52,
+          "native_insns": 1316,
+          "terminator": "jmp",
+          "target_true": "0x14006f316",
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            0,
+            5,
+            6,
+            8,
+            13,
+            16
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:90836a0e753c]"
+        },
+        {
+          "vip": "0x14006f316",
+          "vops": 461,
+          "native_insns": 12035,
+          "terminator": "jmp",
+          "target_true": "0x1400ac141",
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            1,
+            10,
+            13,
+            14,
+            16
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:d9e2c1818469]"
+        },
+        {
+          "vip": "0x1400ac141",
+          "vops": 39,
+          "native_insns": 1007,
+          "terminator": "vm_exit",
+          "target_true": null,
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            9
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:b7ea6bdfe423]"
+        }
+      ],
+      "closed_form_c": "((((((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) % ((rdx | 1) + ((uint64_t)(((uint32_t)(r8 << 3)) & 0x78)))) << 0xd) ^ (((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) / ((rdx | 1) + ((uint64_t)(((uint32_t)(r8 << 3)) & 0x78))))) + (((~rcx) & rdx) - ((~rdx) | rcx)))",
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled VMP 3.12 PoC | Epistemic: [PROVED:11ee456cbbb4]\n// Core entry vIP: 0x1400764b0 | vBBs: 5 | total vOps: 1082\n// Guard bridge: guard_branch@115->0x1400bc44d -> guard_branch@931->0x1400a475e -> bridge_vjmp@0x1400a48e3->0x1400764b0\nuint64_t fn_arith_mba_ultra(uint64_t r8, uint64_t rcx, uint64_t rdx) {\n    return ((((((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) % ((rdx | 1) + ((uint64_t)(((uint32_t)(r8 << 3)) & 0x78)))) << 0xd) ^ (((rol64(((rcx + rdx) ^ 0x9e3779b97f4a7c15), ((uint64_t)((((uint8_t)r8) & 0x1f) + 7))) * 0xbf58476d1ce4e5b9) ^ (rdx >> ((uint64_t)((((uint8_t)r8) & 7) + 1)))) / ((rdx | 1) + ((uint64_t)(((uint32_t)(r8 << 3)) & 0x78))))) + (((~rcx) & rdx) - ((~rdx) | rcx)));\n}",
+      "frontiers": [],
+      "z3_equiv_vs_orig": {
+        "verdict": "proved_model",
+        "epistemic": {
+          "tier": "ProvedWithinModel",
+          "detail": "orig_vs_ultra_fn_arith_mba via z3-qfbv-congruence(3heavy)",
+          "cert_digest": "992ed83a91521b7434ce22fb6936a0a6f8d201ff4067ec7eebc16d2694960852",
+          "premises": [
+            "z3_qfbv_unsat",
+            "congruence_of_equality"
+          ]
+        }
+      },
+      "differential": {
+        "vectors": 220,
+        "passed": 220,
+        "failed": 0,
+        "golden_digest": "0x8f70f4a8ec2f1e0d",
+        "golden_ok": true
+      }
+    },
+    "virt_fn_call_chain": {
+      "function": "fn_call_chain",
+      "binary": "case0_virt.exe",
+      "entry_rva": "0x1800",
+      "elapsed_ms": 1901.6,
+      "epistemic": {
+        "tier": "Conditional",
+        "detail": "VM_EXIT bridges to native .text function 0x1400017c0",
+        "premises": [
+          "vm_exit_to_native(0x1400017c0)"
+        ]
+      },
+      "vm": {
+        "vm_entry_va": "0x14004aaca",
+        "init_vip_va": "0x1400a1414",
+        "dispatcher_va": "0x14004cce7",
+        "handler_table_va": "0x14004bafc",
+        "handler_count": 256,
+        "vjmp_opcodes": [
+          "0x1d"
+        ],
+        "vm_exit_opcodes": [
+          "0x47",
+          "0xc0",
+          "0xea"
+        ]
+      },
+      "prologue_notes": [
+        "guard_branch@292->0x1400b2b8e",
+        "bridge_vjmp@0x1400b2c21->0x1400c94e1"
+      ],
+      "core_entry_vip": "0x1400c94e1",
+      "vblock_count": 1,
+      "total_vops": 83,
+      "total_native_insns": 1629,
+      "blocks": [
+        {
+          "vip": "0x1400c94e1",
+          "vops": 83,
+          "native_insns": 1629,
+          "terminator": "native_call",
+          "target_true": null,
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            4,
+            9,
+            11,
+            15
+          ],
+          "native_call_target": "0x1400017c0",
+          "epistemic": "[COND:VM_EXIT bridges to native .text function 0x1400017c0]"
+        }
+      ],
+      "closed_form_c": null,
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled VMP 3.12 PoC | Epistemic: [COND:VM_EXIT bridges to native .text function 0x1400017c0]\n// Core entry vIP: 0x1400c94e1 | vBBs: 1 | total vOps: 83\n// Guard bridge: guard_branch@292->0x1400b2b8e -> bridge_vjmp@0x1400b2c21->0x1400c94e1\nuint64_t fn_call_chain(uint64_t rcx, uint64_t rdx, uint64_t r8, uint64_t r9) {\n    uint64_t S4, S9, S11, S15;\n    S4 = rcx;\n    S9 = r8;\n    S11 = r9;\n    S15 = rdx;\n  vbb_1400c94e1:  // 83 vOps, 1629 native insns\n    /* VM_EXIT native bridge -> call 0x1400017c0 */\n    // arg rcx = S4\n    // arg rdx = (S15 ^ 0x123456789abcdef0)\n    // arg r8 = S9\n    // arg r9 = S11\n    return ((uint64_t(*)(uint64_t,uint64_t))0x1400017c0)(rcx, rdx);\n}",
+      "frontiers": []
+    },
+    "virt_fn_switch": {
+      "function": "fn_switch",
+      "binary": "case0_virt.exe",
+      "entry_rva": "0x15c0",
+      "elapsed_ms": 2500.9,
+      "epistemic": {
+        "tier": "OpenFrontier",
+        "detail": "vJmp has 5 (>2) candidate targets (e.g., virtual jump table)",
+        "frontier_reason": "dynamic_vip_target"
+      },
+      "vm": {
+        "vm_entry_va": "0x14004aaca",
+        "init_vip_va": "0x1400602f3",
+        "dispatcher_va": "0x14004cce7",
+        "handler_table_va": "0x14004bafc",
+        "handler_count": 256,
+        "vjmp_opcodes": [
+          "0x1d"
+        ],
+        "vm_exit_opcodes": [
+          "0x47",
+          "0xc0",
+          "0xea"
+        ]
+      },
+      "prologue_notes": [
+        "guard_branch@292->0x1400d48b4",
+        "bridge_vjmp@0x1400d4947->0x1400ce492"
+      ],
+      "core_entry_vip": "0x1400ce492",
+      "vblock_count": 3,
+      "total_vops": 286,
+      "total_native_insns": 5620,
+      "blocks": [
+        {
+          "vip": "0x1400ce492",
+          "vops": 107,
+          "native_insns": 2070,
+          "terminator": "cbranch",
+          "target_true": "0x14000c640",
+          "target_false": "0x1400c21a2",
+          "branch_cond": "(~((uint1_t)((((((((((((uint64_t)borrow_sub(((uint32_t)S10), 7)) | 0x202) | (((uint64_t)(((((((((uint1_t)S10) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 1))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 2))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 3))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 4))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 5))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 6))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 7)))) << 2)) | (((uint64_t)af) << 4)) | (((uint64_t)((((uint32_t)S10) - 7) == 0)) << 6)) | (((uint64_t)((uint1_t)((((uint32_t)S10) - 7) >> 31))) << 7)) | (((uint64_t)df) << 0xa)) | (((uint64_t)of_sub(((uint32_t)S10), 7)) << 0xb)) & 0x41) + 0x7fff) >> 15)))",
+          "live_in_slots": [
+            0,
+            10,
+            13
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:81e95f453b11]"
+        },
+        {
+          "vip": "0x14000c640",
+          "vops": 89,
+          "native_insns": 1825,
+          "terminator": "vm_exit",
+          "target_true": null,
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [
+            6,
+            7,
+            9
+          ],
+          "native_call_target": null,
+          "epistemic": "[PROVED:10bda9b75b5c]"
+        },
+        {
+          "vip": "0x1400c21a2",
+          "vops": 90,
+          "native_insns": 1725,
+          "terminator": "indirect_vjmp",
+          "target_true": null,
+          "target_false": null,
+          "branch_cond": null,
+          "live_in_slots": [],
+          "native_call_target": null,
+          "epistemic": "[FRONTIER:dynamic_vip_target]"
+        }
+      ],
+      "closed_form_c": null,
+      "pseudocode_c": "// Devirtualized by GLQ-Modeled VMP 3.12 PoC | Epistemic: [FRONTIER:dynamic_vip_target]\n// Core entry vIP: 0x1400ce492 | vBBs: 3 | total vOps: 286\n// Guard bridge: guard_branch@292->0x1400d48b4 -> bridge_vjmp@0x1400d4947->0x1400ce492\nuint64_t fn_switch(uint64_t rcx, uint64_t rdx, uint64_t r8) {\n    uint64_t S0, S6, S7, S9, S10, S13;\n    S0 = r8;\n    S10 = rcx;\n    S13 = rdx;\n  vbb_1400ce492:  // 107 vOps, 2070 native insns\n    uint64_t next_S6 = S0;\n    uint64_t next_S7 = S10;\n    uint64_t next_S9 = ((uint64_t)((uint32_t)S13));\n    S6 = next_S6;\n    S7 = next_S7;\n    S9 = next_S9;\n    if ((~((uint1_t)((((((((((((uint64_t)borrow_sub(((uint32_t)S10), 7)) | 0x202) | (((uint64_t)(((((((((uint1_t)S10) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 1))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 2))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 3))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 4))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 5))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 6))) ^ ((uint1_t)((((uint8_t)S10) - 7) >> 7)))) << 2)) | (((uint64_t)af) << 4)) | (((uint64_t)((((uint32_t)S10) - 7) == 0)) << 6)) | (((uint64_t)((uint1_t)((((uint32_t)S10) - 7) >> 31))) << 7)) | (((uint64_t)df) << 0xa)) | (((uint64_t)of_sub(((uint32_t)S10), 7)) << 0xb)) & 0x41) + 0x7fff) >> 15)))) goto vbb_14000c640;\n    else goto vbb_1400c21a2;\n  vbb_14000c640:  // 89 vOps, 1825 native insns\n    return ((uint64_t)((((uint32_t)S7) * 0x1010101) + ((((uint32_t)S9) ^ ((uint32_t)S6)) ^ 0xdeadbeef)));\n  vbb_1400c21a2:  // 90 vOps, 1725 native insns\n    /* OpenFrontier: indirect_vjmp ([FRONTIER:dynamic_vip_target]) */\n}",
+      "frontiers": [
+        "vbb_0x1400c21a2: [FRONTIER:dynamic_vip_target] vJmp has 5 (>2) candidate targets (e.g., virtual jump table)"
+      ]
+    },
+    "virt_packed_fn_arith_mba": {
+      "function": "fn_arith_mba_packed",
+      "binary": "case0_virt_packed.exe",
+      "entry_rva": "0x1490",
+      "elapsed_ms": 0.0,
+      "epistemic": {
+        "tier": "OpenFrontier",
+        "detail": "entry RVA 0x1490 lies in section with raw_size=0 (packed/encrypted at rest)",
+        "frontier_reason": "packed_or_encrypted_code"
+      },
+      "vm": null,
+      "prologue_notes": [],
+      "core_entry_vip": null,
+      "vblock_count": 0,
+      "total_vops": 0,
+      "total_native_insns": 0,
+      "blocks": [],
+      "closed_form_c": null,
+      "pseudocode_c": "// [FRONTIER:packed_or_encrypted_code] entry RVA 0x1490 lies in section with raw_size=0 (packed/encrypted at rest)\n",
+      "frontiers": [
+        "[FRONTIER:packed_or_encrypted_code] entry RVA 0x1490 lies in section with raw_size=0 (packed/encrypted at rest)"
+      ]
+    }
+  }
+}

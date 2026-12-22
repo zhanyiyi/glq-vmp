@@ -1,0 +1,154 @@
+[
+  {
+    "label": "case1_orig_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case1_100loc\\case1_orig.exe",
+    "glq": "debug",
+    "timeout_s": 90,
+    "targets": [
+      {"name": "sha256_transform", "target": "sha256_transform", "invcc": false},
+      {"name": "sha256_final", "target": "sha256_final", "invcc": true}
+    ]
+  },
+  {
+    "label": "case1_mut_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case1_100loc\\case1_mut.exe",
+    "glq": "debug",
+    "timeout_s": 90,
+    "targets": [
+      {"name": "sha256_transform_stub", "target": "sha256_transform", "invcc": false},
+      {"name": "sha256_transform_vmp0", "target": "0x4f1a1", "invcc": false},
+      {"name": "sha256_final_vmp0", "target": "0x50a27", "invcc": true}
+    ]
+  },
+  {
+    "label": "case1_virt_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case1_100loc\\case1_virt.exe",
+    "glq": "debug",
+    "timeout_s": 60,
+    "targets": [
+      {"name": "sha256_transform_stub", "target": "sha256_transform"},
+      {"name": "sha256_transform_vmp0", "target": "0x250b4"},
+      {"name": "sha256_final_vmp0", "target": "0x16d20"}
+    ]
+  },
+  {
+    "label": "case1_ultra_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case1_100loc\\case1_ultra.exe",
+    "glq": "debug",
+    "timeout_s": 60,
+    "targets": [
+      {"name": "sha256_transform_stub", "target": "sha256_transform"},
+      {"name": "sha256_final_vmp0", "target": "0x186d6"}
+    ]
+  },
+  {
+    "label": "case2_orig_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case2_1kloc\\case2_orig.exe",
+    "glq": "debug",
+    "timeout_s": 90,
+    "targets": [
+      {"name": "mjson", "target": "mjson"},
+      {"name": "mjson_base64_dec", "target": "mjson_base64_dec", "invcc": true},
+      {"name": "mjson_merge", "target": "mjson_merge"}
+    ]
+  },
+  {
+    "label": "case2_mut_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case2_1kloc\\case2_mut.exe",
+    "glq": "debug",
+    "timeout_s": 90,
+    "targets": [
+      {"name": "mjson_stub", "target": "mjson"},
+      {"name": "mjson_vmp0", "target": "0x5076c"},
+      {"name": "mjson_base64_dec_vmp0", "target": "0x50f2b", "invcc": true},
+      {"name": "mjson_merge_vmp0", "target": "0x54583"}
+    ]
+  },
+  {
+    "label": "case2_virt_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case2_1kloc\\case2_virt.exe",
+    "glq": "debug",
+    "timeout_s": 60,
+    "targets": [
+      {"name": "mjson_vmp0", "target": "0x1eb85"},
+      {"name": "mjson_base64_dec_vmp0", "target": "0x1dbc7"}
+    ]
+  },
+  {
+    "label": "case2_ultra_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case2_1kloc\\case2_ultra.exe",
+    "glq": "debug",
+    "timeout_s": 60,
+    "targets": [
+      {"name": "mjson_vmp0", "target": "0x24cbf"},
+      {"name": "mjson_base64_dec_vmp0", "target": "0x22050"}
+    ]
+  },
+  {
+    "label": "case3_orig_rel_v54",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case3_10kloc\\case3_orig.exe",
+    "glq": "release",
+    "timeout_s": 60,
+    "targets": [
+      {"name": "adler32_z", "target": "adler32_z"},
+      {"name": "crc32_z", "target": "crc32_z"},
+      {"name": "compress2", "target": "compress2"},
+      {"name": "deflate", "target": "deflate"},
+      {"name": "inflate", "target": "inflate"}
+    ]
+  },
+  {
+    "label": "case3_orig_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case3_10kloc\\case3_orig.exe",
+    "glq": "debug",
+    "timeout_s": 120,
+    "targets": [
+      {"name": "crc32_z", "target": "crc32_z", "invcc": true},
+      {"name": "compress2", "target": "compress2", "invcc": true},
+      {"name": "adler32_z", "target": "adler32_z"},
+      {"name": "inflate", "target": "inflate"}
+    ]
+  },
+  {
+    "label": "case3_mut_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case3_10kloc\\case3_mut.exe",
+    "glq": "debug",
+    "timeout_s": 120,
+    "targets": [
+      {"name": "crc32_z_vmp0", "target": "0x6c0fc", "invcc": true},
+      {"name": "compress2_vmp0", "target": "0x6c29f", "invcc": true},
+      {"name": "adler32_z_vmp0", "target": "0x6765a"},
+      {"name": "inflate_vmp0", "target": "0x5e0f2"}
+    ]
+  },
+  {
+    "label": "case3_virt_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case3_10kloc\\case3_virt.exe",
+    "glq": "debug",
+    "timeout_s": 60,
+    "targets": [
+      {"name": "adler32_z_vmp0", "target": "0x211ac"},
+      {"name": "crc32_z_vmp0", "target": "0x23f10"},
+      {"name": "deflate_vmp0", "target": "0x2f66c"}
+    ]
+  },
+  {
+    "label": "case3_virt_1fn_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case3_10kloc\\case3_virt_1fn.exe",
+    "glq": "debug",
+    "timeout_s": 60,
+    "targets": [
+      {"name": "inflate_vmp0", "target": "0x2ffac"}
+    ]
+  },
+  {
+    "label": "case3_ultra_dbg_v55",
+    "binary": "F:\\0-工具集\\vmp研究\\samples\\case3_10kloc\\case3_ultra.exe",
+    "glq": "debug",
+    "timeout_s": 60,
+    "targets": [
+      {"name": "compress2_vmp0", "target": "0x2bd4c"},
+      {"name": "inflate_vmp0", "target": "0x2171c"}
+    ]
+  }
+]

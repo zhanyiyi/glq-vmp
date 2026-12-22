@@ -1,0 +1,100 @@
+﻿[
+    {
+        "case":  "case1_100loc",
+        "output":  "case1_virt_1fn.exe",
+        "rc":  0,
+        "build_s":  22.42,
+        "size":  1222656
+    },
+    {
+        "case":  "case1_100loc",
+        "output":  "case1_mut.exe",
+        "rc":  0,
+        "build_s":  24.17,
+        "size":  1195520
+    },
+    {
+        "case":  "case1_100loc",
+        "output":  "case1_virt.exe",
+        "rc":  0,
+        "build_s":  24.02,
+        "size":  1234944
+    },
+    {
+        "case":  "case1_100loc",
+        "output":  "case1_ultra.exe",
+        "rc":  0,
+        "build_s":  23.51,
+        "size":  1272320
+    },
+    {
+        "case":  "case2_1kloc",
+        "output":  "case2_virt_1fn.exe",
+        "rc":  0,
+        "build_s":  26.36,
+        "size":  1237504
+    },
+    {
+        "case":  "case2_1kloc",
+        "output":  "case2_mut.exe",
+        "rc":  0,
+        "build_s":  29.18,
+        "size":  1207808
+    },
+    {
+        "case":  "case2_1kloc",
+        "output":  "case2_virt.exe",
+        "rc":  0,
+        "build_s":  26.49,
+        "size":  1286144
+    },
+    {
+        "case":  "case2_1kloc",
+        "output":  "case2_ultra.exe",
+        "rc":  0,
+        "build_s":  26.11,
+        "size":  1339392
+    },
+    {
+        "case":  "case2_1kloc",
+        "output":  "case2_virt_all20.exe",
+        "rc":  0,
+        "build_s":  24.77,
+        "size":  1372672
+    },
+    {
+        "case":  "case3_10kloc",
+        "output":  "case3_virt_1fn.exe",
+        "rc":  0,
+        "build_s":  23.74,
+        "size":  1420800
+    },
+    {
+        "case":  "case3_10kloc",
+        "output":  "case3_mut.exe",
+        "rc":  0,
+        "build_s":  23.36,
+        "size":  1295872
+    },
+    {
+        "case":  "case3_10kloc",
+        "output":  "case3_virt.exe",
+        "rc":  0,
+        "build_s":  22.59,
+        "size":  1523200
+    },
+    {
+        "case":  "case3_10kloc",
+        "output":  "case3_ultra.exe",
+        "rc":  0,
+        "build_s":  23.74,
+        "size":  1681408
+    },
+    {
+        "case":  "case3_10kloc",
+        "output":  "case3_virt_core16.exe",
+        "rc":  0,
+        "build_s":  23.21,
+        "size":  1615872
+    }
+]
